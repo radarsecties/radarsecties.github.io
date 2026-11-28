@@ -320,21 +320,22 @@
    "origem": "auto"
   },
   {
-   "id": "4bb75719ef54",
-   "titulo": "EDITAL Nº 54/2026 - PROGRAMA DE RESIDÊNCIA INTERSETORIAL MULTIPROFISSIONAL EM PRIMEIRA INFÂNCIA - REIMPI (Retificado em 26/11/26, Item 4)",
-   "url": "https://fapesq.rpp.br/editais/editais-2026/26_11_26-retificado-em-26_11_2026-retificacao_edital_no54_2026-reimpi-fapesq_secties_ses-programa-de-residencia-intersetorial-multiprofissional-em-primeira-infancia.pdf/view",
-   "resumo": "",
-   "fonte": "FAPESQ",
-   "fonteId": "fapesq",
-   "dataPub": "2026-11-26",
-   "imagem": "",
-   "coletadoEm": "2026-11-26T19:26:26Z",
+   "id": "b3d00ae70d80",
+   "titulo": "MEC anuncia início do Pé-de-Meia Universitário em março com bolsa de R$ 700 para estudantes",
+   "url": "https://poderparaiba.com.br/mec-anuncia-inicio-do-pe-de-meia-universitario-em-marco-com-bolsa-de-r-700-para-estudantes",
+   "resumo": "O ministro da Educação, Leonardo Barchini, anunciou neste sábado (28) que o programa Pé-de-Meia Universitário será iniciado em março de 2027. A iniciativa beneficiará, inicialmente, estudantes de universidades federais inscritos no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico). O programa é…",
+   "fonte": "Poder Paraíba",
+   "fonteId": "poderparaiba",
+   "dataPub": "2026-11-28",
+   "imagem": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png",
+   "coletadoEm": "2026-11-28T19:00:18Z",
    "tipo": "edital",
    "programas": [
+    "ensino",
     "fomento"
    ],
    "escopo": "Paraíba",
-   "pontos": 29,
+   "pontos": 32,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
@@ -434,22 +435,22 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-11-28T15:00:44-03:00",
+ "geradoEm": "2026-11-28T16:02:32-03:00",
  "saude": [
   {
    "id": "abdi",
    "nome": "ABDI",
    "ok": true,
-   "itens": 13,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 7,
+   "feed": "https://www.abdi.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -476,16 +477,16 @@
    "id": "agenciacamara",
    "nome": "Agência Câmara",
    "ok": true,
-   "itens": 20,
-   "feed": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 13,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -503,7 +504,7 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 20,
+   "itens": 19,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -584,7 +585,7 @@
    "id": "bndes",
    "nome": "BNDES",
    "ok": true,
-   "itens": 40,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -701,7 +702,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 33,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -728,7 +729,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -854,7 +855,7 @@
    "id": "ipea",
    "nome": "Ipea",
    "ok": true,
-   "itens": 40,
+   "itens": 35,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -872,9 +873,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 32,
-   "feed": "https://itforum.com.br/feed/",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -899,7 +900,7 @@
    "id": "unicamp",
    "nome": "Jornal da Unicamp",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1115,7 +1116,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 3,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1133,7 +1134,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 12,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1295,7 +1296,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 13,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1322,9 +1323,9 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 10,
-   "feed": "https://www.wscom.com.br/feed/",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1480,5 +1481,5 @@
   "area": "Astrofísica",
   "formula": "ρ ≈ 10¹⁷ kg/m³"
  },
- "capa": "capa-2026-11-28-1500.png"
+ "capa": "capa-2026-11-28-1602.png"
 }
