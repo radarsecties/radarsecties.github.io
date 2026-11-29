@@ -70,6 +70,27 @@
    "origem": "auto"
   },
   {
+   "id": "a337ebcbaabf",
+   "titulo": "Proex publica edital para registro dos Projetos das Assessorias de Extensão da UFPB para 2027",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS3BHczVMTWN3S0FTYlBFUkF4VlZUVzVxRTJ6V3Z2Rk1qblp3RGhSSmpIaUlDOFYzN0d4eUJmWG5Pb19kMnFTRHRBMFBIZmtlS1NYSG4wblRZd3V2b2ZHbmJKSG5tYmh4R3NQcDZiT0tndlBiVlpyTTl3Vko0ZUhSWGdBSC13LWJiWTdjMGxkQnlON2tPOExaWnMyTm54bzVuYVZyZ1VZakF5d3VEdnBtWnhZRncxUVlSWjR3R2pnUGN4YzkyNWwxSlp5YmxENVlwbVZaajgwVlhnTHBqVlE?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-11-28",
+   "imagem": "",
+   "coletadoEm": "2026-11-29T19:20:45Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "09aa9227dfe3",
    "titulo": "Da UFPB à pesquisa internacional: estudante é destaque em prêmio nacional de protagonismo universitário",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzhDVFE0RHZueFdnanVYb0dETW01cDdMcEp4LXpFaE1ab2ExcWthdzZtZnJKSGRfUXlVb1Uyd3BoMGp2dlNLVTM3dmFGSnB2SXB6YlpCY2dNc3pNSFVjbm5lTGg5Ym01dHZ6WG5IYUJzQm9lemYtWFE3ZDlaMjFZaHZXakwyVnZ0UVVoQnNjeGtNdjdGejEtWVlSbEtxc3dGWHpoYVZSbHRNNEVxMk04MFZlbnVJcVNHLVZnYXhobDZNWEcxSlpEMG1KSEk?oc=5",
@@ -191,26 +212,6 @@
    ],
    "escopo": "Global",
    "pontos": 31,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "8ac2c2d449be",
-   "titulo": "Programa de Pós-Graduação em Educação - PPGE",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbl9PQWdVRzNBMGVHcGY2Wlh1TXpLWFVYS2xyeG1XaUpqM3RIbWpxUTdfczNtMXdUbExPRTh2cjZGRzhNQWNGMGRnUExINlhMSm5SSlU2dnk1Z3I5TlRiLVUxSFhhMzFvaGVOM0h4MnVRbnpKNmlPeWMxNllZMW02aDAwM0VOcnJ4RTdGUHFOU0xZUGxrYXV0R19ZenM?oc=5",
-   "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
-   "dataPub": "2026-11-25",
-   "imagem": "",
-   "coletadoEm": "2026-11-26T19:26:25Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
@@ -433,15 +434,15 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-11-29T15:35:31-03:00",
+ "geradoEm": "2026-11-29T16:22:56-03:00",
  "saude": [
   {
    "id": "abdi",
    "nome": "ABDI",
    "ok": true,
-   "itens": 10,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 6,
+   "feed": "https://www.abdi.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -484,7 +485,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 10,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -673,9 +674,9 @@
    "id": "consecti",
    "nome": "Consecti",
    "ok": true,
-   "itens": 27,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.consecti.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -754,7 +755,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 12,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -808,7 +809,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -826,7 +827,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 35,
+   "itens": 36,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -979,9 +980,9 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 6,
-   "feed": "https://nossaciencia.com.br/feed/",
-   "via": "feed",
+   "itens": 5,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1294,7 +1295,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 10,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1479,5 +1480,5 @@
   "area": "Termodinâmica",
   "formula": "ponto triplo: 0,01 °C"
  },
- "capa": "capa-2026-11-29-1535.png"
+ "capa": "capa-2026-11-29-1622.png"
 }
