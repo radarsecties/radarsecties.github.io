@@ -3,7 +3,7 @@
  "numero": 45,
  "modo": "automatico",
  "destaque": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Campina Grande abre Natal Iluminado, que movimentou R$ 105 milhões em 2025; e Educação superior e os desafios de formar mais brasileiros.",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Campina Grande abre Natal Iluminado, que movimentou R$ 105 milhões em 2025; e IA muda o jogo para startups que vendem software como serviço.",
  "itens": [
   {
    "id": "cf9309933bca",
@@ -89,6 +89,28 @@
    "origem": "auto"
   },
   {
+   "id": "a766dbf6e478",
+   "titulo": "Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction",
+   "url": "https://quantumcomputingreport.com/riverlane-raises-140-million-series-d-at-over-1-2-billion-valuation-to-scale-real-time-quantum-error-correction",
+   "resumo": "Riverlane, a quantum error correction developer, has secured $140 million in Series D funding, elevating its valuation to over $1.2 billion. This capital infusion, led by Planet First Partners and joined by NVIDIA, AMD Ventures, and others, will fuel the global expansion and commercialization of Riverlane's Deltaflow…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-11-30",
+   "imagem": "",
+   "coletadoEm": "2026-12-01T00:09:14Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento",
+    "inovacao"
+   ],
+   "escopo": "Global",
+   "pontos": 31,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
    "id": "c2d6457131f3",
    "titulo": "Educação superior e os desafios de formar mais brasileiros",
    "url": "https://jornaldaparaiba.com.br/espaco-opiniao/educacao-superior-e-os-desafios-de-formar-mais-brasileiros",
@@ -106,7 +128,7 @@
    "escopo": "Paraíba",
    "pontos": 30,
    "urgente": false,
-   "relevancia": "alta",
+   "relevancia": "media",
    "origem": "auto"
   },
   {
@@ -164,27 +186,6 @@
     "ciquanta",
     "fomento",
     "internacional"
-   ],
-   "escopo": "Global",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "03103f6f808d",
-   "titulo": "European Commission Proposes EU Quantum Act and Sovereign Tech Equity Fund to Scale Industrial Capacity by 2030",
-   "url": "https://quantumcomputingreport.com/european-commission-proposes-eu-quantum-act-and-sovereign-tech-equity-fund-to-scale-industrial-capacity-by-2030",
-   "resumo": "The European Commission has proposed the EU Quantum Act, a legislative framework for quantum technologies, and a €50 billion Sovereign Tech Equity Fund to boost industrial capacity by 2030. This initiative aims to align national and EU programs, address the private growth-capital gap, and establish global industrial…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-11-26",
-   "imagem": "",
-   "coletadoEm": "2026-11-26T19:27:25Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "fomento"
    ],
    "escopo": "Global",
    "pontos": 30,
@@ -430,7 +431,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-11-30T20:12:33-03:00",
+ "geradoEm": "2026-11-30T21:10:27-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -661,7 +662,7 @@
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 7,
+   "itens": 6,
    "feed": "https://confap.org.br/news/feed/",
    "via": "feed",
    "obs": ""
@@ -742,7 +743,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 7,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -788,8 +789,8 @@
    "nome": "Horizontes de Inovação",
    "ok": true,
    "itens": 1,
-   "feed": "https://horizontesdeinovacao.pb.gov.br/feed/",
-   "via": "feed",
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -814,7 +815,7 @@
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
-   "itens": 7,
+   "itens": 6,
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "via": "feed",
    "obs": ""
@@ -850,7 +851,7 @@
    "id": "ipea",
    "nome": "Ipea",
    "ok": true,
-   "itens": 40,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1057,7 +1058,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 6,
+   "itens": 5,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1066,7 +1067,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 18,
+   "itens": 17,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1075,7 +1076,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 27,
+   "itens": 23,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1108,10 +1109,10 @@
    "obs": ""
   },
   {
-   "id": "governo-pb",
-   "nome": "Portal do Governo da Paraíba",
+   "id": "pmcg",
+   "nome": "Prefeitura de Campina Grande",
    "ok": true,
-   "itens": 1,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1129,7 +1130,7 @@
    "id": "quanta",
    "nome": "Quanta Magazine",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "https://api.quantamagazine.org/feed/",
    "via": "feed",
    "obs": ""
@@ -1189,15 +1190,6 @@
    "obs": ""
   },
   {
-   "id": "sebrae-startups",
-   "nome": "Sebrae Startups",
-   "ok": true,
-   "itens": 0,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
-  },
-  {
    "id": "semiengineering",
    "nome": "Semiconductor Engineering",
    "ok": true,
@@ -1210,7 +1202,7 @@
    "id": "serpro",
    "nome": "Serpro",
    "ok": true,
-   "itens": 12,
+   "itens": 14,
    "feed": "https://www.serpro.gov.br/RSS",
    "via": "feed",
    "obs": ""
@@ -1255,7 +1247,7 @@
    "id": "theconversation-br",
    "nome": "The Conversation Brasil",
    "ok": true,
-   "itens": 40,
+   "itens": 35,
    "feed": "https://theconversation.com/br/articles.atom",
    "via": "feed",
    "obs": ""
@@ -1291,7 +1283,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 40,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1421,8 +1413,8 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "pmcg",
-   "nome": "Prefeitura de Campina Grande",
+   "id": "governo-pb",
+   "nome": "Portal do Governo da Paraíba",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1439,6 +1431,14 @@
   {
    "id": "scidev",
    "nome": "SciDev.Net",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "sebrae-startups",
+   "nome": "Sebrae Startups",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1476,5 +1476,5 @@
   "area": "Eletromagnetismo",
   "formula": "f ≈ 2,45 GHz"
  },
- "capa": "capa-2026-11-30-2012.png"
+ "capa": "capa-2026-11-30-2110.png"
 }
