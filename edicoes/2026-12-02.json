@@ -453,7 +453,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-02T04:38:12-03:00",
+ "geradoEm": "2026-12-02T06:06:52-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -468,7 +468,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 35,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -612,7 +612,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 12,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -756,7 +756,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -765,7 +765,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 12,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -837,7 +837,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 38,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1089,7 +1089,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 26,
+   "itens": 30,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1499,5 +1499,5 @@
   "area": "Cosmologia",
   "formula": "≈ 10²² estrelas"
  },
- "capa": "capa-2026-12-02-0438.png"
+ "capa": "capa-2026-12-02-0606.png"
 }

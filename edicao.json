@@ -453,7 +453,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-02T04:38:12-03:00",
+ "geradoEm": "2026-12-02T06:06:52-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -468,7 +468,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 35,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -612,7 +612,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 12,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -756,7 +756,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -765,7 +765,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 12,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -837,7 +837,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 38,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1089,7 +1089,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 26,
+   "itens": 30,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1500,7 +1500,7 @@
   "formula": "≈ 10²² estrelas"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-02-0438.png",
+ "capa": "capa-2026-12-02-0606.png",
  "link": "https://radar.secties.pb.gov.br/edicao/46/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 46\n_Quarta-feira, 2 de dezembro de 2026_\n\n*SECRETÁRIO CLASSIFICA COMPUTADORES QUÂNTICOS COMO UMA ‘QUESTÃO DE SOBERANIA’*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. 33ª edição do Encontro de Iniciação Científica debate uso da inteligência artificial na pesquisa e os desafios da ética _(UEPB)_\n2. UFPB de Portas Abertas aproxima alunos da educação básica da Universidade _(UFPB)_\n3. 16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Museu de Arte Popular da Paraíba recebe Feira da Diversidade com programação que enfatiza arte, cultura e empreendedorismo\n*Brasil:* Hub GovTech Paraná gradua 57 startups no primeiro ciclo do seu Programa de Aceleração\n*Mundo:* Method Cuts Quantum Error Rate More Than 100-Fold in Simulations\n\n> *Você sabia?* Há mais estrelas no universo observável do que grãos de areia em todas as praias da Terra.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/46/"
 }
