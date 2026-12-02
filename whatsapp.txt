@@ -1,20 +1,20 @@
-*RADAR SECTIES*  |  Edição nº 45
-_Segunda-feira, 30 de novembro de 2026_
+*RADAR SECTIES*  |  Edição nº 46
+_Quarta-feira, 2 de dezembro de 2026_
 
-*THALES ALENIA SPACE ADVANCES EUROPE’S QUANTUM SATELLITE COMMUNICATIONS PROJECT*
+*SECRETÁRIO CLASSIFICA COMPUTADORES QUÂNTICOS COMO UMA ‘QUESTÃO DE SOBERANIA’*
 > 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.
 
 *O QUE PEDE ATENÇÃO HOJE*
-1. Programa de Pós-graduação em Psicologia da Saúde realiza 2º Encontro de Autoavaliação e Planejamento Estratégico _(UEPB)_
-2. Campina Grande abre Natal Iluminado, que movimentou R$ 105 milhões em 2025 _(Paraíba Business)_
-3. Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction _(Quantum Computing Report)_
+1. 33ª edição do Encontro de Iniciação Científica debate uso da inteligência artificial na pesquisa e os desafios da ética _(UEPB)_
+2. UFPB de Portas Abertas aproxima alunos da educação básica da Universidade _(UFPB)_
+3. 16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing _(The Quantum Insider)_
 
 *NA PARAÍBA, NO BRASIL E NO MUNDO*
-*Paraíba:* Consuni aprova criação de Residência Multiprofissional em Atenção à Saúde da Mulher e propostas de mestrados e doutorados
-*Brasil:* IA muda o jogo para startups que vendem software como serviço
-*Mundo:* SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027
+*Paraíba:* Museu de Arte Popular da Paraíba recebe Feira da Diversidade com programação que enfatiza arte, cultura e empreendedorismo
+*Brasil:* Hub GovTech Paraná gradua 57 startups no primeiro ciclo do seu Programa de Aceleração
+*Mundo:* Method Cuts Quantum Error Rate More Than 100-Fold in Simulations
 
-> *Você sabia?* O micro-ondas não esquenta a comida de dentro para fora. Ele aquece a água dos primeiros centímetros, e o resto vem por condução.
+> *Você sabia?* Há mais estrelas no universo observável do que grãos de areia em todas as praias da Terra.
 
-*Leia a edição completa*, com 20 notícias:
-https://radar.secties.pb.gov.br/edicao/45/
+*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:
+https://radar.secties.pb.gov.br/edicao/46/
