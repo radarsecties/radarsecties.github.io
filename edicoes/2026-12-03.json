@@ -3,7 +3,7 @@
  "numero": 47,
  "modo": "automatico",
  "destaque": "FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba. Também em destaque: FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION; e MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02.",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba. Também em destaque: FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION; e MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02.",
  "itens": [
   {
    "id": "816a81cb214b",
@@ -259,6 +259,27 @@
    "origem": "auto"
   },
   {
+   "id": "efb2978cd820",
+   "titulo": "PF investiga desvio de R$ 2,2 milhões da Caixa Econômica Federal na Paraíba",
+   "url": "https://jornaldaparaiba.com.br/cotidiano/pf-investiga-desvio-de-r-22-milhoes-da-caixa-economica-federal-na-paraiba",
+   "resumo": "Reprodução / PF A Polícia Federal deflagrou, nesta quinta-feira (3), uma operação para investigar um possível desvio de recursos da Caixa Econômica Federal na Paraíba. A ação cumpriu mandados de busca e apreensão nos municípios de Sertãozinho e Duas Estradas, no Agreste do estado.A investigação apura irregularidades…",
+   "fonte": "Jornal da Paraíba",
+   "fonteId": "jornaldaparaiba",
+   "dataPub": "2026-12-03",
+   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/pf-investiga-desvio-de-r-22-milhoes-da-caixa-econo0022304300202612030916-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fpf-investiga-desvio-de-r-22-milhoes-da-caixa-econo0022304300202612030916.jpg%3Fxid%3D1245253&amp;xid=1245253",
+   "coletadoEm": "2026-12-03T13:32:48Z",
+   "tipo": "evento",
+   "programas": [
+    "fomento",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 31,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "c722cfaa0b41",
    "titulo": "Banda larga: Claro ultrapassa 12 milhões de acessos e Starlink bate 1 milhão",
    "url": "https://teletime.com.br/02/12/2026/banda-larga-outubro-claro-starlink",
@@ -318,7 +339,7 @@
    "escopo": "Paraíba",
    "pontos": 30,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -403,27 +424,6 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "f1db85859e78",
-   "titulo": "IA: riscos ligados à privacidade lideram preocupações de brasileiros",
-   "url": "https://consecti.org.br/ia-riscos-ligados-a-privacidade-lideram-preocupacoes-de-brasileiros",
-   "resumo": "Uso indevido de dados pessoais recebe maior destaque A coleta de dados pessoais sem controle é a preocupação em relação à inteligência artificial (IA) mais citada por brasileiros na segunda edição da pesquisa Consumo e Uso de Inteligência Artificial no Brasil, feita pela Fundação Itaú. Ao todo, 49% dos entrevistados…",
-   "fonte": "Consecti",
-   "fonteId": "consecti",
-   "dataPub": "2026-12-03",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711011&amp;o=node",
-   "coletadoEm": "2026-12-03T12:21:09Z",
-   "tipo": "seguranca",
-   "programas": [
-    "secretaria2030",
-    "seguranca"
-   ],
-   "escopo": "Nacional",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
@@ -436,7 +436,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-03T09:22:40-03:00",
+ "geradoEm": "2026-12-03T10:35:05-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -529,6 +529,15 @@
    "obs": ""
   },
   {
+   "id": "anatel",
+   "nome": "Anatel",
+   "ok": true,
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
@@ -595,7 +604,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 7,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -694,7 +703,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 22,
+   "itens": 21,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -721,7 +730,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 8,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -739,7 +748,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 10,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -784,7 +793,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 5,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -856,9 +865,9 @@
    "id": "sbpc",
    "nome": "Jornal da Ciência",
    "ok": true,
-   "itens": 10,
-   "feed": "http://www.jornaldaciencia.org.br/feed/",
-   "via": "feed",
+   "itens": 29,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -874,7 +883,7 @@
    "id": "unicamp",
    "nome": "Jornal da Unicamp",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1036,7 +1045,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1054,7 +1063,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 33,
+   "itens": 34,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1102,6 +1111,15 @@
    "itens": 10,
    "feed": "https://campinagrande.pb.gov.br/feed/",
    "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": true,
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1270,7 +1288,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 40,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1303,6 +1321,15 @@
    "obs": ""
   },
   {
+   "id": "xinhua",
+   "nome": "Xinhua Ciência",
+   "ok": true,
+   "itens": 4,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "auniao",
    "nome": "A União",
    "ok": false,
@@ -1313,14 +1340,6 @@
   {
    "id": "cas",
    "nome": "Academia Chinesa de Ciências",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "anatel",
-   "nome": "Anatel",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1415,14 +1434,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "pmjp",
-   "nome": "Prefeitura de João Pessoa",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "radiotabajara",
    "nome": "Rádio Tabajara",
    "ok": false,
@@ -1461,14 +1472,6 @@
    "itens": 0,
    "feed": null,
    "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "xinhua",
-   "nome": "Xinhua Ciência",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
   }
  ],
  "curiosidade": {
@@ -1478,5 +1481,5 @@
   "area": "Biofísica",
   "formula": "luz ultrafraca, invisível a olho nu"
  },
- "capa": "capa-2026-12-03-0922.png"
+ "capa": "capa-2026-12-03-1035.png"
 }
