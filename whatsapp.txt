@@ -1,20 +1,20 @@
-*RADAR SECTIES*  |  Edição nº 46
-_Quarta-feira, 2 de dezembro de 2026_
+*RADAR SECTIES*  |  Edição nº 47
+_Quinta-feira, 3 de dezembro de 2026_
 
-*SECRETÁRIO CLASSIFICA COMPUTADORES QUÂNTICOS COMO UMA ‘QUESTÃO DE SOBERANIA’*
-> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.
+*FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION*
+> 20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba.
 
 *O QUE PEDE ATENÇÃO HOJE*
-1. 33ª edição do Encontro de Iniciação Científica debate uso da inteligência artificial na pesquisa e os desafios da ética _(UEPB)_
-2. UFPB de Portas Abertas aproxima alunos da educação básica da Universidade _(UFPB)_
-3. 16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing _(The Quantum Insider)_
+1. Coordenação do 33º ENIC informa sobre cancelamento de minicurso sobre fundamentos de IA na revisão de literatura _(UEPB)_
+2. *Prazo:* MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02 _(CNPq)_
+3. Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement _(The Quantum Insider)_
 
 *NA PARAÍBA, NO BRASIL E NO MUNDO*
-*Paraíba:* Museu de Arte Popular da Paraíba recebe Feira da Diversidade com programação que enfatiza arte, cultura e empreendedorismo
-*Brasil:* Hub GovTech Paraná gradua 57 startups no primeiro ciclo do seu Programa de Aceleração
-*Mundo:* Method Cuts Quantum Error Rate More Than 100-Fold in Simulations
+*Paraíba:* Reitoria revoga portaria e estabelece ponto facultativo na Universidade Estadual da Paraíba nos dias 7 e 8 de dezembro
+*Brasil:* TCU revoga cautelar e permite avanço da IA Soberana com acordo MeetKai Brasil e Serpro
+*Mundo:* Alice & Bob Joins HPE-Led Quantum Scaling Alliance
 
-> *Você sabia?* Há mais estrelas no universo observável do que grãos de areia em todas as praias da Terra.
+> *Você sabia?* Seu corpo brilha. Só que a luz é mil vezes fraca demais para os olhos perceberem.
 
-*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:
-https://radar.secties.pb.gov.br/edicao/46/
+*Leia a edição completa*, com 20 notícias:
+https://radar.secties.pb.gov.br/edicao/47/
