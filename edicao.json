@@ -447,7 +447,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-04T15:49:16-03:00",
+ "geradoEm": "2026-12-04T16:46:56-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -597,7 +597,7 @@
    "id": "iadb",
    "nome": "BID",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -606,7 +606,7 @@
    "id": "bndes",
    "nome": "BNDES",
    "ok": true,
-   "itens": 35,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -615,7 +615,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 8,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -714,7 +714,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 18,
+   "itens": 20,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -759,7 +759,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 13,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -786,7 +786,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -831,7 +831,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 38,
+   "itens": 31,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -858,7 +858,7 @@
    "id": "ipea",
    "nome": "Ipea",
    "ok": true,
-   "itens": 32,
+   "itens": 35,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -930,7 +930,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 28,
+   "itens": 26,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -939,7 +939,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 39,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1074,7 +1074,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 17,
+   "itens": 18,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1137,7 +1137,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 6,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1200,7 +1200,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1285,15 +1285,6 @@
    "feed": "https://thequantuminsider.com/feed/",
    "via": "feed",
    "obs": ""
-  },
-  {
-   "id": "the",
-   "nome": "Times Higher Education",
-   "ok": true,
-   "itens": 0,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "uepb",
@@ -1462,6 +1453,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "the",
+   "nome": "Times Higher Education",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "ufcg",
    "nome": "UFCG",
    "ok": false,
@@ -1494,7 +1493,7 @@
   "formula": "sólido amorfo"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-04-1549.png",
+ "capa": "capa-2026-12-04-1646.png",
  "link": "https://radar.secties.pb.gov.br/edicao/48/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 48\n_Sexta-feira, 4 de dezembro de 2026_\n\n*QUINZE EMPRESAS DA PARAÍBA TERÃO APOIO PARA DESENVOLVER NOVAS TECNOLOGIAS*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Livro da EDUEPB é escolhido para ser utilizado em escolas da rede municipal de ensino de Campina Grande _(UEPB)_\n2. FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION _(UFPB)_\n3. Florida State University Opens Quantum Networking Testbed _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Mulheres da Ciência: projeto de extensão combate o sexismo e promove visibilidade científica em diferentes municípios\n*Brasil:* Chamada de R$ 9 mi vai credenciar Institutos Federais como unidades de inovação\n*Mundo:* Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it\n\n> *Você sabia?* Vidro não é um líquido que escorre devagar. Vitrais antigos são mais grossos embaixo por causa de como eram fabricados.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/48/"
 }
