@@ -1,36 +1,77 @@
 {
- "data": "2026-12-03",
- "numero": 47,
+ "data": "2026-12-04",
+ "numero": 48,
  "modo": "automatico",
- "destaque": "FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba. Também em destaque: FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION; e MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02.",
+ "destaque": "Quinze empresas da Paraíba terão apoio para desenvolver novas tecnologias",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba. Também em destaque: Quinze empresas da Paraíba terão apoio para desenvolver novas tecnologias; e FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION.",
  "itens": [
   {
-   "id": "816a81cb214b",
-   "titulo": "Coordenação do 33º ENIC informa sobre cancelamento de minicurso sobre fundamentos de IA na revisão de literatura",
-   "url": "https://uepb.edu.br/coordenacao-do-33o-enic-informa-sobre-cancelamento-de-minicurso-sobre-fundamentos-de-ia-na-revisao-de-literatura",
-   "resumo": "A Coordenação do 33º Encontro de Iniciação Científica (ENIC) da Universidade Estadual da Paraíba (UEPB) informa, a todos(as) os(as) participantes que o minicurso “Fundamentos de IA na Revisão de Literatura: Uso de Consensus, SciSpace e Litmaps na Busca e Análise de Artigos Científicos”, foi cancelado. A medida foi…",
+   "id": "a1c682136e1f",
+   "titulo": "Livro da EDUEPB é escolhido para ser utilizado em escolas da rede municipal de ensino de Campina Grande",
+   "url": "https://uepb.edu.br/livro-da-eduepb-e-escolhido-para-ser-utilizado-em-escolas-da-rede-municipal-de-ensino-de-campina-grande",
+   "resumo": "Após ser selecionado para integrar a lista dos novos livros didáticos nacionais da Editora FTD Educação, uma das principais fornecedoras de materiais educacionais do Programa Nacional do Livro Didático (PNLD) no Brasil, o livro “Versos de Impulso”, publicado pela Editora da Universidade Estadual da Paraíba (EDUEPB)…",
    "fonte": "UEPB",
    "fonteId": "uepb",
-   "dataPub": "2026-12-02",
-   "imagem": "",
-   "coletadoEm": "2026-12-03T12:20:25Z",
+   "dataPub": "2026-12-03",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Versos-de-Impulso-Capa.jpg",
+   "coletadoEm": "2026-12-04T18:47:13Z",
    "tipo": "ensino",
    "programas": [
     "ensino",
-    "secretaria2030",
     "transversal"
    ],
    "escopo": "Paraíba",
-   "pontos": 38,
+   "pontos": 40,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "af00fabd8d76",
+   "id": "e34dce0a6fb2",
+   "titulo": "Quinze empresas da Paraíba terão apoio para desenvolver novas tecnologias",
+   "url": "https://paraibabusiness.com.br/quinze-empresas-da-paraiba-terao-apoio-para-desenvolver-novas-tecnologias",
+   "resumo": "Quinze empresas de seis municípios paraibanos integram a primeira relação de contratadas do Programa Centelha 3 Paraíba. Os projetos abrangem inteligência artificial, jogos digitais, biotecnologia, compras públicas e soluções ambientais. A lista foi publicada pela Fundação de Apoio à Pesquisa do Estado da Paraíba…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-04",
+   "imagem": "",
+   "coletadoEm": "2026-12-04T18:47:19Z",
+   "tipo": "oficial",
+   "programas": [
+    "secretaria2030",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 39,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "49d00940348f",
+   "titulo": "Mulheres da Ciência: projeto de extensão combate o sexismo e promove visibilidade científica em diferentes municípios",
+   "url": "https://uepb.edu.br/mulheres-da-ciencia-projeto-de-extensao-combate-o-sexismo-e-promove-visibilidade-cientifica-em-diferentes-municipios",
+   "resumo": "O projeto de extensão Mulheres da Ciência (MDC) desenvolve ações voltadas ao incentivo, ingresso e permanência de mulheres nas áreas de Computação, Física e Matemática. Surgido em 2023, no Câmpus VII da Universidade Estadual da Paraíba (UEPB), localizado em Patos, antes denominado Mulheres da Computação, ampliou sua…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-04",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Projeto-MDC-4.png",
+   "coletadoEm": "2026-12-04T18:47:13Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 38,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "916769e90249",
    "titulo": "FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRC1MWFZHV1Y0dHNQOG9GbFo5WUItaW5NOGtUU19RR25PbXFnSjgzNTdXU0llUE9ZbjVBOFdTRnktVGQ3UUIyVTdheEFiSFhpWFYyV1BhcXlmRlVSUVVWbWhKcGY1UF9FUEhyMDREX1c0VTRDUXVwSlJOV1VPUElReEFIUDZzdFYySHZXQzRmb28xamdPRGlYRFU0TTlOeE1GVElz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTW5pU0U2b3JYVWM3TnRqTkl1QVhLSjd5ZkVnWWhHeEtSNERiOGFIeE9TQnYtT2h2anVBRERMWnFxaUw1WmZFVDRyQlBNbXoxMmdleE94US03RndsYm1uTE9ldXdwSVlxQ1N3LVFSdWk1ZHBybk1mQVk5am12TTRqbkh5andXYnpsYk9ZUlVkb3NUa3JhYWx6N1BfN3JlSUkyWS1mdGoxZ2xwLThublZmaFFEd1VfZ3hHa2tZSk82SzRqc3c?oc=5",
    "resumo": "",
    "fonte": "UFPB",
    "fonteId": "ufpb",
@@ -49,9 +90,219 @@
    "origem": "auto"
   },
   {
-   "id": "52adba30d9a0",
-   "titulo": "MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRklaNnFULU1QVE5aQjRiU1lGYzFFYmc2QWFWZTZOQTRXU1hRVEUwYkRqWXdYM2dsQ21oYlRuRy1UeXFtNmVTbnEyTnp3ZkJqaDBlTjUxald5UWZ2TG5UaDRVbHFWLXRKUzdPMnV6MjU2ZnpuRi1JbUVsQTBCZjBNaGtacTJOQ0t3cjEyZW5oSjBOMi1LLUw1bkhGMTEyczJ4Nnp1TzBlaHlDU284aFhUenhkeDNmOXp1dVV6emQ4T3N0M1lPTV9LRC1DcHVHNk1nemE5ZTdTZ0QtUklsRFVHNmZlbkVGdkpmT3pQaEExdHR4dldTTHVaYlY4cDhmRlN2LTIzREZHdGF2WFcxb21sTU9PSEhZSms3eDBWTUxxS2RxNlU2MW04QzRLNk0?oc=5",
+   "id": "faf41ac9b453",
+   "titulo": "Florida State University Opens Quantum Networking Testbed",
+   "url": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed",
+   "resumo": "Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as FSU-QNet and describes it as the first multi-node, heterogeneous quantum…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-04",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_20-25.png",
+   "coletadoEm": "2026-12-04T18:47:50Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "ensino"
+   ],
+   "escopo": "Global",
+   "pontos": 37,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "96f4bd774f1b",
+   "titulo": "Reitoria publica portaria que altera expediente na Universidade Estadual da Paraíba na próxima segunda-feira (7)",
+   "url": "https://uepb.edu.br/reitoria-publica-portaria-que-altera-expediente-na-universidade-estadual-da-paraiba-na-proxima-segunda-feira-7",
+   "resumo": "A Universidade Estadual da Paraíba (UEPB) terá expediente administrativo remoto e atividades acadêmicas assíncronas na segunda-feira (7), no Câmpus I, em Campina Grande. A medida antecede o feriado municipal de Nossa Senhora da Conceição, celebrado na terça-feira (8), e está prevista na Portaria 185/2026, assinada…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-02",
+   "imagem": "",
+   "coletadoEm": "2026-12-03T12:20:25Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 36,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "ccddff845054",
+   "titulo": "Concurso Prefeitura de Santa Luzia: edital é aberto com 168 vagas e salários de até R$ 5 mil",
+   "url": "https://jornaldaparaiba.com.br/vamos-trabalhar/concurso-prefeitura-santa-luzia-pb-2026",
+   "resumo": "Concurso Prefeitura de Santa Luzia: edital é aberto com 168 vagas e salários de até R$ 5 mil - Foto: Freepik. A Prefeitura de Santa Luzia, no Sertão da Paraíba, lançou o edital de um concurso público com 168 vagas para cargos de níveis fundamental incompleto, médio, técnico e superior. As inscrições começam às 8h do…",
+   "fonte": "Jornal da Paraíba",
+   "fonteId": "jornaldaparaiba",
+   "dataPub": "2026-12-03",
+   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/170000/500x0/Concurso-da-prefeitura-de-Soledade-edital-inscrica0017268500202405091802-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F170000%2FConcurso-da-prefeitura-de-Soledade-edital-inscrica0017268500202405091802.jpg%3Fxid%3D1245312&amp;xid=1245312",
+   "coletadoEm": "2026-12-04T18:47:18Z",
+   "tipo": "edital",
+   "programas": [
+    "transversal",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 36,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "cfca6e48d326",
+   "titulo": "Chamada de R$ 9 mi vai credenciar Institutos Federais como unidades de inovação",
+   "url": "https://embrapii.org.br/chamada-de-r-9-mi-vai-credenciar-institutos-federais-como-unidades-de-inovacao",
+   "resumo": "Parceria entre MEC e Embrapii fortalece projetos de pesquisa, desenvolvimento e inovação com a indústria A Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii), em parceria com o Ministério da Educação (MEC), anunciou nesta quinta-feira (3), chamada pública para o credenciamento de até três novas Unidades…",
+   "fonte": "Embrapii",
+   "fonteId": "embrapii",
+   "dataPub": "2026-12-04",
+   "imagem": "",
+   "coletadoEm": "2026-12-04T18:47:36Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 35,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "43db293e403a",
+   "titulo": "IA da UFCG vai testar diagnóstico climático em dez cidades da Paraíba",
+   "url": "https://paraibabusiness.com.br/ia-da-ufcg-vai-testar-diagnostico-climatico-em-dez-cidades-da-paraiba",
+   "resumo": "Uma tecnologia desenvolvida a partir de pesquisa de doutorado na Universidade Federal de Campina Grande (UFCG) pretende levar inteligência artificial ao planejamento climático de municípios paraibanos. Batizada de GEEnius – Inteligência Climática Municipal, a plataforma foi selecionada pelo Programa Centelha III PB e…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-03",
+   "imagem": "",
+   "coletadoEm": "2026-12-03T12:20:34Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "secretaria2030",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 35,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "a8039cca24e6",
+   "titulo": "Prazo para concorrer a vagas no Colégio da Polícia Militar de João Pessoa termina nesta sexta (4)",
+   "url": "https://jornaldaparaiba.com.br/educacao/prazo-para-concorrer-a-vagas-no-colegio-da-policia-militar-de-joao-pessoa-termina-nesta-sexta-4",
+   "resumo": "Colégio Militar em João Pessoa. Jornal da Paraíba O prazo de inscrição para os estudantes que desejam realizar o ano letivo de 2027 no Colégio da Polícia Militar, em João Pessoa, se encerra nesta sexta-feira (4). Ao todo, são oferecidas 180 vagas para o ingresso de novos estudantes no 6º Ano do Ensino Fundamental.LEIA…",
+   "fonte": "Jornal da Paraíba",
+   "fonteId": "jornaldaparaiba",
+   "dataPub": "2026-12-04",
+   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/prazo-para-concorrer-a-vagas-no-colegio-da-policia0022308200202612041353-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fprazo-para-concorrer-a-vagas-no-colegio-da-policia0022308200202612041353.png%3Fxid%3D1245449&amp;xid=1245449",
+   "coletadoEm": "2026-12-04T18:47:18Z",
+   "tipo": "edital",
+   "programas": [
+    "transversal",
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 35,
+   "urgente": true,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "b3408f7dc980",
+   "titulo": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUdqQURSLW5jSnAtYjB6S2hjakx1MnVoakNxclFDRldNZ3JlbE5Bb183eXpqUWJkM21VaHpxdDF5RUpvQVlXSkZNUFo2ZjFwYXRNQTJyZ0FiOGZKdzRkcGd6SFVKTXg5UEF3TWdYZDYyS0U2RXEyRERHN2owbldlenJfd2Fwb2wzNzJyVGhIYXBpZjAwZk9JZnExckNYaWxaS3FMTF9FeGFEdXdTV1FFX1VGMlptSXhpZzgtdFB1VQ?oc=5",
+   "resumo": "",
+   "fonte": "MCTI",
+   "fonteId": "mcti",
+   "dataPub": "2026-12-03",
+   "imagem": "",
+   "coletadoEm": "2026-12-04T18:47:30Z",
+   "tipo": "inovacao",
+   "programas": [
+    "fomento",
+    "inovacao"
+   ],
+   "escopo": "Nacional",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "c4f2a63d2601",
+   "titulo": "Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it",
+   "url": "https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it",
+   "resumo": "“Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data. On a box of detergent, it’s a brand name. In a pitch for cybersecurity products, it can suggest a level of protection a buyer may have trouble verifying. A cybersecurity vendor can call its product…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-04",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Quantum-washing-washed-away.png",
+   "coletadoEm": "2026-12-04T18:47:50Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "seguranca"
+   ],
+   "escopo": "Global",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "09fd89a046e3",
+   "titulo": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
+   "url": "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development",
+   "resumo": "Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining Quantum Key Distribution (QKD) with Post-Quantum Cryptography (PQC). The value of the agreement…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-04",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_13-44.png",
+   "coletadoEm": "2026-12-04T18:47:50Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "a23e85e0386a",
+   "titulo": "ParityQC and University of Innsbruck Chart NISQ-to-Fault-Tolerance Roadmap for Exchange-Only Spin Qubits",
+   "url": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-chart-nisq-to-fault-tolerance-roadmap-for-exchange-only-spin-qubits",
+   "resumo": "ParityQC and the University of Innsbruck have developed a roadmap for exchange-only (EO) semiconductor spin qubits, outlining their potential from near-term applications to fault-tolerant quantum computing. Their research demonstrates that EO qubits can efficiently execute quantum algorithms, with significant…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-04",
+   "imagem": "",
+   "coletadoEm": "2026-12-04T18:47:50Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "ensino"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "4f79f3965fa9",
+   "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmNUMVI5dkFBVGJzZERTQkN0OExTeGNXTXlTQXhSM1o1R0JNdzBOY0VKdy0ySGxOU1AySXUzbVotM0o3NDF1bTd2YkgzNnhfVU51dy1YQ3dYMkhPVmlsQVZZaWJBVUVDSEpWNWVUZzFLdkpGeG5FbnpSc3N4VzVaazhoZnFKRE4xclVWSEhqWmNMMjdUc1FfVXl0V0tFZ1hrX3BkenR1X0hFUEZOcXZCbEFNVE1Cc2RfN0pTag?oc=5",
    "resumo": "",
    "fonte": "CNPq",
    "fonteId": "cnpq",
@@ -65,162 +316,37 @@
     "inovacao"
    ],
    "escopo": "Nacional",
-   "pontos": 37,
-   "urgente": true,
-   "relevancia": "alta",
+   "pontos": 32,
+   "urgente": false,
+   "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "0d8db6b613c0",
-   "titulo": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
-   "url": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement",
-   "resumo": "Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, cryptographic key management, and network control…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
+   "id": "98f636cd353f",
+   "titulo": "MCTI destina R$ 4,4 milhões à computação confidencial para treinamento de IA",
+   "url": "https://telesintese.com.br/mcti-destina-r-44-milhoes-a-computacao-confidencial-para-treinamento-de-ia",
+   "resumo": "Acordo com a Softex prevê desenvolvimento de plataforma para treinamento de modelos de inteligência artificial em um prazo de 20 meses O post MCTI destina R$ 4,4 milhões à computação confidencial para treinamento de IA apareceu primeiro em TeleSíntese .",
+   "fonte": "Tele.Síntese",
+   "fonteId": "telesintese",
    "dataPub": "2026-12-03",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_16-12.png",
-   "coletadoEm": "2026-12-03T12:21:21Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "seguranca"
-   ],
-   "escopo": "Global",
-   "pontos": 37,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "45452dd2b770",
-   "titulo": "Reitoria revoga portaria e estabelece ponto facultativo na Universidade Estadual da Paraíba nos dias 7 e 8 de dezembro",
-   "url": "https://uepb.edu.br/reitoria-revoga-portaria-e-estabelece-ponto-facultativo-na-universidade-estadual-da-paraiba-nos-dias-7-e-8-de-dezembro",
-   "resumo": "A Reitoria da Universidade Estadual da Paraíba (UEPB) publicou a Portaria 193/2026 que estabelece ponto facultativo na Instituição nos dias 7 e 8 de dezembro, revogando a Portaria 185/2026. O documento considera a Portaria nº 878/2026/SEAD, de 2 de dezembro de 2026, do Governo do Estado da Paraíba, que faculta os…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-03",
-   "imagem": "",
-   "coletadoEm": "2026-12-03T12:20:25Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 36,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "70c285504ff6",
-   "titulo": "Pesquisadores da UEPB criam rede plural focada em decolonialidades, saberes ancestrais e pensamento crítico",
-   "url": "https://uepb.edu.br/pesquisadores-da-uepb-criam-rede-plural-focada-em-decolonialidades-saberes-ancestrais-e-pensamento-critico",
-   "resumo": "Ideia e planejamento vêm de um bom tempo, mas foi na tarde desta terça-feira (1º) que docentes, discentes e pesquisadores(as) da Universidade Estadual da Paraíba (UEPB) se reuniram para discutir a criação da Rede Pluriversa, com o objetivo de encadear pesquisas decoloniais, saberes ancestrais e pensamento crítico em…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-02",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Rede-Pluriversa-4.jpeg",
-   "coletadoEm": "2026-12-03T12:20:25Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 36,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "ad17a8911351",
-   "titulo": "Lei muda regras de promoção de policiais e bombeiros militares na Paraíba e exige ensino superior",
-   "url": "https://jornaldaparaiba.com.br/cotidiano/lei-muda-regras-de-promocao-de-policiais-e-bombeiros-militares-na-paraiba-e-exige-ensino-superior",
-   "resumo": "Lei muda regras de promoção de policiais e bombeiros militares na Paraíba e exige ensino superior. (Foto: Reprodução/Polícia Militar) Uma nova lei promulgada pela Assembleia Legislativa da Paraíba (ALPB) passou a exigir diploma de ensino superior para o ingresso na Polícia Militar e no Corpo de Bombeiros do estado. O…",
-   "fonte": "Jornal da Paraíba",
-   "fonteId": "jornaldaparaiba",
-   "dataPub": "2026-12-02",
-   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/2-turno-tera-seguranca-reforcada-nas-comemoracoes-0022198700202610251031-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2F2-turno-tera-seguranca-reforcada-nas-comemoracoes-0022198700202610251031.jpg%3Fxid%3D1245125&amp;xid=1245125",
-   "coletadoEm": "2026-12-03T12:20:31Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 35,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "7b05318b9d81",
-   "titulo": "TCU revoga cautelar e permite avanço da IA Soberana com acordo MeetKai Brasil e Serpro",
-   "url": "https://convergenciadigital.com.br/governo/tcu-revoga-cautelar-e-permite-avanco-da-ia-soberana-com-acordo-meetkai-brasil-e-serpro",
-   "resumo": "Plataforma nacional tem um investimento estimado em R$ 31,4 milhões em um prazo de cinco anos. A iniciativa da IA Soberana prevê modelos de linguagem adaptados ao português, processamento de dados em território brasileiro e transferência de tecnologia à estatal de TI do governo.",
-   "fonte": "Convergência Digital",
-   "fonteId": "convergencia",
-   "dataPub": "2026-12-02",
-   "imagem": "",
-   "coletadoEm": "2026-12-03T12:21:12Z",
+   "imagem": "https://telesintese.com.br/wp-content/uploads/2026/11/MCTI.jpg",
+   "coletadoEm": "2026-12-04T18:47:46Z",
    "tipo": "ia-gov",
    "programas": [
     "secretaria2030",
     "fomento"
    ],
    "escopo": "Nacional",
-   "pontos": 35,
+   "pontos": 31,
    "urgente": true,
-   "relevancia": "alta",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "7e2551d63f82",
-   "titulo": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
-   "url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance",
-   "resumo": "Alice & Bob, leader in fault-tolerant quantum computing, today announced it has joined the Quantum Scaling Alliance (QSA). Launched by HPE in 2025, the coalition brings together leaders from industry, academia, startups and national labs to make quantum computing scalable and practical. Notably, the organization…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-03",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_12-58.png",
-   "coletadoEm": "2026-12-03T12:21:21Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "inovacao"
-   ],
-   "escopo": "Global",
-   "pontos": 34,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "7754b10c5588",
-   "titulo": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
-   "url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery",
-   "resumo": "Qubit Pharmaceuticals, a Paris-based startup that used supercomputers and explored quantum computing to discover drugs, is shutting down, according to reports. The company announced the closure in a LinkedIn post after six years of work on quantum simulation and artificial intelligence for drug discovery. “After 6…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-02",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/x2cooe_mag8.jpg",
-   "coletadoEm": "2026-12-03T12:21:21Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "secretaria2030",
-    "inovacao"
-   ],
-   "escopo": "Global",
-   "pontos": 34,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "1f4a65d8c78a",
-   "titulo": "EuroHPC JU Selects 16 European Quantum Startups for €4 Million ($4.34 Million USD) Quantum Computing Grand Challenge",
-   "url": "https://quantumcomputingreport.com/eurohpc-ju-selects-16-european-quantum-startups-for-e4-million-4-34-million-usd-quantum-computing-grand-challenge",
-   "resumo": "The EuroHPC JU has selected 16 European quantum computing startups for Phase 1 of its Quantum Computing Grand Challenge, providing €4 million in funding to validate prototypes and prepare for integration into European supercomputing infrastructures. This initiative, part of the Horizon Europe program, aims to advance…",
+   "id": "0778b3f58c44",
+   "titulo": "IBM Details Six-Subsystem Hardware Progress Toward 2029 Fault-Tolerant Quantum Starling System",
+   "url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system",
+   "resumo": "IBM Quantum is making significant progress on its Starling fault-tolerant quantum computer, targeting a 2029 release. Key advancements include improved qubit connectivity, higher chip fabrication yield, and the development of custom 2nm decoder ASICs and cryogenic control electronics. These innovations are expected to…",
    "fonte": "Quantum Computing Report",
    "fonteId": "qcreport",
    "dataPub": "2026-12-02",
@@ -229,214 +355,99 @@
    "tipo": "quantica",
    "programas": [
     "ciquanta",
-    "inovacao",
-    "fomento"
+    "inovacao"
    ],
    "escopo": "Global",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "5616f8b8f9cb",
-   "titulo": "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience",
-   "url": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience",
-   "resumo": "IBM has unveiled a three-wave roadmap for post-quantum cryptography (PQC) migration, aiming for enterprise-wide resilience against quantum computers by 2029, ahead of NSA deadlines. The plan integrates NIST-standardized PQC algorithms with hardware protection across its platforms and utilizes automated discovery and…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-03",
-   "imagem": "",
-   "coletadoEm": "2026-12-03T12:21:21Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta"
-   ],
-   "escopo": "Global",
-   "pontos": 32,
-   "urgente": true,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "efb2978cd820",
-   "titulo": "PF investiga desvio de R$ 2,2 milhões da Caixa Econômica Federal na Paraíba",
-   "url": "https://jornaldaparaiba.com.br/cotidiano/pf-investiga-desvio-de-r-22-milhoes-da-caixa-economica-federal-na-paraiba",
-   "resumo": "Reprodução / PF A Polícia Federal deflagrou, nesta quinta-feira (3), uma operação para investigar um possível desvio de recursos da Caixa Econômica Federal na Paraíba. A ação cumpriu mandados de busca e apreensão nos municípios de Sertãozinho e Duas Estradas, no Agreste do estado.A investigação apura irregularidades…",
-   "fonte": "Jornal da Paraíba",
-   "fonteId": "jornaldaparaiba",
-   "dataPub": "2026-12-03",
-   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/pf-investiga-desvio-de-r-22-milhoes-da-caixa-econo0022304300202612030916-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fpf-investiga-desvio-de-r-22-milhoes-da-caixa-econo0022304300202612030916.jpg%3Fxid%3D1245253&amp;xid=1245253",
-   "coletadoEm": "2026-12-03T13:32:48Z",
-   "tipo": "evento",
-   "programas": [
-    "fomento",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
    "pontos": 31,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "c722cfaa0b41",
-   "titulo": "Banda larga: Claro ultrapassa 12 milhões de acessos e Starlink bate 1 milhão",
-   "url": "https://teletime.com.br/02/12/2026/banda-larga-outubro-claro-starlink",
-   "resumo": "Com aquisição da Desktop e adições orgânicas, Claro chegou a 12,131 milhões de assinantes de banda larga em outubro, conforme dados reportados à Anatel; Vivo liderou em adições orgânicas, Starlink bateu oficialmente a marca de 1 milhão de clientes e Alares reportou avanço significativo após compra de provedor",
-   "fonte": "Teletime",
-   "fonteId": "teletime",
-   "dataPub": "2026-12-02",
-   "imagem": "https://teletime.com.br/wp-content/uploads/2024/04/Design-sem-nome-2024-04-10T151344.196-534x462.png",
-   "coletadoEm": "2026-12-03T12:21:13Z",
-   "tipo": "inclusao",
+   "id": "f304e544a056",
+   "titulo": "Chamada investe R$ 150 milhões em pesquisas sobre vulnerabilidades decorrentes de eventos climáticos extremos; inscrições até 01/02",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSGJMMmR5bFlQa1N1ZnhFc2loZ205Ty1qM1NUb3c1YlBvU2lRUmx4Q2tIWENpNVdpVjZFblpMcVNmaTM5X3RnNnFzR2xZWkR2el9UN2kzY0hrSGxpLUlTX2I1VG56WGkxMEp0UGpFcWdLcE9qeWY1SHoxeXN3dmYzQUswYlh2VEFIUjNnWXQ3dy1EOXRnZGwtM3JhTGVfSXUxc0xwLWtDYUxjR0NqVUVMbHVnS3lkRHpOLU5OSzI3UGRrdl80ZDRfdXhZZmJGWGZvUGlEdkJDVkdveUlBeUhBcG1aZXBzRHhWZmEwTHpLU0FvZXBtQkZpS2JURVZ3dU1WbmJVOEpuSWUxRFF6QUlWNEZaWE5TOFRRQTNZdzhNVEJPc1EtcGZ1NQ?oc=5",
+   "resumo": "",
+   "fonte": "CNPq",
+   "fonteId": "cnpq",
+   "dataPub": "2026-12-04",
+   "imagem": "",
+   "coletadoEm": "2026-12-04T18:47:24Z",
+   "tipo": "edital",
    "programas": [
-    "inclusao",
     "fomento"
    ],
    "escopo": "Nacional",
    "pontos": 30,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "2c09a29697f5",
-   "titulo": "Sebrae Startups lança análise especial para avaliar inovação nos 5.574 municípios brasileiros",
-   "url": "https://anprotec.org.br/site/2026/12/sebrae-startups-lanca-analise-especial-para-avaliar-inovacao-nos-5-574-municipios-brasileiros",
-   "resumo": "Análise apresenta 28 indicadores que revelam condições e resultados dos […] O post Sebrae Startups lança análise especial para avaliar inovação nos 5.574 municípios brasileiros apareceu primeiro em Anprotec .",
-   "fonte": "Anprotec",
-   "fonteId": "anprotec",
-   "dataPub": "2026-12-02",
-   "imagem": "https://anprotec.org.br/site/wp-content/uploads/2026/12/Sebrae-Eli-Summit1-scaled-1-300x225.jpg",
-   "coletadoEm": "2026-12-03T12:21:40Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "transversal"
-   ],
-   "escopo": "Nacional",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "1fb09088efda",
-   "titulo": "Operação investiga fraude de R$ 2,2 milhões de correspondente bancário contra a Caixa, na Paraíba",
-   "url": "https://portalcorreio.com.br/operacao-investiga-fraude-de-r-22-milhoes-de-correspondente-bancario-contra-a-caixa-na-paraiba",
-   "resumo": "Uma investigação contra fraude envolvendo um correspondente bancário e a Caixa Econômica Federal foi desencadeada, nesta quinta-feira (3), na Paraíba. A ação acontece nos municípios de Duas Estradas e Sertãozinho, ambos no Brejo paraibano, e apura a apropriação indevida de R$ 2,2 milhões. A operação cumpriu mandados…",
-   "fonte": "Portal Correio",
-   "fonteId": "portalcorreio",
-   "dataPub": "2026-12-03",
-   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2026/06/dc3c2ad944f2ecfdd1c71bb5d6921683.jpeg",
-   "coletadoEm": "2026-12-03T12:20:33Z",
-   "tipo": "evento",
-   "programas": [
-    "fomento",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "2142aaf42766",
-   "titulo": "Cuité recebe I Congresso Paraibano de Neurociência que reunirá cerca de 300 pesquisadores, estudantes e profissionais",
-   "url": "https://portalcorreio.com.br/cuite-recebe-i-congresso-paraibano-de-neurociencia-que-reunira-cerca-de-300-pesquisadores-estudantes-e-profissionais",
-   "resumo": "Começou nesta terça-feira (1º), o I Congresso Paraibano de Neurociências (CONPNEURO), que será realizado no Centro de Educação e Saúde da Universidade Federal de Campina Grande (CES/UFCG), campus Cuité. A expectativa é que cerca de 300 participantes, entre pesquisadores, docentes, estudantes e profissionais de…",
-   "fonte": "Portal Correio",
-   "fonteId": "portalcorreio",
-   "dataPub": "2026-12-01",
-   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2026/12/ec0b4833afdfa029fb4afed7722189c4.jpg",
-   "coletadoEm": "2026-12-02T07:36:29Z",
-   "tipo": "evento",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "0fe201bc83fa",
-   "titulo": "Prefeitura de João Pessoa apresenta orçamento de R$ 6 bilhões para 2027; confira investimentos",
-   "url": "https://www.polemicaparaiba.com.br/politica/prefeitura-de-joao-pessoa-apresenta-orcamento-de-r-6-bilhoes-para-2027-confira-investimentos",
-   "resumo": "Foto: Reprodução/Olenildo Nascimento (CMJP) João Pessoa deverá contar com um orçamento de R$ 6,02 bilhões em 2027. Desse montante, quase R$ 2,8 bilhões estão previstos para as áreas de Saúde e Educação, que concentram cerca de 46% dos recursos. Os números foram apresentados pela Prefeitura nesta terça-feira (1º)…",
-   "fonte": "Polêmica Paraíba",
-   "fonteId": "polemicapb",
-   "dataPub": "2026-12-01",
-   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/55683252147_6dab68d851_k-1024x683-1.jpg",
-   "coletadoEm": "2026-12-02T07:36:30Z",
-   "tipo": "evento",
-   "programas": [
-    "fomento",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "c625cbd4d4f7",
-   "titulo": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-   "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit",
-   "resumo": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […]",
-   "fonte": "SpaceNews",
-   "fonteId": "spacenews",
-   "dataPub": "2026-12-02",
-   "imagem": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&amp;ssl=1",
-   "coletadoEm": "2026-12-02T07:36:57Z",
-   "tipo": "inclusao",
-   "programas": [
-    "astronomia",
-    "inclusao"
-   ],
-   "escopo": "Global",
-   "pontos": 29,
    "urgente": true,
    "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "e3765612a35b",
-   "titulo": "Residência em Games oferece 600 vagas e bolsas de R$ 1 mil na Paraíba com aporte de R$ 3,7 milhões",
-   "url": "https://www.clickpb.com.br/paraiba/residencia-games-paraiba-oferece.html",
-   "resumo": "Apresentado nesta quarta-feira (2) no Festival Funetec 2026, o programa capacita estudantes em desenvolvimento de jogos digitais com 310 horas de formação prática e teórica.",
-   "fonte": "ClickPB",
-   "fonteId": "clickpb",
-   "dataPub": "2026-12-02",
-   "imagem": "https://www.clickpb.com.br/wp-content/uploads/2026/12/residencia-em-games-oferece-600-vagas-e-bolsa-1796238650558-on0r.webp",
-   "coletadoEm": "2026-12-03T12:20:33Z",
-   "tipo": "edital",
+   "id": "f1db85859e78",
+   "titulo": "IA: riscos ligados à privacidade lideram preocupações de brasileiros",
+   "url": "https://consecti.org.br/ia-riscos-ligados-a-privacidade-lideram-preocupacoes-de-brasileiros",
+   "resumo": "Uso indevido de dados pessoais recebe maior destaque A coleta de dados pessoais sem controle é a preocupação em relação à inteligência artificial (IA) mais citada por brasileiros na segunda edição da pesquisa Consumo e Uso de Inteligência Artificial no Brasil, feita pela Fundação Itaú. Ao todo, 49% dos entrevistados…",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-03",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711011&amp;o=node",
+   "coletadoEm": "2026-12-03T12:21:09Z",
+   "tipo": "seguranca",
    "programas": [
-    "fomento",
-    "ensino"
+    "secretaria2030",
+    "seguranca"
+   ],
+   "escopo": "Nacional",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "77024a859ac6",
+   "titulo": "Receitas que Transformam: Prefeitura de Campina Grande encerra 4ª Edição do Projeto idealizado pelo Cras Jeremias e anuncia novidades para 2027",
+   "url": "https://campinagrande.pb.gov.br/receitas-que-transformam-prefeitura-de-campina-grande-encerra-4a-edicao-do-projeto-idealizado-pelo-cras-jeremias-e-anuncia-novidades-para-2027",
+   "resumo": "Na manhã desta quarta-feira (02), a coordenação do Cras Jeremias, realizou o encerramento da 4ª Edição da oficina ‘Receitas que Transformam”, que contou nessa última etapa com a participação de 22 mulheres. O local escolhido para a culminância foi o Cras Pedregal. A programação cuidadosamente trabalhada, iniciou com a…",
+   "fonte": "Prefeitura de Campina Grande",
+   "fonteId": "pmcg",
+   "dataPub": "2026-12-02",
+   "imagem": "https://campinagrande.pb.gov.br/wp-content/uploads/2026/12/1000328695-768x1024.jpg",
+   "coletadoEm": "2026-12-03T12:21:30Z",
+   "tipo": "evento",
+   "programas": [
+    "transversal"
    ],
    "escopo": "Paraíba",
    "pontos": 29,
-   "urgente": false,
+   "urgente": true,
    "relevancia": "radar",
    "origem": "auto"
   }
  ],
  "doe": {},
- "secom": [],
+ "secom": [
+  {
+   "titulo": "Quinze empresas da Paraíba terão apoio para desenvolver novas tecnologias",
+   "portal": "Paraíba Business",
+   "url": "https://paraibabusiness.com.br/quinze-empresas-da-paraiba-terao-apoio-para-desenvolver-novas-tecnologias",
+   "dataPub": "2026-12-04",
+   "programas": [
+    "secretaria2030",
+    "transversal"
+   ],
+   "resumo": ""
+  }
+ ],
  "propostas": [],
  "doeAuto": {
-  "data": "2026-12-03",
+  "data": "2026-12-04",
   "lido": false,
   "obs": "Nenhuma edição do Diário Oficial publicada para esta data até o momento da coleta.",
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-03T10:35:05-03:00",
+ "geradoEm": "2026-12-04T15:49:16-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -460,7 +471,7 @@
    "id": "agenciabori",
    "nome": "Agência Bori",
    "ok": true,
-   "itens": 5,
+   "itens": 4,
    "feed": "https://abori.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -487,7 +498,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 40,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -496,7 +507,7 @@
    "id": "aeb",
    "nome": "Agência Espacial Brasileira",
    "ok": true,
-   "itens": 7,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -532,7 +543,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 6,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -541,7 +552,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 5,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -595,7 +606,7 @@
    "id": "bndes",
    "nome": "BNDES",
    "ok": true,
-   "itens": 40,
+   "itens": 35,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -604,7 +615,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 6,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -640,7 +651,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 23,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -649,7 +660,7 @@
    "id": "codata",
    "nome": "CODATA",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -658,7 +669,7 @@
    "id": "ec-digital",
    "nome": "Comissão Europeia Digital",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -694,7 +705,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 12,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -703,7 +714,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 21,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -712,7 +723,7 @@
    "id": "embrapii",
    "nome": "Embrapii",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "https://embrapii.org.br/feed/",
    "via": "feed",
    "obs": ""
@@ -730,7 +741,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -739,16 +750,16 @@
    "id": "fapesq",
    "nome": "FAPESQ",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "obs": ""
   },
   {
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 11,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -757,7 +768,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 9,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -790,10 +801,19 @@
    "obs": ""
   },
   {
+   "id": "horizontes",
+   "nome": "Horizontes de Inovação",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://horizontesdeinovacao.pb.gov.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 4,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -802,7 +822,7 @@
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
-   "itens": 9,
+   "itens": 10,
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "via": "feed",
    "obs": ""
@@ -838,7 +858,7 @@
    "id": "ipea",
    "nome": "Ipea",
    "ok": true,
-   "itens": 40,
+   "itens": 32,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -847,7 +867,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 12,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -865,9 +885,9 @@
    "id": "sbpc",
    "nome": "Jornal da Ciência",
    "ok": true,
-   "itens": 29,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "http://www.jornaldaciencia.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -883,7 +903,7 @@
    "id": "unicamp",
    "nome": "Jornal da Unicamp",
    "ok": true,
-   "itens": 40,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -910,7 +930,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 34,
+   "itens": 28,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1045,7 +1065,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1054,7 +1074,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 15,
+   "itens": 17,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1099,7 +1119,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 1,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1180,7 +1200,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 40,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1216,7 +1236,7 @@
    "id": "spacenews",
    "nome": "SpaceNews",
    "ok": true,
-   "itens": 9,
+   "itens": 11,
    "feed": "https://spacenews.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1288,7 +1308,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 16,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1297,7 +1317,7 @@
    "id": "unesco",
    "nome": "UNESCO",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1306,7 +1326,7 @@
    "id": "unesco-whc",
    "nome": "UNESCO Patrimônio Mundial",
    "ok": true,
-   "itens": 3,
+   "itens": 2,
    "feed": "https://whc.unesco.org/en/news/rss/",
    "via": "feed",
    "obs": ""
@@ -1380,14 +1400,6 @@
   {
    "id": "europeana",
    "nome": "Europeana",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "horizontes",
-   "nome": "Horizontes de Inovação",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1475,14 +1487,14 @@
   }
  ],
  "curiosidade": {
-  "texto": "Seu corpo brilha. Só que a luz é mil vezes fraca demais para os olhos perceberem.",
-  "porque": "Reações químicas nas células liberam uma luz muito fraca. Câmeras ultrassensíveis já registraram esse brilho.",
-  "tema": "luz",
-  "area": "Biofísica",
-  "formula": "luz ultrafraca, invisível a olho nu"
+  "texto": "Vidro não é um líquido que escorre devagar. Vitrais antigos são mais grossos embaixo por causa de como eram fabricados.",
+  "porque": "O vidro é um sólido amorfo: rígido, mas sem a organização de um cristal. Levaria muito mais que a idade do universo para escorrer.",
+  "tema": "molecula",
+  "area": "Física da matéria",
+  "formula": "sólido amorfo"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-03-1035.png",
- "link": "https://radar.secties.pb.gov.br/edicao/47/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 47\n_Quinta-feira, 3 de dezembro de 2026_\n\n*FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Coordenação do 33º ENIC informa sobre cancelamento de minicurso sobre fundamentos de IA na revisão de literatura _(UEPB)_\n2. *Prazo:* MAI/DAI - CNPq/Embrapii: chamada de mestrado e doutorado acadêmico para inovação tem inscrições abertas até 12/02 _(CNPq)_\n3. Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Reitoria revoga portaria e estabelece ponto facultativo na Universidade Estadual da Paraíba nos dias 7 e 8 de dezembro\n*Brasil:* TCU revoga cautelar e permite avanço da IA Soberana com acordo MeetKai Brasil e Serpro\n*Mundo:* Alice & Bob Joins HPE-Led Quantum Scaling Alliance\n\n> *Você sabia?* Seu corpo brilha. Só que a luz é mil vezes fraca demais para os olhos perceberem.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/47/"
+ "capa": "capa-2026-12-04-1549.png",
+ "link": "https://radar.secties.pb.gov.br/edicao/48/",
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 48\n_Sexta-feira, 4 de dezembro de 2026_\n\n*QUINZE EMPRESAS DA PARAÍBA TERÃO APOIO PARA DESENVOLVER NOVAS TECNOLOGIAS*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Livro da EDUEPB é escolhido para ser utilizado em escolas da rede municipal de ensino de Campina Grande _(UEPB)_\n2. FEDERAL UNIVERSITY OF PARAÍBA - UFPB UFPB AGENCY FOR INTERNATIONAL COOPERATION _(UFPB)_\n3. Florida State University Opens Quantum Networking Testbed _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Mulheres da Ciência: projeto de extensão combate o sexismo e promove visibilidade científica em diferentes municípios\n*Brasil:* Chamada de R$ 9 mi vai credenciar Institutos Federais como unidades de inovação\n*Mundo:* Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it\n\n> *Você sabia?* Vidro não é um líquido que escorre devagar. Vitrais antigos são mais grossos embaixo por causa de como eram fabricados.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/48/"
 }
