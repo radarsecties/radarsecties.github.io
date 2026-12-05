@@ -460,7 +460,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-05T15:41:40-03:00",
+ "geradoEm": "2026-12-05T16:22:14-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -475,9 +475,9 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 3,
+   "feed": "https://www.abc.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -547,16 +547,16 @@
    "id": "agenciasenado",
    "nome": "Agência Senado",
    "ok": true,
-   "itens": 15,
-   "feed": "https://www12.senado.leg.br/noticias/RSS",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -673,7 +673,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 19,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -709,9 +709,9 @@
    "id": "consecti",
    "nome": "Consecti",
    "ok": true,
-   "itens": 19,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.consecti.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -880,9 +880,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 32,
+   "feed": "https://itforum.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -943,7 +943,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 38,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1321,9 +1321,9 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.wscom.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1504,7 +1504,7 @@
   "formula": "|ψ⟩ = α|0⟩ + β|1⟩"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-05-1541.png",
+ "capa": "capa-2026-12-05-1622.png",
  "link": "https://radar.secties.pb.gov.br/edicao/49/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 49\n_Sábado, 5 de dezembro de 2026_\n\n*LUCAS RIBEIRO APRESENTA CIQUANTA NO MIT E ANUNCIA INAUGURAÇÃO EM MARÇO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Passaporte Digital: aplicativo lançado pelo Governo da Paraíba permite acompanhar a chegada de cursos gratuitos ao estado _(Portal Correio)_\n2. *Prazo:* Encerramento do 33º ENIC entrega certificados aos melhores trabalhos e agrega Prêmio Paulo Freire de Extensão _(UEPB)_\n3. UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Câmpus de Campina Grande: Departamento promove mostra de Sociologia em celebração aos 10 anos do curso e Dia do Sociólogo\n*Brasil:* Chamada CNPq/Embrapii Nº 39/2026 Programa de Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI) CNPq/Embrapii\n*Mundo:* Diraq Expands Into UK With £14 Million Quantum Computing Contract\n\n> *Você sabia?* Feynman, Nobel de Física, dizia que ninguém entende a mecânica quântica. Se você também não entende, está em ótima companhia.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/49/"
 }
