@@ -445,7 +445,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-06T15:36:38-03:00",
+ "geradoEm": "2026-12-06T16:23:10-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -460,7 +460,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 31,
+   "itens": 32,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -595,7 +595,7 @@
    "id": "iadb",
    "nome": "BID",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -739,7 +739,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -757,7 +757,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -775,7 +775,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 30,
+   "itens": 31,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1063,7 +1063,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 23,
+   "itens": 24,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1117,7 +1117,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1174,15 +1174,6 @@
    "itens": 10,
    "feed": "https://www.science.org/rss/news_current.xml",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "sebrae-pb",
-   "nome": "Sebrae Paraíba",
-   "ok": true,
-   "itens": 39,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -1256,6 +1247,15 @@
    "feed": "https://thequantuminsider.com/feed/",
    "via": "feed",
    "obs": ""
+  },
+  {
+   "id": "the",
+   "nome": "Times Higher Education",
+   "ok": true,
+   "itens": 0,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "uepb",
@@ -1440,16 +1440,16 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "sebrae-startups",
-   "nome": "Sebrae Startups",
+   "id": "sebrae-pb",
+   "nome": "Sebrae Paraíba",
    "ok": false,
    "itens": 0,
    "feed": null,
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "the",
-   "nome": "Times Higher Education",
+   "id": "sebrae-startups",
+   "nome": "Sebrae Startups",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1488,7 +1488,7 @@
   "formula": "informação: nunca mais rápido que c"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-06-1536.png",
+ "capa": "capa-2026-12-06-1623.png",
  "link": "https://radar.secties.pb.gov.br/edicao/50/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 50\n_Domingo, 6 de dezembro de 2026_\n\n*LUCAS RIBEIRO APRESENTA CIQUANTA NO MIT E ANUNCIA INAUGURAÇÃO PARA MARÇO DE 2027*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Olimpíada Paraibana de Química premia estudantes medalhistas e celebra talentos da ciência na Paraíba _(UEPB)_\n2. UFPB premia soluções tecnológicas no 9º Prêmio Delby Fernandes de Inovação _(UFPB)_\n3. Abu Dhabi Launches Government Post-Quantum Security Readiness Programme _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Pós-Graduação 2027.1 - Especialização em Gestão dos Rec Amb do Semiárido - Edital Nº 16/2026\n*Brasil:* Perguntas Frequentes Chamada CNPq/Embrapii Nº 39/2026 Programa de Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI) CNP\n*Mundo:* Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System\n\n> *Você sabia?* Uma sombra pode andar mais rápido que a luz. E isso não quebra nenhuma lei da física.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/50/"
 }

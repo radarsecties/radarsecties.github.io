@@ -348356,6 +348356,600 @@
 "escopo": "Global",
 "pontos": -7,
 "urgente": false
+},
+"71a841242947": {
+"id": "71a841242947",
+"titulo": "- IFPB",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa3pCeVBXaXRUZzAtWDVPM01wQjZZbEFjaGFqQlVtWDJ6amRydGRDNzh3b1NaWVE4ZUhpSXFUV0tBY2pyblRvcFdqandydnlIRU1IYVBHSXNzdWV3R0JYUWx1bzQ5NzhaWTZLbFBCQUdUMnR1c2R5SXFSYXRNUUNyclJEa0VudWFCb0czQVowMElKcEtMbUZlYzJ2ajZUN0tnazhsRmVRcTlLdTkzTzFJUEJ3dUEtQQ?oc=5",
+"resumo": "",
+"fonte": "IFPB",
+"fonteId": "ifpb",
+"dataPub": "2026-12-04",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:20:57Z",
+"tipo": "ensino",
+"programas": [
+"ensino"
+],
+"escopo": "Paraíba",
+"pontos": 19,
+"urgente": false
+},
+"cf99251cf299": {
+"id": "cf99251cf299",
+"titulo": "Lixo nas praias da Paraíba preocupa com a chegada do verão e aumento de turistas",
+"url": "https://jornaldaparaiba.com.br/meio-ambiente/lixo-nas-praias-da-paraiba-preocupa-com-a-chegada-do-verao-e-aumento-de-turistas",
+"resumo": "Reprodução/TV Cabo Branco Com a proximidade do verão e o aumento da circulação de pessoas no litoral da Paraíba, a quantidade de lixo deixado nas praias acende um alerta sobre a preservação ambiental. Na Praia do Bessa, em João Pessoa, comerciantes e frequentadores têm adotado iniciativas para manter a faixa de areia…",
+"fonte": "Jornal da Paraíba",
+"fonteId": "jornaldaparaiba",
+"dataPub": "2026-12-06",
+"imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/lixo-nas-praias-da-paraiba-preocupa-com-a-chegada-0022311300202612061600-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Flixo-nas-praias-da-paraiba-preocupa-com-a-chegada-0022311300202612061600.png%3Fxid%3D1245565&amp;xid=1245565",
+"coletadoEm": "2026-12-06T19:21:01Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 4,
+"urgente": false
+},
+"a7e306fe0f5a": {
+"id": "a7e306fe0f5a",
+"titulo": "Paraíba soma quase 300 mil doses em ações de vacinação em 2026",
+"url": "https://www.clickpb.com.br/saude/300-mil-multivacinacao-paraiba.html",
+"resumo": "Último Dia D aplicou 28.849 doses, com dados de 176 municípios; as seis mobilizações de 2026 somam quase 300 mil aplicações em 770 pontos.",
+"fonte": "ClickPB",
+"fonteId": "clickpb",
+"dataPub": "2026-12-06",
+"imagem": "https://www.clickpb.com.br/wp-content/uploads/2026/12/dia-d-na-paraiba-soma-quase-300-1796583457032-l22s.webp",
+"coletadoEm": "2026-12-06T19:21:02Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 19,
+"urgente": true
+},
+"3a03cfa88331": {
+"id": "3a03cfa88331",
+"titulo": "Trabuco na Fazenda pode abrir caminho para imóveis mais acessíveis? João Teodoro analisa",
+"url": "https://paraibabusiness.com.br/trabuco-na-fazenda-pode-abrir-caminho-para-imoveis-mais-acessiveis-joao-teodoro-analisa",
+"resumo": "O que a chegada de um banqueiro ao comando da economia brasileira poderia representar para quem sonha com a casa própria? A resposta passa por questões que vão muito além das decisões tomadas dentro do Ministério da Fazenda. Na nova edição da coluna Nosso Mercado, do Paraíba Business, João Teodoro da Silva, presidente…",
+"fonte": "Paraíba Business",
+"fonteId": "paraibabusiness",
+"dataPub": "2026-12-06",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:02Z",
+"tipo": "norma",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 8,
+"urgente": false
+},
+"025011a46afc": {
+"id": "025011a46afc",
+"titulo": "Após divergências sobre ajuste fiscal e saída de Boulos, PSOL decide permanecer na base de Lula",
+"url": "https://www.polemicaparaiba.com.br/brasil/apos-divergencias-sobre-ajuste-fiscal-e-saida-de-boulos-psol-decide-permanecer-na-base-de-lula",
+"resumo": "O Diretório Nacional do Partido Socialismo e Liberdade (PSOL) decidiu, neste sábado (5), permanecer na base de sustentação do presidente Luiz Inácio Lula da Silva (PT) no Congresso Nacional, apesar das recentes divergências envolvendo o pacote de ajuste fiscal apresentado pelo governo federal e da saída do ministro…",
+"fonte": "Polêmica Paraíba",
+"fonteId": "polemicapb",
+"dataPub": "2026-12-06",
+"imagem": "https://uploads.polemicaparaiba.com.br/2026/12/IMG_4252.webp",
+"coletadoEm": "2026-12-06T19:21:03Z",
+"tipo": "evento",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 6,
+"urgente": false
+},
+"d2313522b4ea": {
+"id": "d2313522b4ea",
+"titulo": "Com voto de Flávio Dino, STF forma maioria para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+"url": "https://www.polemicaparaiba.com.br/brasil/com-voto-de-flavio-dino-stf-forma-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro",
+"resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), pela constitucionalidade da Lei da Dosimetria, que estabelece novos critérios para o cálculo e o cumprimento das penas de condenados por crimes contra o Estado Democrático de Direito. A medida pode beneficiar o ex-presidente Jair Bolsonaro (PL) e…",
+"fonte": "Polêmica Paraíba",
+"fonteId": "polemicapb",
+"dataPub": "2026-12-06",
+"imagem": "https://uploads.polemicaparaiba.com.br/2026/12/IMG_4250.webp",
+"coletadoEm": "2026-12-06T19:21:03Z",
+"tipo": "norma",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 8,
+"urgente": false
+},
+"14879fdccf32": {
+"id": "14879fdccf32",
+"titulo": "Lula passa por dois procedimentos médicos em São Paulo",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPekVKZ25WSjQweU15eUtoaEtBRlU4NU4yZDgxVVltWUh4d3EweWRFUm9rTTh4RTF2YXFWQjdpQzBrYUlqZGJadFhlN2U3TXp3SFotM3B6ZjlDa2xiemdfOUZuQktKTlBqemFfaHkyVi1HQlVpU3l2dEx6bi1wVk5zemw0S2hESTRJbm1SY3NjNGIzMDFVUVFELUFzX1VQdw?oc=5",
+"resumo": "",
+"fonte": "WSCOM",
+"fonteId": "wscom",
+"dataPub": "2026-12-06",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:04Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 1,
+"urgente": false
+},
+"20ea74bfaf7f": {
+"id": "20ea74bfaf7f",
+"titulo": "Setai Summer reúne convidados no Lovina Beach com shows de Ivete Sangalo e É o Tchan na abertura do verão na Paraíba",
+"url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUXR4QUhnMUo2NEUtSlJtcGdHWXdUcG1EdVdTYmExdjZfdVFRZGk2S2MtVVg2ekdGVUlVMlFJS20tUG9Pd3Z0ZmdJSHZkdXlvZEJLRnRIU3cyOFBGcjNCQU1DVGpYeHp0VVlyZ3BVdjNlTy1hU3VGWDRkS2MzaUZ0ZlJLRlo1U0JtTHFHQ2YyUTBYbXVLSGdZWVItUTYtajlmQnR3XzFnTUNnQTFRU051djJ3aU1BWWoxcEM1YmE3eHVMUlZnUjhtQ1dETjNqQlh3bVM0T3ZqekY4NFRFa0VOYnJjLTFzTklNSWlTWDAzNjhfREF3UHZqU0RtUHVkQ0hhdlphZW93?oc=5",
+"resumo": "",
+"fonte": "WSCOM",
+"fonteId": "wscom",
+"dataPub": "2026-12-06",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:04Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 11,
+"urgente": false
+},
+"337328b0c6d3": {
+"id": "337328b0c6d3",
+"titulo": "Cassiano Pereira é reeleito presidente da FIEPB para o quadriênio 2027-2031 em votação com chapa única",
+"url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdkVibm13dlMyQU9YZS05TF85ZmwyMTVhMjVGTGRrMngzMXVqYl90OWRqQk9fc2lEVDRyOWsxdlUxTW10QnBsSnc0SFhvOEEwU0xaRmZoWWs4c2FkbHNpNDhUMThMVDNQazNOT2pWVG9yZHBCa2pEVDVyb1hOSjNTSG1KV2paQmNhczR0dGZBMzZVU1VVb184TWg0YmwweHNLQlRVUkwwc2U0aGUwcUhKclNxdjN5R1doVHQ1WjJsSmRCbnlHWk1YSDJ1d2Ryanp4VUNyTXZaTzNzNEJRSllUVUZ5T0p0aFRJbVpGMm1RRzB1bzNo?oc=5",
+"resumo": "",
+"fonte": "WSCOM",
+"fonteId": "wscom",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:04Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 1,
+"urgente": false
+},
+"352168ab642d": {
+"id": "352168ab642d",
+"titulo": "Sistema em manutenção",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXBieHNEUU5kMGlXSGt6cjRCMzBOaWlEbWxRWFJ5N2U3bEFxRTJlZUNMNHRSMlZHT2xBclNmUkxsVHNxWk5OS2pXdC1lb1M0VWR6ZGtFTkpEMHU5MW00ZExVbTlrVTh1YTF3cHMzMFVfRjJlV3ByeXZHcm9aTGhSSXZka3FkMGM?oc=5",
+"resumo": "",
+"fonte": "Finep",
+"fonteId": "finep",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:13Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -1,
+"urgente": false
+},
+"c565239e899a": {
+"id": "c565239e899a",
+"titulo": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
+"url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
+"resumo": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o Brasil nunca esteve tão preparado para enfrentar o El Niño . A declaração foi feita neste domingo (6) durante uma live com o deputado federal André Janones. Lula afirmou que, no último ano, o governo fez reuniões com 24 ministérios, Defesa Civil e…",
+"fonte": "Agência Brasil",
+"fonteId": "agenciabrasil",
+"dataPub": "2026-12-06",
+"imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+"coletadoEm": "2026-12-06T19:21:18Z",
+"tipo": "norma",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": 0,
+"urgente": false
+},
+"36f8c3a31fd6": {
+"id": "36f8c3a31fd6",
+"titulo": "Final da Copa do Brasil em Brasília terá teste para ações antidrone",
+"url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/final-da-copa-do-brasil-em-brasilia-tera-teste-para-acoes-antidrone",
+"resumo": "A final da Copa do Brasil, entre Palmeiras e Grêmio , às 16h deste domingo, em Brasília, será usada como teste para novas tecnologias, que serão usadas em jogos da Copa do Mundo Feminina , em 2027. Enquanto a Confederação Brasileira de Futebol (CBF) testa a câmera de arbitragem (RefCam), equipamento corporal acoplado…",
+"fonte": "Agência Brasil",
+"fonteId": "agenciabrasil",
+"dataPub": "2026-12-06",
+"imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+"coletadoEm": "2026-12-06T19:21:18Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -19,
+"urgente": false
+},
+"b945c08a433a": {
+"id": "b945c08a433a",
+"titulo": "- BNDES",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmhhSGFMZWNsaThGV2h1Snp3OEJKXzhwSjd3RzQ5MXpuS2VpQzVmcWw3c1hpZHU1eW5Wd0Z4MFBFUzF1R1Vib25MUjNKSW1yRUtCcVprODRQa1l0cFNxZHg2LWlNTjBPVDE1ckRrRks2SWtvbE10RTVaTEVlb0prakpMaUJnUU9FZm43ZmJR?oc=5",
+"resumo": "",
+"fonte": "BNDES",
+"fonteId": "bndes",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:46Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"6758bce5039d": {
+"id": "6758bce5039d",
+"titulo": "- BNDES",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEtGSDVLWHJaSXZ2VUFNOEh2MnZ1SjYzaUhLQXlMX09zVDFMaFBvUGliLUtka0NCZ3NyRTFpem8zRjh2Y1M5Rl9LWkwzUEs1ZW9SR2tjSzFNU3I3THMwMG0xUnZLRjRfVXJzRC1IOXpDUjgwblVPSDBoOVV2R2xZSnBSODlfUE54bU5Ba1NB?oc=5",
+"resumo": "",
+"fonte": "BNDES",
+"fonteId": "bndes",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:46Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"dc7ed3e3b865": {
+"id": "dc7ed3e3b865",
+"titulo": "Galileo – the musical: meet the creators of the new Broadway show",
+"url": "https://physicsworld.com/a/galileo-the-musical-meet-the-creators-of-the-new-broadway-show",
+"resumo": "Robert P Crease talks to the creators of a new Broadway musical about Galileo",
+"fonte": "Physics World",
+"fonteId": "physicsworld",
+"dataPub": "2026-12-06",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:21:56Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Global",
+"pontos": -7,
+"urgente": false
+},
+"0fb0574aa5c8": {
+"id": "0fb0574aa5c8",
+"titulo": "Chegada do verão aumenta preocupação com lixo nas praias de João Pessoa",
+"url": "https://poderparaiba.com.br/chegada-do-verao-aumenta-preocupacao-com-lixo-nas-praias-de-joao-pessoa",
+"resumo": "A proximidade do verão e o aumento do número de turistas nas praias de João Pessoa têm intensificado a preocupação com o descarte irregular de lixo. Na Praia do Bessa, comerciantes e banhistas têm adotado iniciativas para manter a faixa de areia limpa, mas destacam que a conscientização da população é fundamental.…",
+"fonte": "Poder Paraíba",
+"fonteId": "poderparaiba",
+"dataPub": "2026-12-06",
+"imagem": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png",
+"coletadoEm": "2026-12-06T19:21:59Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 1,
+"urgente": false
+},
+"858d2c844326": {
+"id": "858d2c844326",
+"titulo": "Lula diz que governo vai zerar as bets no Brasil: “As pessoas vão voltar a gastar com o que é útil”",
+"url": "https://poderparaiba.com.br/lula-diz-que-governo-vai-zerar-as-bets-no-brasil-as-pessoas-vao-voltar-a-gastar-com-o-que-e-util",
+"resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou, neste domingo (6), que o governo federal pretende acabar com as apostas on-line no Brasil, conhecidas como bets. Segundo ele, a Polícia Federal tem intensificado o trabalho para impedir o surgimento de novos sites de apostas após a proibição da atividade no país. A…",
+"fonte": "Poder Paraíba",
+"fonteId": "poderparaiba",
+"dataPub": "2026-12-06",
+"imagem": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png",
+"coletadoEm": "2026-12-06T19:21:59Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": -21,
+"urgente": false
+},
+"4a3816f3ecb5": {
+"id": "4a3816f3ecb5",
+"titulo": "Três bolões de João Pessoa e um de Guarabira faturam até R$ 12,2 mil na Mega-Sena",
+"url": "https://poderparaiba.com.br/tres-boloes-de-joao-pessoa-e-um-de-guarabira-faturam-ate-r-122-mil-na-mega-sena",
+"resumo": "Quatro bolões da Paraíba, sendo três registrados em João Pessoa e um em Guarabira, foram os maiores premiados do Estado no concurso da Mega-Sena sorteado neste domingo (6). As apostas receberam valores que variam entre R$ 2,4 mil e R$ 12,2 mil. As dezenas sorteadas foram: 33 – 36 – 44 – 46 – 47 – 60. ✅Clique aqui para…",
+"fonte": "Poder Paraíba",
+"fonteId": "poderparaiba",
+"dataPub": "2026-12-06",
+"imagem": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png",
+"coletadoEm": "2026-12-06T19:21:59Z",
+"tipo": "ciencia",
+"programas": [
+"fomento"
+],
+"escopo": "Paraíba",
+"pontos": -16,
+"urgente": false
+},
+"2f72d7d89e2c": {
+"id": "2f72d7d89e2c",
+"titulo": "Após tensão com ajuste fiscal, PSOL confirma permanência na base de Lula",
+"url": "https://poderparaiba.com.br/apos-tensao-com-ajuste-fiscal-psol-confirma-permanencia-na-base-de-lula",
+"resumo": "O diretório nacional do PSOL decidiu, em reunião realizada no sábado (5), manter o partido na base de apoio do presidente Luiz Inácio Lula da Silva (PT) no Congresso Nacional. A decisão foi tomada após divergências internas provocadas pelo pacote de ajuste fiscal apresentado pelo governo federal no fim de novembro. Em…",
+"fonte": "Poder Paraíba",
+"fonteId": "poderparaiba",
+"dataPub": "2026-12-06",
+"imagem": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png",
+"coletadoEm": "2026-12-06T19:21:59Z",
+"tipo": "evento",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 6,
+"urgente": false
+},
+"f0453301b650": {
+"id": "f0453301b650",
+"titulo": "João Pessoa está no TOP 5 dos destinos mais buscados do Booking.com para verão e férias escolares",
+"url": "https://poderparaiba.com.br/joao-pessoa-esta-no-top-5-dos-destinos-mais-buscados-do-booking-com-para-verao-e-ferias-escolares",
+"resumo": "Verão e férias escolares são a combinação mais esperada pelos brasileiros, que já estão de olho nos destinos que pretendem curtir durante esse período. A mais recente pesquisa da Booking.com consolida, mais uma vez, João Pessoa como um dos destinos mais buscados por esses brasileiros, colocando a Capital paraibana no…",
+"fonte": "Poder Paraíba",
+"fonteId": "poderparaiba",
+"dataPub": "2026-12-06",
+"imagem": "https://www.joaopessoa.pb.gov.br/wp-content/uploads/2026/12/PraiaSeixas2016_RafaelPassos-19-600x400-1.jpg",
+"coletadoEm": "2026-12-06T19:21:59Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": -41,
+"urgente": false
+},
+"99d37c3dafe0": {
+"id": "99d37c3dafe0",
+"titulo": "Saiba como solicitar transferência de titularidade de um espaço em cemitério público de João Pessoa",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFk3T2lITzkyRkhUOE5kMEdwR1J3Und3UzBlTVlyLUNJazdKdU5vTTA2Znc2RkpiV2dhcEZpS0FRVTlFLVZkSE1IMzNiYUVXWUtELTFqZVpRLUdpYnBCcTdQODV0VkJYVFhmQ20zT05lSmlTaHp1ZGpVRGh0YkhPazB0WHZWZDlsd0VrMkRSRVBKNWtkbDRPYWI1Z29GXzRHMkRlNkZsRWVxS1lfUXZ0ekZVczRlelNIVktpNkh5VVB0cjlKQjgzYWl6N1A0Q3dOdkJB?oc=5",
+"resumo": "",
+"fonte": "Prefeitura de João Pessoa",
+"fonteId": "pmjp",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:01Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Paraíba",
+"pontos": 5,
+"urgente": false
+},
+"bda24263436a": {
+"id": "bda24263436a",
+"titulo": "- Ipea",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1pHcEZ4U0tpUHpTR3V3YjFqTjdzTFhQaWFsRzFrbGpwQnVKNVFvSFBRX0QxU0RFYTNsU19oQmJ1TURsYVlwSjdyV3dNS2ZmUzFzb1dIcXdXNW9ZN25qWGo0MFF5RjdYQTg4UVhrWmd4TnhQZHE0d1hncWNJVmxMSnRFdnkxR0hMMm0yT2tvZUdZQWpSOUR2N1lsenBUSG5SbmdzUHR1M0E1QjJKWGtLTVlxUzBudXltdy12dEpwa3l1b3R0NEwzYk5YNTVLZ3Q0Rm56MjVDSGFCUmR1cnc?oc=5",
+"resumo": "",
+"fonte": "Ipea",
+"fonteId": "ipea",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:14Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"1d8317afafd5": {
+"id": "1d8317afafd5",
+"titulo": "- Ipea",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbmZMMTJyenFqTm5NYnlmbkdmcnhKQlBxSm5rQjlCelhLRlRWTFR2czFjMUlCc1E3TFJRakJRZ21qNE5jTnpuU21FZ0xBYVJOMlh2bm1rWTJGT1dybEZ5RkdYRkotVEc1YXBhbzBMUG42bHlIM3k4MjJ1N0QwbUVOeXlJOHJDRFFKTjhwMENqSVM5WGlBNWNaQ0ZNRkdfLVd0amhNcWdLRlB5OXJ5Rk52VDNDYjdNem9OR2YxTTFlWkhvaUpLS0ltTG9KSl9OZw?oc=5",
+"resumo": "",
+"fonte": "Ipea",
+"fonteId": "ipea",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:14Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"88693e56b1f8": {
+"id": "88693e56b1f8",
+"titulo": "- Ipea",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekNQcExMX21CTHJHRE5oQ1J6bGxNUkFZeThDZDdDRzVLM1hjYmxJY0MwWEs1ZDVnRW1vOERBX2R5c1BaRzRLM1ctX21iSGhrZ2JRQWFpZkZ1UFRVM2tQcC1UaE1UOXVBN01fSlMxN1BYUlJ5NW9fX2lsMEhJalhZSVJhVjRiOGkxZXc3TlR4YzFqZjk0enJyMml4NU1DVnFRQUhRZjJqbHFWMDhPcDN5QWRObmNaVldWekZfN2hLeUh0Sl9Sa080VVRJWWdSQQ?oc=5",
+"resumo": "",
+"fonte": "Ipea",
+"fonteId": "ipea",
+"dataPub": "2026-12-05",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:14Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"f5d77e23c031": {
+"id": "f5d77e23c031",
+"titulo": "Tumbas reais maias intactas revelam conexões com antiga cidade do México",
+"url": "https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/tumbas-reais-maias-intactas-revelam-conexoes-com-antiga-cidade-do-mexico",
+"resumo": "Descoberta na Guatemala inclui sepultamentos de membros da elite, objetos cerimoniais e vestígios de uma relação com Teotihuacán O post Tumbas reais maias intactas revelam conexões com antiga cidade do México apareceu primeiro em Olhar Digital .",
+"fonte": "Olhar Digital",
+"fonteId": "olhardigital",
+"dataPub": "2026-12-06",
+"imagem": "https://olhardigital.com.br/wp-content/uploads/2026/02/tikal-guatemala-maias-1024x648.jpg",
+"coletadoEm": "2026-12-06T19:22:15Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": 6,
+"urgente": false
+},
+"8339c9e14c9b": {
+"id": "8339c9e14c9b",
+"titulo": "Música em qualquer lugar: caixas de som Bluetooth portáteis em promoção na Amazon",
+"url": "https://olhardigital.com.br/2026/12/06/reviews/musica-em-qualquer-lugar-caixas-de-som-bluetooth-portateis-em-promocao-na-amazon",
+"resumo": "Se você está em busca de uma caixa de som Bluetooth para levar a trilha sonora para qualquer lugar, a Amazon reúne boas opções com resistência à água, autonomia de bateria generosa e conectividade prática. Reunimos três modelos que valem atenção para quem quer som de qualidade sem abrir mão da portabilidade. Caixa de…",
+"fonte": "Olhar Digital",
+"fonteId": "olhardigital",
+"dataPub": "2026-12-06",
+"imagem": "https://m.media-amazon.com/images/I/51ww5i2EuVL._SL500_.jpg",
+"coletadoEm": "2026-12-06T19:22:15Z",
+"tipo": "inclusao",
+"programas": [
+"inclusao"
+],
+"escopo": "Nacional",
+"pontos": 3,
+"urgente": false
+},
+"5cab748c1c93": {
+"id": "5cab748c1c93",
+"titulo": "NASA revela primeiras imagens de novo telescópio espacial nesta segunda-feira (7)",
+"url": "https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/nasa-revela-primeiras-imagens-de-novo-telescopio-espacial-nesta-segunda-feira-7",
+"resumo": "Nancy Grace Roman foi projetado para fotografar áreas do Universo até 100 vezes maiores que as observadas pelo Hubble O post NASA revela primeiras imagens de novo telescópio espacial nesta segunda-feira (7) apareceu primeiro em Olhar Digital .",
+"fonte": "Olhar Digital",
+"fonteId": "olhardigital",
+"dataPub": "2026-12-06",
+"imagem": "https://olhardigital.com.br/wp-content/uploads/2026/08/lanamento-nancy-grace-roman-1024x682.jpg",
+"coletadoEm": "2026-12-06T19:22:15Z",
+"tipo": "evento",
+"programas": [
+"astronomia"
+],
+"escopo": "Nacional",
+"pontos": 17,
+"urgente": false
+},
+"d291f5099a72": {
+"id": "d291f5099a72",
+"titulo": "2026 Korea-LAC Trade and Innovation Forum",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zMWh0LVdtbnNHNGtfWnNMTU9hUzJPUFA1UWpXWWJEQV9NZGZ0ejhIRTBTTU1CaVc3ems5Ri03U0pPUmM1MWV3cFZYVlBvei1YRXg0?oc=5",
+"resumo": "",
+"fonte": "BID",
+"fonteId": "iadb",
+"dataPub": "2026-12-03",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:17Z",
+"tipo": "inovacao",
+"programas": [
+"inovacao"
+],
+"escopo": "Global",
+"pontos": 14,
+"urgente": false
+},
+"9a2bb142716d": {
+"id": "9a2bb142716d",
+"titulo": "Arquivo de UNESP",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PQWRuMjJreHhvdmNpblR2a0hJZVVTUWRodDdFZDRUV2RJTTNMR0doZmJPQVJVNWJuLUFiT29kWEVYc1R0XzhjcktLR09UZw?oc=5",
+"resumo": "",
+"fonte": "Jornal da Unicamp",
+"fonteId": "unicamp",
+"dataPub": "2026-12-02",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:17Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"24997e22eb17": {
+"id": "24997e22eb17",
+"titulo": "Aging population increases the number of single-person households.",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUG5hc0h6RHVRcnNmTUlTNFVpcHJ0eERZczZKM01sMXIxSEpXMGlHV1NoWjlFbi02ckY4aHpvLUptNWVvenVJTTlCUVB3b2luZmRnaXdKTHIzc0JLTmVjdjRlTE0tT19CVXAzbzNHcU04ME1TZVp3NVRXZ0pBSmlVcWZjd1dzdC1lNEFKTDJZQ0dfNXRkMDZ4VndDLTlIUQ?oc=5",
+"resumo": "",
+"fonte": "Jornal da Unicamp",
+"fonteId": "unicamp",
+"dataPub": "2026-12-02",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:17Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"f6c580a815f4": {
+"id": "f6c580a815f4",
+"titulo": "Programas Sociais NGH levam o espírito natalino ao HC da Unicamp",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02d3ZZeVI0UF9UejFtRE1MVGpZVzk3ay1IcmdyalJUUGJ1MWdsWkh1ZW1iNmE3U1l6SWJmZHFZVHUxX0hJT1FVOTI0anVET21pUzlIY1RRYmgtNVkwUDZTMVhqdUtJeDNGelhKXy1jQTY0b3ZIRmI0bHU3WkY?oc=5",
+"resumo": "",
+"fonte": "Jornal da Unicamp",
+"fonteId": "unicamp",
+"dataPub": "2026-12-02",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:17Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
+},
+"ae3e0c6ce0d7": {
+"id": "ae3e0c6ce0d7",
+"titulo": "3º Workshop Prime do INFABiC ocorre em formato online",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY29mbEc1YlhCYXUwUDBGOEdBTkpDa2NxVUs5UVVCaFlJaUxrVnROeXp2MDdRSGliaXk4QlBVYkdsOTVkYm92eWNnU3g3dzBzZld2TkRPUE5Rd3c2dmxFR2ZhM2lzbk1WTnlVSERCX2d4cDlaV0NUelFKSm1sTE1NMERXNjR5TmQ4TGEtV1E2amJKczZaMVgtRkctdXJNN0E?oc=5",
+"resumo": "",
+"fonte": "Jornal da Unicamp",
+"fonteId": "unicamp",
+"dataPub": "2026-12-03",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:17Z",
+"tipo": "evento",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -1,
+"urgente": false
+},
+"40157b146fbd": {
+"id": "40157b146fbd",
+"titulo": "Archive of 755 - Unicamp Newspaper",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oMlBtZXprX3p1ZE90ZEo2V0ZzbkEwZE9MdTEzX3I3Sk4tQzJIeG5YSWphRGJfMXhaaXEyazlFYUVBOFo1RlZPNFdvRTFWcnE0cFE?oc=5",
+"resumo": "",
+"fonte": "Jornal da Unicamp",
+"fonteId": "unicamp",
+"dataPub": "2026-12-01",
+"imagem": "",
+"coletadoEm": "2026-12-06T19:22:17Z",
+"tipo": "ciencia",
+"programas": [
+"transversal"
+],
+"escopo": "Nacional",
+"pontos": -7,
+"urgente": false
 }
 }
 }
