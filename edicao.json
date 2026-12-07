@@ -1,19 +1,19 @@
 {
- "data": "2026-12-06",
- "numero": 50,
+ "data": "2026-12-07",
+ "numero": 51,
  "modo": "automatico",
  "destaque": "Lucas Ribeiro apresenta Ciquanta no MIT e anuncia inauguração para março de 2027",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Olimpíada Paraibana de Química premia estudantes medalhistas e celebra talentos da ciência na Paraíba; e UFPB premia soluções tecnológicas no 9º Prêmio Delby Fernandes de Inovação.",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba. Também em destaque: Restaurant Week movimenta R$ 3 milhões e reforça força da gastronomia paraibana; e INCUBES apoia empreendimento solidário em oficina de artesanato no IPE/UFPB — Universidade Federal da Paraíba - UFPB Núcleo Interdisciplinar de Pesquisa e Extensão em Economia Solidária e Educação….",
  "itens": [
   {
-   "id": "143890d6ed0a",
+   "id": "675687707888",
    "titulo": "Lucas Ribeiro apresenta Ciquanta no MIT e anuncia inauguração para março de 2027",
-   "url": "https://www.maispb.com.br/911593/lucas-ribeiro-apresenta-ciquanta-no-mit-e-anuncia-inauguracao-para-marco-de-2027.html",
-   "resumo": "O governador Lucas Ribeiro (PP) apresentou, nesta sexta-feira (4), o projeto do Centro Internacional de Computação e Tecnologias Quânticas (Ciquanta), que está sendo implantado na Paraíba, durante palestra no Massachusetts Institute of Technology (MIT), em Cambridge, nos Estados Unidos. Na ocasião, anunciou que a…",
-   "fonte": "MaisPB",
-   "fonteId": "maispb",
+   "url": "https://www.polemicaparaiba.com.br/politica/lucas-ribeiro-apresenta-ciquanta-no-mit-e-anuncia-inauguracao-para-marco-de-2027",
+   "resumo": "O governador Lucas Ribeiro apresentou, nesta sexta-feira (4), o projeto do Centro Internacional de Computação e Tecnologias Quânticas (Ciquanta), que está sendo implantado na Paraíba, durante palestra no Massachusetts Institute of Technology (MIT), em Cambridge, nos Estados Unidos. Na ocasião, anunciou que a…",
+   "fonte": "Polêmica Paraíba",
+   "fonteId": "polemicapb",
    "dataPub": "2026-12-05",
-   "imagem": "",
+   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/WhatsApp-Image-2026-12-05-at-08.20.13.jpeg",
    "coletadoEm": "2026-12-05T18:39:45Z",
    "tipo": "oficial",
    "programas": [
@@ -26,56 +26,202 @@
    "origem": "auto"
   },
   {
-   "id": "e3ed073e3654",
-   "titulo": "Olimpíada Paraibana de Química premia estudantes medalhistas e celebra talentos da ciência na Paraíba",
-   "url": "https://uepb.edu.br/olimpiada-paraibana-de-quimica-premia-estudantes-medalhistas-e-celebra-talentos-da-ciencia-na-paraiba",
-   "resumo": "A Universidade Estadual da Paraíba (UEPB) realizou, nesta quinta-feira (3), a solenidade de premiação da 17a Olimpíada Paraibana de Química (OPBQ). O evento aconteceu no Auditório de Psicologia, Câmpus I, em Campina Grande, homenageando os destaques da competição. As provas aconteceram no dia 28 de agosto deste ano…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-03",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Premiacao-Olimpiada-de-Quimica-2026-5-scaled.jpg",
-   "coletadoEm": "2026-12-04T18:47:13Z",
-   "tipo": "ensino",
+   "id": "b38d817bb100",
+   "titulo": "Restaurant Week movimenta R$ 3 milhões e reforça força da gastronomia paraibana",
+   "url": "https://paraibabusiness.com.br/restaurant-week-movimenta-r-3-milhoes-e-reforca-forca-da-gastronomia-paraibana",
+   "resumo": "Há pouco mais de três semanas, terminava a 9ª edição da Paraíba Restaurant Week. Os restaurantes encerravam a programação especial, mas ainda faltava contabilizar o resultado de uma operação que mobilizou cozinhas, equipes e consumidores durante 32 dias. Agora, com os números consolidados, é possível dimensionar o…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-07",
+   "imagem": "",
+   "coletadoEm": "2026-12-07T23:38:46Z",
+   "tipo": "evento",
    "programas": [
-    "ensino"
+    "fomento",
+    "astronomia"
    ],
    "escopo": "Paraíba",
-   "pontos": 35,
-   "urgente": false,
+   "pontos": 37,
+   "urgente": true,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "85cecfc227f6",
-   "titulo": "UFPB premia soluções tecnológicas no 9º Prêmio Delby Fernandes de Inovação",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGVUSXNSaFRlNjY5X0tOYzNPX3lDc0F1djF1ODdoWXhmYmNYNkZJaGV1WEg2Y0pVRVI2cDNRWkdna0cwOTZUdWNvQThkNDlROXAxY3dxY0U0SDN2a3pKTks3OXNmUGtvR0lVOWE0UTFlZzNlUW9yelFkeThSSWZYVVNUT1FoZzZfbmc2UF9fakxhWjBUczh1SHdTbVhOQWF4aW1rR2hMVQ?oc=5",
-   "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
-   "dataPub": "2026-12-04",
-   "imagem": "",
-   "coletadoEm": "2026-12-05T18:39:43Z",
-   "tipo": "ensino",
+   "id": "f849f40adf69",
+   "titulo": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+   "url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer",
+   "resumo": "ORCA Computing, the company pioneering commercial photonic quantum computers, today announced it has won a contract under ProQure, the UK government’s quantum computing procurement programme, delivered by Innovate UK, to accelerate the development, validation and future deployment of quantum computing technologies in…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-07",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-07_17-58.png",
+   "coletadoEm": "2026-12-07T23:39:13Z",
+   "tipo": "quantica",
    "programas": [
-    "ensino",
-    "inovacao"
+    "ciquanta",
+    "fomento"
    ],
-   "escopo": "Paraíba",
+   "escopo": "Global",
    "pontos": 34,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "f07d163b9d6f",
-   "titulo": "Pós-Graduação 2027.1 - Especialização em Gestão dos Rec Amb do Semiárido - Edital Nº 16/2026",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwWjVEV1k5Nnljc2hILVUyWVluYm82QS10NGtrZlpBVW40TXppRzVPSEFNWTgxaS1sTVd5MENSTnNPWmduMTlDeDR0WlJ0TUI5MVlfSzlrRzR1OERBMjZxbnNhSTk?oc=5",
+   "id": "fe785086283f",
+   "titulo": "INCUBES apoia empreendimento solidário em oficina de artesanato no IPE/UFPB — Universidade Federal da Paraíba - UFPB Núcleo Interdisciplinar de Pesquisa e Extensão em Economia Solidária e Educação…",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ1BKTHg0bGJja1MyOWc3U2psVlpjZUY0YngxQ1MtWTVPQ3RIcWY4LW9YSS1MbUpIUGVDeEV2LXNvTkpycTVLT24tYTVyOFlhbTZRaWNCSEpJQUk5VkJOYVZTTXBzTk12NlRQOVZTRElsaTdMQmZyNzlsb0ZjUU9ha0JCcXp0ODlpWVlpSFdqc0tsbG1lLWwtYVRJbzVYeXZLMlk4UUUybG5yVWtRcnBOQzZVRHREMnVoWjl1WFJpQ0JFRXdnbXB3UlNkTlYyQVhIRW5yeGxrdUh5Vi1SQ1dSSDY0NWtNdjFqRy1NYXdWV3FNOFI3d0FKTUJvMnpydjg?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-05",
+   "imagem": "",
+   "coletadoEm": "2026-12-06T18:34:50Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "57138ecbae18",
+   "titulo": "Pró-reitoria de Graduação lança Pesquisa de Avaliação",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTWlxblNjOVU0VmpMWVpFSGhkdzdwXzJadE9xY0lYZFAxRVVZRGdxU2NfRy1TazM5ZUx6UTlubGxmcVNub2ZieUxRVEdJaS1US2h6dFVLYi1jMDFlbjREakFXZG5Wd0oydGRrd0tVa0JaaGZOeGd5OGtUbTFuYjRuX2hHeDhQcktK?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-07",
+   "imagem": "",
+   "coletadoEm": "2026-12-07T23:38:44Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "86c5c6fa73f9",
+   "titulo": "Edital 169-2026 PSCS 2026.2 - Campus Guarabira.docx",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUpCWHduNlgyWFgtaUY2NWtnYU1YWm1mRnB3bXJOamlaX1RqQ3ZScXp1TDFadldMV3UwX216Zl9YUUtVS0ZzcXNqQU1lS2xIUk1WcF9OQm1iRnE4YXptLXNWazlkV21reHRyZGFyNlNKdEx1WUJvdlR5Y21mbk50YzM5c1A5T0NCaTNmUFo4QQ?oc=5",
    "resumo": "",
    "fonte": "IFPB",
    "fonteId": "ifpb",
    "dataPub": "2026-12-04",
    "imagem": "",
-   "coletadoEm": "2026-12-05T18:39:44Z",
+   "coletadoEm": "2026-12-07T23:38:44Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "71a0ecbc9701",
+   "titulo": "IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed",
+   "url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed",
+   "resumo": "IQM Quantum Computers Plc will lead the FabriQ consortium, a nine-member group, in developing a superconducting quantum computing testbed in the UK. This initiative is part of the UK government's ProQure program and is valued at £14 million ($18.2 million USD). This follows IQM's earlier selection to lead the…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-06",
+   "imagem": "",
+   "coletadoEm": "2026-12-06T18:35:22Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "261fd36f3b32",
+   "titulo": "Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed",
+   "url": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed",
+   "resumo": "Rigetti UK Limited secured an £8.5 million ($11.04 million USD) contract from the UK government's ProQure program to deploy a 108-qubit quantum computing testbed. This project aims to advance hardware scaling, benchmarking, and real-time quantum error correction. The initiative involves a six-member UK consortium and…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-06",
+   "imagem": "",
+   "coletadoEm": "2026-12-06T18:35:22Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "f590ee6cdfcb",
+   "titulo": "IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC",
+   "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc",
+   "resumo": "IonQ has secured a £12.9 million (US$16.7 million) contract from the UK government to build a 256-qubit quantum computer called OCTET at the National Quantum Computing Centre (NQCC). This system, built in Oxford, will be accessible to UK researchers, businesses, and public agencies. OCTET aims for high gate fidelity…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-07",
+   "imagem": "",
+   "coletadoEm": "2026-12-07T23:39:13Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "d83f22d194c0",
+   "titulo": "Processo Seletivo de Ingresso de Graduado da UFCG disponibiliza mais de 200 vagas",
+   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/03/processo-seletivo-de-ingresso-de-graduado-da-ufcg-disponibiliza-mais-de-200-vagas",
+   "resumo": "A Universidade Federal de Campina Grande (UFCG) divulgou o edital do Processo Seletivo para Ingresso de Graduado (PSIG), período 2027.1. São oferecidas 287 vagas, distribuídas entre ampla concorrência e cotas, em cursos de graduação nos sete campi da instituição. Para participar da seleção, o candidato deve ter…",
+   "fonte": "Paraíba Online",
+   "fonteId": "paraibaonline",
+   "dataPub": "2026-12-04",
+   "imagem": "",
+   "coletadoEm": "2026-12-04T18:47:17Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 32,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "d912c7506201",
+   "titulo": "UFPB desenvolve plataforma que calcula potencial de produção de biogás na Paraíba",
+   "url": "https://jornaldaparaiba.com.br/tecnologia/ufpb-desenvolve-plataforma-que-calcula-potencial-de-producao-de-biogas-na-paraiba",
+   "resumo": "Foto: Sidney Oliveira/Agência Pará/Fotos Públicas Uma plataforma desenvolvida por pesquisadores da Universidade Federal da Paraíba (UFPB) permite estimar quanto biogás e energia podem ser produzidos a partir de dejetos animais no estado. A ferramenta, chamada Biosensus, utiliza dados agropecuários para identificar o…",
+   "fonte": "Jornal da Paraíba",
+   "fonteId": "jornaldaparaiba",
+   "dataPub": "2026-12-07",
+   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/ufpb-desenvolve-plataforma-que-calcula-potencial-d0022314300202612071704-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fufpb-desenvolve-plataforma-que-calcula-potencial-d0022314300202612071704.jpg%3Fxid%3D1245699&amp;xid=1245699",
+   "coletadoEm": "2026-12-07T23:38:45Z",
    "tipo": "ensino",
    "programas": [
     "ensino",
@@ -83,339 +229,190 @@
     "fomento"
    ],
    "escopo": "Paraíba",
-   "pontos": 33,
+   "pontos": 32,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "0b96a1f8d8bf",
-   "titulo": "Livro da EDUEPB será utilizado em escolas da rede municipal de Campina",
-   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/05/livro-da-eduepb-sera-utilizado-em-escolas-da-rede-municipal-de-campina",
-   "resumo": "Após ser selecionado para integrar a lista dos novos livros didáticos nacionais da Editora FTD Educação, uma das principais fornecedoras de materiais educacionais do Programa Nacional do Livro Didático (PNLD) no Brasil, o livro “Versos de Impulso”, publicado pela Editora da Universidade Estadual da Paraíba (EDUEPB)…",
-   "fonte": "Paraíba Online",
-   "fonteId": "paraibaonline",
-   "dataPub": "2026-12-05",
+   "id": "942eee584cb2",
+   "titulo": "52% dos executivos não têm retorno mensurável com IA, diz Amcham Brasil",
+   "url": "https://paraibabusiness.com.br/52-dos-executivos-nao-tem-retorno-mensuravel-com-ia-diz-amcham-brasil",
+   "resumo": "Um total de 52% dos executivos brasileiros dizem que ainda não têm retorno mensurável dos investimentos em inteligência artificial (IA), segundo a pesquisa Panorama 2027, da Câmara Americana de Comércio para o Brasil (Amcham Brasil), feita em parceria com a consultoria Humanizadas. O levantamento ouviu 662 executivos…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-07",
    "imagem": "",
-   "coletadoEm": "2026-12-05T19:20:38Z",
-   "tipo": "ensino",
+   "coletadoEm": "2026-12-07T23:38:46Z",
+   "tipo": "ia-gov",
    "programas": [
-    "ensino",
-    "transversal"
+    "secretaria2030",
+    "fomento"
    ],
    "escopo": "Paraíba",
-   "pontos": 33,
+   "pontos": 32,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "5afb1c890b91",
-   "titulo": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
-   "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme",
-   "resumo": "The Department of Government Enablement (DGE) has launched a new program with QuantumGate, part of the Advanced Technology Research Council (ATRC), to help Abu Dhabi Government entities prepare for emerging cybersecurity challenges posed by advances in quantum computing. Under the guidance of the UAE Cyber Security…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-04",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_23-27.png",
-   "coletadoEm": "2026-12-04T19:45:43Z",
+   "id": "ae6ffa92647f",
+   "titulo": "Inscrições para estágio no TJPB com bolsa de R$ 1.800 vão até quinta-feira",
+   "url": "https://www.clickpb.com.br/paraiba/800-inscricoes-estagio-tjpb.html",
+   "resumo": "O processo seletivo aceita inscrições até o dia 10/12, quinta-feira",
+   "fonte": "ClickPB",
+   "fonteId": "clickpb",
+   "dataPub": "2026-12-07",
+   "imagem": "https://www.clickpb.com.br/wp-content/uploads/2026/10/tjpb-eleicao-mesa-diretora-scaled.jpg",
+   "coletadoEm": "2026-12-07T23:38:46Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 31,
+   "urgente": true,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "76472fdedc31",
+   "titulo": "Apoio da Finep impulsiona o Brasil no desenvolvimento de tecnologias quânticas",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUE9ISk5CSW51MEk1UEhsMUtLWlBQRHFmcklZbTl3cDM0Z1htdTBLR0h5Z3hCTlNDSVZJejk4NF9zd2dPdExLWEVXMU1BemlZLWVaZ3NGaVpTN2tkX1lrMVJ5eE0wSV8yZnd5STVJaFdLTExCZEJNa3RTUGxjLUdtNGMzVC0xZW51MDlsWFJlYWRSTGdGb1dVNF93MTFXVm5aTVhZOTgwcjhUNzJSelBJ?oc=5",
+   "resumo": "",
+   "fonte": "Finep",
+   "fonteId": "finep",
+   "dataPub": "2026-12-07",
+   "imagem": "",
+   "coletadoEm": "2026-12-07T23:38:51Z",
    "tipo": "quantica",
    "programas": [
     "ciquanta",
-    "seguranca"
+    "fomento"
    ],
-   "escopo": "Global",
-   "pontos": 33,
+   "escopo": "Nacional",
+   "pontos": 30,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "b84198efd423",
-   "titulo": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System",
-   "url": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system",
-   "resumo": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC) system. This 24-month project focuses on creating a secure communication system for critical…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-06",
-   "imagem": "",
-   "coletadoEm": "2026-12-06T18:35:22Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "0c16dd4c0447",
-   "titulo": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1",
-   "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1",
-   "resumo": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of prototype quantum computers, manufacturing scale-up, and independent evaluation across various qubit architectures. The program aims to establish standardized…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-06",
-   "imagem": "",
-   "coletadoEm": "2026-12-06T18:35:22Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "98d8fc9b7f35",
-   "titulo": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack-Scale Photonic Quantum Testbed",
-   "url": "https://quantumcomputingreport.com/aegiq-secures-14-million-18-2-million-usd-uk-proqure-contract-to-build-rack-scale-photonic-quantum-testbed",
-   "resumo": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre. This project combines advanced photon sources and silicon photonics with a focus on integrating with high-performance computing. The testbed aims…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-06",
-   "imagem": "",
-   "coletadoEm": "2026-12-06T18:35:22Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "d96dac47e618",
-   "titulo": "Perguntas Frequentes Chamada CNPq/Embrapii Nº 39/2026 Programa de Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI) CNP",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3JoM1ljOHhwY2hNWDRMdXNaZEY5LXA4Smk2LTBjMjNrQXM1UXhTLWFWRDAtRjdZTXRMdHRETFVVaXlFT0VsdUdsbDcwb0NmZVRmNUR4MC04VzYzMDlfeWtqc2h6ZWZmdDUzTGR2djVuRmVmQ0JkNUVNaW9rSGFMUl9VaDF4R3lMcGZmNEJSYzdsYmFMMWxhQjE5RndpUQ?oc=5",
+   "id": "44cf7da6de0a",
+   "titulo": "Prêmio de Fotograﬁa - Ciência & Arte do CNPq oferece a´té R$ 15 mil a imagens relacionadas a pesquisas científicas; inscrições até 27/01",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZXZHV0ZxT2pRUDI4ZDBjTkxaM01kQ252bW1qcjZhNzF5SVFDeEp0OVhLekhBeV9DS2RVTUpnT29ZbjV0SVRIOC1uOGMxeXhpMmhzX3dzRy1GSGN1aE1oZE9JOTdaZDZwLTNVOTlyemdjbHhzVi1kM3F3UG1pQnczMENIVmNHd1B3TFdjc1Z1S2NnYU8xLWNVTXlYczJ3YUJRSm5yMWlBdGhUVHRqOXIxRU44R3p2S0hhZ3JLM3Blb0xhRGhLVkhhQjJLOG5iNUgtLTJVWlhXdVBBU2ZqVTl1ckVPWWJ1X1REZDhwWTJvbVI2MlJZZjZ0NzA5aUlNVFRCV2szS1VNcFlDYUQxMVNRQzBZcmE?oc=5",
    "resumo": "",
    "fonte": "CNPq",
    "fonteId": "cnpq",
-   "dataPub": "2026-12-02",
+   "dataPub": "2026-12-07",
    "imagem": "",
-   "coletadoEm": "2026-12-03T12:20:43Z",
+   "coletadoEm": "2026-12-07T23:38:52Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 30,
+   "urgente": true,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "88664ac48f82",
+   "titulo": "Museu de Arte e Ciência de Campina Grande tem programação natalina divulgada; confira as atrações",
+   "url": "https://jornaldaparaiba.com.br/qualaboa/museu-de-arte-e-ciencia-de-campina-grande-tem-programacao-natalina-divulgada-confira-as-atracoes",
+   "resumo": "Museu de Arte e Ciência de Campina Grande. Reprodução MAC O Museu de Arte e Ciência de Campina Grande (MAC) divulgou, nesta segunda-feira (7), a programação natalina do museu. O evento tem entrada gratuita e será promovido entre os dias 11 e 13 de dezembro, com diversas apresentações culturais. LEIA TAMBÉM: 8 de…",
+   "fonte": "Jornal da Paraíba",
+   "fonteId": "jornaldaparaiba",
+   "dataPub": "2026-12-07",
+   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/museu-de-arte-e-ciencia-de-campina-grande-tem-prog0022314100202612071623-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fmuseu-de-arte-e-ciencia-de-campina-grande-tem-prog0022314100202612071623.jpg%3Fxid%3D1245695&amp;xid=1245695",
+   "coletadoEm": "2026-12-07T23:38:45Z",
+   "tipo": "patrimonio",
+   "programas": [
+    "patrimonio"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "a84aaa883f35",
+   "titulo": "No Conselho Consultivo da Finep, Anprotec cobra retomada do apoio federal às incubadoras",
+   "url": "https://anprotec.org.br/site/2026/12/no-conselho-consultivo-da-finep-anprotec-cobra-retomada-do-apoio-federal-as-incubadoras",
+   "resumo": "Integrantes do Conselho Consultivo da Finep na última reunião de […] O post No Conselho Consultivo da Finep, Anprotec cobra retomada do apoio federal às incubadoras apareceu primeiro em Anprotec .",
+   "fonte": "Anprotec",
+   "fonteId": "anprotec",
+   "dataPub": "2026-12-07",
+   "imagem": "https://anprotec.org.br/site/wp-content/uploads/2026/12/Rn-Conselho-Consultivo-Finep_20261204-1024x576.jpeg",
+   "coletadoEm": "2026-12-07T23:39:32Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "a483195031cb",
+   "titulo": "Prefeitura de Algodão de Jandaíra lança edital de licitação e deve gastar R$ 180 mil em chester",
+   "url": "https://www.clickpb.com.br/paraiba/compra-chester-algodao-jandaira.html",
+   "resumo": "Pregão presencial está marcado para 17/12/2026, às 10:00. Valor estimado é de R$ 180.600,00; aves serão distribuídas gratuitamente às famílias.",
+   "fonte": "ClickPB",
+   "fonteId": "clickpb",
+   "dataPub": "2026-12-07",
+   "imagem": "https://www.clickpb.com.br/wp-content/uploads/2026/12/prefeitura-de-algodao-de-jandaira-lanca-edita-1796656283518-i00m.webp",
+   "coletadoEm": "2026-12-07T23:38:46Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "bae7ea0a07dc",
+   "titulo": "Goiás supera R$ 600 milhões em investimentos em ciência, tecnologia e inovação desde 2019",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlROLVluMzBfeVFBblN6YWpMYU9SZy1zS1NtSDRMb2pnek5HMFJkX05FbGVfbGlrUVByUm92TXVQS2NoZ2JpbUlfWENrTGR0WUwwb2o0UlQtdWR3LWJUSHZZUkx3R2lxMVpFLS1DYUJRTmt4all6cE5uT2UzTWlMZlVDMVBYeWkzd1dyb3ZqMjR0UUFrWTRvZXI4Q0VvMnlQSW1tT0tRVERNQVNOSUltQUhR?oc=5",
+   "resumo": "",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-03",
+   "imagem": "",
+   "coletadoEm": "2026-12-05T18:40:43Z",
    "tipo": "inovacao",
    "programas": [
     "fomento",
-    "ensino",
     "inovacao"
    ],
    "escopo": "Nacional",
-   "pontos": 32,
+   "pontos": 27,
    "urgente": false,
-   "relevancia": "alta",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "45bbe944a08d",
-   "titulo": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
-   "url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography",
-   "resumo": "Eight technology companies backed a U.S. government call to speed the adoption of quantum-resistant security standards after federal officials warned that advances in artificial intelligence could put some cryptographic protections at risk. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-03",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Eight-tech-leaders-support-post-quantum-cryptography-1.png",
-   "coletadoEm": "2026-12-03T12:21:21Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "secretaria2030"
-   ],
-   "escopo": "Global",
-   "pontos": 32,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "32c1173a8349",
-   "titulo": "Missão da CAPES na Irlanda amplia experiências de internacionalização para professores da educação básica",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2JDT2FMRHN3ZDdUeWZYVWEzZmpHWXN5S2d6LW0yaDliTzByVEFGV2JFbXozcnhhMXZiZnNVOHctVlBTemtCcDRCOURnRWttTTJ0eXpuLTZJSFlndEFvLXFmNmN0czVNOWlaY1BvNTRuQWZiWHMxWjNHUXVaLTAyWGFHVEZlMzVIRkpXeU5QQlBHZXRVSXI5OE9zT3BvMFF6NjRaaklDc0cxVUgxWGpUTjVkRE54N1ZwTUNPRXVmTnhnSE1Fbjdxbmd3QnJJQTZBbDJCNzRKYW1TLXRaWHphRGM4OGxCNktYWnc?oc=5",
-   "resumo": "",
-   "fonte": "CAPES",
-   "fonteId": "capes",
-   "dataPub": "2026-12-04",
-   "imagem": "",
-   "coletadoEm": "2026-12-05T18:39:49Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "transversal"
-   ],
-   "escopo": "Nacional",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "0fd56bdbd647",
-   "titulo": "MCom e BID obtêm aval para US$ 605 mi em inclusão digital",
-   "url": "https://telesintese.com.br/mcom-e-bid-obtem-aval-para-us-605-mi-em-inclusao-digital",
-   "resumo": "Cofiex aprovou parcialmente pleito de US$ 750 milhões, com disponibilidade orçamentária de US$ 605,2 milhões para a operação. O post MCom e BID obtêm aval para US$ 605 mi em inclusão digital apareceu primeiro em TeleSíntese .",
-   "fonte": "Tele.Síntese",
-   "fonteId": "telesintese",
-   "dataPub": "2026-12-05",
-   "imagem": "https://telesintese.com.br/wp-content/uploads/2024/09/real_moeda_dinheiro_1_foto_freepik.jpg",
-   "coletadoEm": "2026-12-05T18:40:14Z",
-   "tipo": "inclusao",
-   "programas": [
-    "inclusao",
-    "internacional",
-    "fomento"
-   ],
-   "escopo": "Nacional",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "67aaf1552ad6",
-   "titulo": "Preço da gasolina volta a cair e oscila entre R$ 6,03 e R$ 6,49 em pesquisa do Procon-JP",
-   "url": "https://www.polemicaparaiba.com.br/cidades/joao-pessoa/preco-da-gasolina-volta-a-cair-e-oscila-entre-r-603-e-r-649-em-pesquisa-do-procon-jp",
-   "resumo": "Foto: Reprodução/Prefeitura de João Pessoa Pesquisa comparativa do Procon de João Pessoa registra que o preço do litro da gasolina comum, para pagamento à vista, volta a mostrar redução O post Preço da gasolina volta a cair e oscila entre R$ 6,03 e R$ 6,49 em pesquisa do Procon-JP apareceu primeiro em Polêmica Paraíba…",
+   "id": "90b30301ef50",
+   "titulo": "PF mira suspeitos de desviar R$ 2,2 milhões da Caixa em operação na Paraíba e cumpre mandados em duas cidades",
+   "url": "https://www.polemicaparaiba.com.br/na-rota-da-justica/pf-mira-suspeitos-de-desviar-r-22-milhoes-da-caixa-em-operacao-na-paraiba-e-cumpre-mandados-em-duas-cidades",
+   "resumo": "A Polícia Federal (PF) deflagrou, nesta quinta-feira (3/12), a Operação Desfalque na Paraíba para aprofundar as investigações sobre uma possível apropriação indevida de recursos da Caixa Econômica Federal (CEF). As irregularidades apuradas ocorreram no contexto da prestação de serviços de correspondente bancário…",
    "fonte": "Polêmica Paraíba",
    "fonteId": "polemicapb",
    "dataPub": "2026-12-03",
-   "imagem": "https://uploads.polemicaparaiba.com.br/2026/05/Procon-JP.jpeg",
-   "coletadoEm": "2026-12-03T13:32:51Z",
-   "tipo": "ciencia",
+   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/Policia-Federal.webp",
+   "coletadoEm": "2026-12-03T12:20:35Z",
+   "tipo": "evento",
    "programas": [
     "fomento",
     "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "571c7e09f920",
-   "titulo": "Lucas Ribeiro participa de evento internacional sobre inteligência artificial no MIT, nos Estados Unidos",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHBjX0JhZklYM1VVdU9HdE9reXRIQ1VneklWa284RExMQzhuT0dSal9YSnNoWEJhM2xxRkl2Y2R2eXF6blBrZUV2TWxjUUdVNVAybkdUZVQ2bkpONmxJcHhZN0tPUUxoOGNrSmZGX2hQNHZJVnVjNG05TkN0VlBFejRjNGl5NVdqVmZJQXQ0cTU5c2VxZ0tNWFozUjhjdW1BRFRpb0ltaVEtaVBuUmxqTGNBZGM1Y3VEU0JmSUh4RHpqYTZ6MGY4UjM3RQ?oc=5",
-   "resumo": "",
-   "fonte": "Portal do Governo da Paraíba",
-   "fonteId": "governo-pb",
-   "dataPub": "2026-12-04",
-   "imagem": "",
-   "coletadoEm": "2026-12-04T18:47:15Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "1ee71bc58784",
-   "titulo": "Prefeitura de Santa Luzia abre concurso público com 168 vagas e salários de até R$ 5 mil",
-   "url": "https://folhapatoense.com/2026/12/06/prefeitura-de-santa-luzia-abre-concurso-publico-com-168-vagas-e-salarios-de-ate-r-5-mil",
-   "resumo": "A Prefeitura de Santa Luzia, na Região Metropolitana de Patos, lançou o edital de um concurso público com 168 vagas para cargos de níveis fundamental incompleto, médio, técnico e superior. As inscrições começam às 8h do dia 8 de dezembro de 2026 e seguem até às 23h59 do dia 10 de janeiro de 2027. Os […]",
-   "fonte": "Folha Patoense",
-   "fonteId": "folhapatoense",
-   "dataPub": "2026-12-06",
-   "imagem": "",
-   "coletadoEm": "2026-12-06T18:34:52Z",
-   "tipo": "edital",
-   "programas": [
-    "transversal",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "143f9f9a80b3",
-   "titulo": "IA, interoperabilidade e o futuro da saúde",
-   "url": "https://startupi.com.br/ia-interoperabilidade-e-o-futuro-da-saude",
-   "resumo": "Startupi IA, interoperabilidade e o futuro da saúde GZM e Canal Management produzem entrevista especial com Fabrício Campolina sobre o cenário e os principais desafios da saúde no Brasil O post IA, interoperabilidade e o futuro da saúde aparece primeiro em Startupi e foi escrito por Redação Startupi O post IA…",
-   "fonte": "Startupi",
-   "fonteId": "startupi",
-   "dataPub": "2026-12-02",
-   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/saude-canal.jpeg",
-   "coletadoEm": "2026-12-02T09:05:34Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "secretaria2030"
-   ],
-   "escopo": "Nacional",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "86d68a1c2561",
-   "titulo": "Preço de ceia de Natal completa varia entre R$ 420 e mais de R$ 2 mil em João Pessoa, diz Procon",
-   "url": "https://jornaldaparaiba.com.br/economia/preco-de-ceia-de-natal-completa-varia-entre-r-420-e-mais-de-r-2-mil-em-joao-pessoa-diz-procon",
-   "resumo": "Preço de ceia de Natal completa varia entre R$ 420 e mais de R$ 2 mil em João Pessoa, diz Procon - Foto: iStock. O preço de ceias de Natal completas variam entre R$ 420 e R$ 2,8 mil em João Pessoa, no dia 30 de novembro, em pesquisa realizada pelo Procon-PB, divulgada nesta quarta-feira (2). Foram pesquisados 241…",
-   "fonte": "Jornal da Paraíba",
-   "fonteId": "jornaldaparaiba",
-   "dataPub": "2026-12-02",
-   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/preco-de-ceia-de-natal-completa-varia-entre-r-420-0022302900202612021804-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fpreco-de-ceia-de-natal-completa-varia-entre-r-420-0022302900202612021804.jpg%3Fxid%3D1245183&amp;xid=1245183",
-   "coletadoEm": "2026-12-03T12:20:31Z",
-   "tipo": "evento",
-   "programas": [
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "52015d13f163",
-   "titulo": "PC realiza ação de combate à pirataria na Paraíba; operação acontece no Brasil e outros dez países",
-   "url": "https://portalcorreio.com.br/pc-realiza-acao-de-combate-a-pirataria-na-paraiba-operacao-acontece-no-brasil-e-outros-dez-paises",
-   "resumo": "A Polícia Civil da Paraíba se mobiliza, nesta quinta-feira (3), para dar cumprimento a 9ª fase da Operação 404, destinada ao enfrentamento aos crimes contra a propriedade intelectual praticados em ambiente digital. A ação acontece em 11 países. Esta mobilização é coordenada pelo Ministério da Justiça e Segurança…",
-   "fonte": "Portal Correio",
-   "fonteId": "portalcorreio",
-   "dataPub": "2026-12-03",
-   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2025/07/ea292b550164a2af638330e53e098210.jpg",
-   "coletadoEm": "2026-12-03T12:20:33Z",
-   "tipo": "evento",
-   "programas": [
-    "inovacao",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "b51251a91df6",
-   "titulo": "Apenas 12% dos CEOs conseguem aumentar receitas e reduzir custos com inteligência artificial",
-   "url": "https://paraibabusiness.com.br/apenas-12-dos-ceos-conseguem-aumentar-receitas-e-reduzir-custos-com-inteligencia-artificial",
-   "resumo": "A expansão da inteligência artificial nas empresas não garante, por si só, melhores resultados financeiros. Para transformar a tecnologia em vantagem competitiva, gestores precisam avaliar quais decisões podem ser aprimoradas pelas ferramentas e como medir os efeitos sobre receitas, custos e produtividade. O desafio…",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-02",
-   "imagem": "",
-   "coletadoEm": "2026-12-03T12:20:34Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030"
    ],
    "escopo": "Paraíba",
    "pontos": 27,
@@ -428,8 +425,8 @@
  "secom": [
   {
    "titulo": "Lucas Ribeiro apresenta Ciquanta no MIT e anuncia inauguração para março de 2027",
-   "portal": "MaisPB",
-   "url": "https://www.maispb.com.br/911593/lucas-ribeiro-apresenta-ciquanta-no-mit-e-anuncia-inauguracao-para-marco-de-2027.html",
+   "portal": "Polêmica Paraíba",
+   "url": "https://www.polemicaparaiba.com.br/politica/lucas-ribeiro-apresenta-ciquanta-no-mit-e-anuncia-inauguracao-para-marco-de-2027",
    "dataPub": "2026-12-05",
    "programas": [
     "ciquanta"
@@ -439,13 +436,13 @@
  ],
  "propostas": [],
  "doeAuto": {
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "lido": false,
   "obs": "Nenhuma edição do Diário Oficial publicada para esta data até o momento da coleta.",
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-06T16:23:10-03:00",
+ "geradoEm": "2026-12-07T20:40:28-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -460,9 +457,9 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 32,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 3,
+   "feed": "https://www.abc.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -514,9 +511,9 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 23,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 7,
+   "feed": "https://agencia.fapesp.br/rss/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -541,7 +538,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 13,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -550,7 +547,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 5,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -559,7 +556,7 @@
    "id": "anprotec",
    "nome": "Anprotec",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "https://anprotec.org.br/site/feed/",
    "via": "feed",
    "obs": ""
@@ -577,7 +574,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -586,7 +583,7 @@
    "id": "worldbank-digital",
    "nome": "Banco Mundial Digital",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -613,7 +610,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 14,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -649,7 +646,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 18,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -658,7 +655,7 @@
    "id": "codata",
    "nome": "CODATA",
    "ok": true,
-   "itens": 7,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -667,7 +664,7 @@
    "id": "ec-digital",
    "nome": "Comissão Europeia Digital",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -703,7 +700,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 14,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -712,7 +709,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 17,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -721,7 +718,7 @@
    "id": "embrapii",
    "nome": "Embrapii",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "https://embrapii.org.br/feed/",
    "via": "feed",
    "obs": ""
@@ -730,16 +727,16 @@
    "id": "eso",
    "nome": "ESO",
    "ok": true,
-   "itens": 1,
+   "itens": 0,
    "feed": "https://www.eso.org/public/news/feed/",
    "via": "feed",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 3,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -748,7 +745,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 13,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -757,7 +754,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 4,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -802,7 +799,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -820,7 +817,16 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 37,
+   "itens": 36,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "insa",
+   "nome": "INSA",
+   "ok": true,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -847,7 +853,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 13,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -856,9 +862,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 32,
+   "feed": "https://itforum.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -883,7 +889,7 @@
    "id": "unicamp",
    "nome": "Jornal da Unicamp",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -910,7 +916,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 18,
+   "itens": 19,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -919,7 +925,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 39,
+   "itens": 37,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1045,7 +1051,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 9,
+   "itens": 11,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1054,7 +1060,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 11,
+   "itens": 13,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1126,7 +1132,7 @@
    "id": "quanta",
    "nome": "Quanta Magazine",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "feed": "https://api.quantamagazine.org/feed/",
    "via": "feed",
    "obs": ""
@@ -1144,7 +1150,7 @@
    "id": "restofworld",
    "nome": "Rest of World",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "feed": "https://restofworld.org/feed/latest/",
    "via": "feed",
    "obs": ""
@@ -1153,7 +1159,7 @@
    "id": "rnp",
    "nome": "RNP",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "https://www.rnp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1177,6 +1183,15 @@
    "obs": ""
   },
   {
+   "id": "sebrae-pb",
+   "nome": "Sebrae Paraíba",
+   "ok": true,
+   "itens": 21,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "semiengineering",
    "nome": "Semiconductor Engineering",
    "ok": true,
@@ -1189,7 +1204,7 @@
    "id": "serpro",
    "nome": "Serpro",
    "ok": true,
-   "itens": 13,
+   "itens": 10,
    "feed": "https://www.serpro.gov.br/RSS",
    "via": "feed",
    "obs": ""
@@ -1198,7 +1213,7 @@
    "id": "spacenews",
    "nome": "SpaceNews",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "https://spacenews.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1279,10 +1294,10 @@
    "id": "unesco",
    "nome": "UNESCO",
    "ok": true,
-   "itens": 3,
+   "itens": 0,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "unesco-whc",
@@ -1297,16 +1312,16 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.wscom.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
    "id": "xinhua",
    "nome": "Xinhua Ciência",
    "ok": true,
-   "itens": 4,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1400,14 +1415,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "insa",
-   "nome": "INSA",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": false,
@@ -1434,14 +1441,6 @@
   {
    "id": "scidev",
    "nome": "SciDev.Net",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "sebrae-pb",
-   "nome": "Sebrae Paraíba",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1481,14 +1480,14 @@
   }
  ],
  "curiosidade": {
-  "texto": "Uma sombra pode andar mais rápido que a luz. E isso não quebra nenhuma lei da física.",
-  "porque": "Se você girar uma lanterna, a mancha de luz projetada numa parede muito distante pode varrer mais rápido que a luz. Mas nada viaja de verdade de um ponto ao outro.",
-  "tema": "luz",
-  "area": "Relatividade",
-  "formula": "informação: nunca mais rápido que c"
+  "texto": "O desenho do átomo com bolinhas girando em órbitas, como o desta seção, é de 1913. Hoje sabemos que o elétron é mais uma nuvem do que um planetinha.",
+  "porque": "O modelo de Bohr foi um passo enorme, mas a mecânica quântica mostrou que só dá para falar em probabilidade de encontrar o elétron.",
+  "tema": "atomo",
+  "area": "Física atômica",
+  "formula": "modelo de Bohr, 1913"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-06-1623.png",
- "link": "https://radar.secties.pb.gov.br/edicao/50/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 50\n_Domingo, 6 de dezembro de 2026_\n\n*LUCAS RIBEIRO APRESENTA CIQUANTA NO MIT E ANUNCIA INAUGURAÇÃO PARA MARÇO DE 2027*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Olimpíada Paraibana de Química premia estudantes medalhistas e celebra talentos da ciência na Paraíba _(UEPB)_\n2. UFPB premia soluções tecnológicas no 9º Prêmio Delby Fernandes de Inovação _(UFPB)_\n3. Abu Dhabi Launches Government Post-Quantum Security Readiness Programme _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Pós-Graduação 2027.1 - Especialização em Gestão dos Rec Amb do Semiárido - Edital Nº 16/2026\n*Brasil:* Perguntas Frequentes Chamada CNPq/Embrapii Nº 39/2026 Programa de Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI) CNP\n*Mundo:* Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System\n\n> *Você sabia?* Uma sombra pode andar mais rápido que a luz. E isso não quebra nenhuma lei da física.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/50/"
+ "capa": "capa-2026-12-07-2040.png",
+ "link": "https://radar.secties.pb.gov.br/edicao/51/",
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 51\n_Segunda-feira, 7 de dezembro de 2026_\n\n*LUCAS RIBEIRO APRESENTA CIQUANTA NO MIT E ANUNCIA INAUGURAÇÃO PARA MARÇO DE 2027*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. *Prazo:* Restaurant Week movimenta R$ 3 milhões e reforça força da gastronomia paraibana _(Paraíba Business)_\n2. ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer _(The Quantum Insider)_\n3. INCUBES apoia empreendimento solidário em oficina de artesanato no IPE/UFPB — Universidade Federal da Paraíba - UFPB Núcleo Interdisciplinar de Pesquisa e Extensão em Economia Solidária e Educação… _(UFPB)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Pró-reitoria de Graduação lança Pesquisa de Avaliação\n*Brasil:* Apoio da Finep impulsiona o Brasil no desenvolvimento de tecnologias quânticas\n*Mundo:* IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed\n\n> *Você sabia?* O desenho do átomo com bolinhas girando em órbitas, como o desta seção, é de 1913. Hoje sabemos que o elétron é mais uma nuvem do que um planetinha.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/51/"
 }
