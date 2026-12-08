@@ -442,7 +442,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-07T20:40:28-03:00",
+ "geradoEm": "2026-12-07T21:36:00-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -583,7 +583,7 @@
    "id": "worldbank-digital",
    "nome": "Banco Mundial Digital",
    "ok": true,
-   "itens": 2,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -652,15 +652,6 @@
    "obs": ""
   },
   {
-   "id": "codata",
-   "nome": "CODATA",
-   "ok": true,
-   "itens": 6,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "ec-digital",
    "nome": "Comissão Europeia Digital",
    "ok": true,
@@ -673,7 +664,7 @@
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 7,
+   "itens": 5,
    "feed": "https://confap.org.br/news/feed/",
    "via": "feed",
    "obs": ""
@@ -709,7 +700,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 14,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -787,15 +778,6 @@
    "obs": ""
   },
   {
-   "id": "horizontes",
-   "nome": "Horizontes de Inovação",
-   "ok": true,
-   "itens": 0,
-   "feed": "https://horizontesdeinovacao.pb.gov.br/feed/",
-   "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
-  },
-  {
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
@@ -808,7 +790,7 @@
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "via": "feed",
    "obs": ""
@@ -853,7 +835,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 12,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -925,7 +907,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 37,
+   "itens": 36,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -970,7 +952,7 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 8,
+   "itens": 7,
    "feed": "https://nossaciencia.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1051,7 +1033,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 11,
+   "itens": 10,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1060,7 +1042,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 13,
+   "itens": 12,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1069,7 +1051,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 24,
+   "itens": 20,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1186,7 +1168,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 21,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1204,7 +1186,7 @@
    "id": "serpro",
    "nome": "Serpro",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "https://www.serpro.gov.br/RSS",
    "via": "feed",
    "obs": ""
@@ -1213,7 +1195,7 @@
    "id": "spacenews",
    "nome": "SpaceNews",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "https://spacenews.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1249,7 +1231,7 @@
    "id": "theconversation-br",
    "nome": "The Conversation Brasil",
    "ok": true,
-   "itens": 40,
+   "itens": 39,
    "feed": "https://theconversation.com/br/articles.atom",
    "via": "feed",
    "obs": ""
@@ -1375,6 +1357,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "codata",
+   "nome": "CODATA",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "europeana",
    "nome": "Europeana",
    "ok": false,
@@ -1385,6 +1375,14 @@
   {
    "id": "fapesq",
    "nome": "FAPESQ",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "horizontes",
+   "nome": "Horizontes de Inovação",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1486,5 +1484,5 @@
   "area": "Física atômica",
   "formula": "modelo de Bohr, 1913"
  },
- "capa": "capa-2026-12-07-2040.png"
+ "capa": "capa-2026-12-07-2136.png"
 }
