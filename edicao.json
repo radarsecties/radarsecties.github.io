@@ -439,7 +439,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-08T18:49:46-03:00",
+ "geradoEm": "2026-12-08T19:29:37-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -706,7 +706,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 15,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -796,7 +796,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 7,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -814,7 +814,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 33,
+   "itens": 34,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -913,7 +913,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 18,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1102,7 +1102,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1120,7 +1120,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 6,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1183,7 +1183,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 16,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1484,7 +1484,7 @@
   "formula": "34° 47′ O: o leste das Américas"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-08-1849.png",
+ "capa": "capa-2026-12-08-1929.png",
  "link": "https://radar.secties.pb.gov.br/edicao/52/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 52\n_Terça-feira, 8 de dezembro de 2026_\n\n*LUCAS RIBEIRO APRESENTA CIQUANTA NO MIT E PREVÊ INAUGURAÇÃO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. QuEra Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Programme _(The Quantum Insider)_\n2. Entrevista no Jornal “A UNIÃO” — UNIVERSIDADE FEDERAL DA PARAÍBA - UFPB Núcleo de Educação Emocional _(UFPB)_\n3. Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC _(Quantum Computing Report)_\n\n> *Você sabia?* A Ponta do Seixas, em João Pessoa, é o ponto mais a leste das Américas. Por isso a cidade é conhecida como o lugar onde o Sol nasce primeiro no continente.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/52/"
 }
