@@ -454,7 +454,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-09T21:40:36-03:00",
+ "geradoEm": "2026-12-09T22:34:32-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -469,7 +469,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 16,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -559,7 +559,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 6,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -568,7 +568,7 @@
    "id": "anprotec",
    "nome": "Anprotec",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "https://anprotec.org.br/site/feed/",
    "via": "feed",
    "obs": ""
@@ -820,7 +820,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 36,
+   "itens": 34,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -848,6 +848,15 @@
    "nome": "Ipea",
    "ok": true,
    "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "iphan",
+   "nome": "Iphan",
+   "ok": true,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -892,7 +901,7 @@
    "id": "jornalusp",
    "nome": "Jornal da USP",
    "ok": true,
-   "itens": 19,
+   "itens": 20,
    "feed": "https://jornal.usp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1180,7 +1189,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1425,14 +1434,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "iphan",
-   "nome": "Iphan",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "jampanews",
    "nome": "Jampa News",
    "ok": false,
@@ -1497,7 +1498,7 @@
   "formula": "efeito Mpemba"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-09-2140.png",
+ "capa": "capa-2026-12-09-2234.png",
  "link": "https://radar.secties.pb.gov.br/edicao/53/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 53\n_Quarta-feira, 9 de dezembro de 2026_\n\n*UFPB É CONTEMPLADA COM 226 BOLSAS PARA A PÓS-GRADUAÇÃO EM EDITAIS DA FAPESQ*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Compras sustentáveis: Centro Artístico Cultural sedia 7ª edição do “Brechózão” com foco no consumo consciente _(UEPB)_\n2. Toobit Launches $5 Million Fund for Post-Quantum Security Research _(The Quantum Insider)_\n3. Senado aprova inclusão da inteligência artificial na educação digital das escolas _(Paraíba Online)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Pesquisadores da UFPB e da UnB discutiram relação entre gravitação e Física Quântica em palestra na Universidade\n*Brasil:* Seminário Rota da Ciência, Tecnologia e Inovação Brasil-China 2026 é encerrado com premiação de jovens talentos brasileiros e chineses\n*Mundo:* NVision Appoints Harvard Professor Marko Lončar to Scientific Advisory Board\n\n> *Você sabia?* Água quente às vezes congela mais rápido que água fria. É o efeito Mpemba, e os físicos ainda discutem o porquê.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/53/"
 }
