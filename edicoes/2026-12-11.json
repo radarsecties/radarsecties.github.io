@@ -3,8 +3,69 @@
  "numero": 54,
  "modo": "automatico",
  "destaque": "Ilha Tech leva debate sobre saúde mental e empreendedorismo feminino à UFCG, em Cuité",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Ilha Tech leva debate sobre saúde mental e empreendedorismo feminino à UFCG, em Cuité; e Inscrições para o CFO do Corpo de Bombeiros terminam nesta sexta-feira (11).",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Museu de Arte Popular da Paraíba recebe 5ª edição do evento “Farofa na Praia de Campina”, neste sábado (12); e Ilha Tech leva debate sobre saúde mental e empreendedorismo feminino à UFCG, em Cuité.",
  "itens": [
+  {
+   "id": "c320a43403d8",
+   "titulo": "Hora do pitch: mais uma turma do Ouse Criar conclui pré-incubação no PTHI e chega ao Demoday",
+   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/hora-do-pitch-mais-uma-turma-do-ouse-criar-conclui-pre-incubacao-no-pthi-e-chega-ao-demoday",
+   "resumo": "A parceria entre a Secties e a Secretaria de Estado da Educação – SEE, concluiu, através do Parque Tecnológico Horizontes de Inovação – PTHI, mais um ciclo de pré-incubação do Ouse Criar, Programa de educação voltado para a inovação e o empreendedorismo no âmbito da Rede Estadual de Ensino da Paraíba. A iniciativa…",
+   "fonte": "Horizontes de Inovação",
+   "fonteId": "horizontes",
+   "dataPub": "2026-12-10",
+   "imagem": "",
+   "coletadoEm": "2026-12-11T04:28:01Z",
+   "tipo": "oficial",
+   "programas": [
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 46,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "f440d9773572",
+   "titulo": "Papo Tech amplia conexões com debates sobre inovação em João Pessoa, Campina Grande e Patos",
+   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/papo-tech-amplia-conexoes-com-debates-sobre-inovacao-em-joao-pessoa-campina-grande-e-patos",
+   "resumo": "A Secties, através do Parque Tecnológico Horizontes de Inovação – PTHI, realizou mais 3 edições do Papo Tech, um encontro que reúne empreendedores, startups, instituições e demais atores do ecossistema de inovação paraibano. O objetivo destes eventos é oferecer oportunidades para que o público discuta temas…",
+   "fonte": "Horizontes de Inovação",
+   "fonteId": "horizontes",
+   "dataPub": "2026-12-10",
+   "imagem": "",
+   "coletadoEm": "2026-12-11T04:28:01Z",
+   "tipo": "oficial",
+   "programas": [
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 46,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "c324d18a83ba",
+   "titulo": "PTHI participa da 15ª FETECH e fortalece conexões no ecossistema de inovação da Paraíba",
+   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/pthi-participa-da-15a-fetech-e-fortalece-conexoes-no-ecossistema-de-inovacao-da-paraiba",
+   "resumo": "O Parque Tecnológico Horizontes de Inovação (PTHI) participou da 15ª edição da Feira de Tecnologia de Campina Grande (FETECH), realizada entre os dias 7 e 12 de julho, no Centro de Convenções de Campina Grande. Com o tema “Inteligência Artificial, Inovação e Sustentabilidade”, a feira marcou o retorno do evento ao…",
+   "fonte": "Horizontes de Inovação",
+   "fonteId": "horizontes",
+   "dataPub": "2026-12-10",
+   "imagem": "",
+   "coletadoEm": "2026-12-11T04:28:01Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "secretaria2030"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 40,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
   {
    "id": "670f9cb3c34f",
    "titulo": "Museu de Arte Popular da Paraíba recebe 5ª edição do evento “Farofa na Praia de Campina”, neste sábado (12)",
@@ -90,6 +151,28 @@
    "origem": "auto"
   },
   {
+   "id": "aa34dd3d126d",
+   "titulo": "How Quantum Companies Can Tap Europe’s Latest Round of Tech Financing",
+   "url": "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing",
+   "resumo": "European quantum companies can seek equity or venture debt through financing routes backed by the European Investment Bank Group to help technology companies expand. The EQT-managed Scaleup Europe Fund typically invests €30 million to €300 million per company and is co-leading a Series B round for German quantum…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-10",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/7deytj7-8os.jpg",
+   "coletadoEm": "2026-12-11T03:05:35Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "inovacao",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "d0fe1c150a0e",
    "titulo": "UFPB premia soluções tecnológicas no 9º Prêmio Delby Fernandes de Inovação",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzJtZlJLRXdSdlRjalhuczVJLWhsX3hhc082QzVBZzd4QVVZS0k4QmxkSUxLMW4xcW1adngya2w1MkU4NUIyVXhBV2Y5OXZjS0F5Q213RHBTMG4zUlpNNTJDeHZhUzg5NDRXUFNSdFllYkQtQTFQc21nQnVlVVRMZmxYaG5OVkdyR2ZUNGlLTHFUVFJMd1BVemRDVnZPSWxucTJXLXhQQm5BczBQeEFDak1WQmR1ZlpmRmhzdVY0R3c?oc=5",
@@ -148,28 +231,6 @@
    "escopo": "Paraíba",
    "pontos": 34,
    "urgente": true,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "aa34dd3d126d",
-   "titulo": "How Quantum Companies Can Tap Europe’s Latest Round of Tech Financing",
-   "url": "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing",
-   "resumo": "European quantum companies can seek equity or venture debt through financing routes backed by the European Investment Bank Group to help technology companies expand. The EQT-managed Scaleup Europe Fund typically invests €30 million to €300 million per company and is co-leading a Series B round for German quantum…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-10",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/7deytj7-8os.jpg",
-   "coletadoEm": "2026-12-11T03:05:35Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "inovacao",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 34,
-   "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
@@ -254,7 +315,7 @@
    "escopo": "Paraíba",
    "pontos": 32,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -275,7 +336,7 @@
    "escopo": "Paraíba",
    "pontos": 31,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -316,27 +377,6 @@
     "transversal"
    ],
    "escopo": "Nacional",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "a802558484b7",
-   "titulo": "Edital de Retificação 38-2026 - Especialização Gestão Escolar.docx",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaDZoRTBudGRKSHpCVl93NGlNOGFHNXhWcFhaaHBGQkpGMndCdWU2bUFVdUdlbjJSZjM3OEVhdi1yQjdiejdoalc1N3hOeEljZnhMaHBtbC1iLVBDV0MzcXo1S2lJMHk2djUtcm10Wkt4YVZkMzV0QjduS00xUi1TVnExZkVXbXlKQXhUNUhzWGhEVEh5WS1sdmlWY042M3lMWkpYaGFCRXhSN1UyTUNlNzhWdnhrajAycGN4UEFtMVZPYkhv?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-07",
-   "imagem": "",
-   "coletadoEm": "2026-12-10T00:38:52Z",
-   "tipo": "edital",
-   "programas": [
-    "transversal",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
    "pontos": 28,
    "urgente": false,
    "relevancia": "radar",
@@ -383,50 +423,31 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "87b1ceb9ddd4",
-   "titulo": "Abono Natalino: 621 mil famílias da Paraíba recebem benefício nesta quinta-feira (10)",
-   "url": "https://jornaldaparaiba.com.br/economia/abono-natalino-621-mil-familias-da-paraiba-recebem-beneficio-nesta-quinta-feira-10",
-   "resumo": "Cartão do Bolsa Família. Foto: Roberta Aline / MDS O pagamento do Abono Natalino 2026 começa nesta quinta-feira (10) para cerca de 621 mil famílias da Paraíba. O benefício, no valor de R$ 64 por família, será depositado de uma só vez, após o governo estadual unificar o calendário de pagamentos.Inicialmente, o dinheiro…",
-   "fonte": "Jornal da Paraíba",
-   "fonteId": "jornaldaparaiba",
-   "dataPub": "2026-12-10",
-   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/170000/500x0/Bolsa-familia-bloqueado-o-que-fazer-e-como-evitar0017723800202412160951-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F170000%2FBolsa-familia-bloqueado-o-que-fazer-e-como-evitar0017723800202412160951.jpg%3Fxid%3D1246013&amp;xid=1246013",
-   "coletadoEm": "2026-12-11T03:05:10Z",
-   "tipo": "evento",
-   "programas": [
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "d97de240136f",
-   "titulo": "Fusão entre Tesla e SpaceX fracassa após impasse sobre avaliação e planos em IA",
-   "url": "https://paraibatotal.com.br/2026/12/10/fusao-entre-tesla-e-spacex-fracassa-apos-impasse-sobre-avaliacao-e-planos-em-ia",
-   "resumo": "As negociações para uma fusão entre Tesla e SpaceX fracassaram, encerrando as tratativas que buscavam unir dois dos […]",
-   "fonte": "Paraíba Total",
-   "fonteId": "paraibatotal",
-   "dataPub": "2026-12-10",
-   "imagem": "https://paraibatotal.com.br/wp-content/uploads/2023/11/BANNER-WEB-300x250-SIbele.gif",
-   "coletadoEm": "2026-12-11T03:05:13Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 27,
-   "urgente": true,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
- "secom": [],
+ "secom": [
+  {
+   "titulo": "Hora do pitch: mais uma turma do Ouse Criar conclui pré-incubação no PTHI e chega ao Demoday",
+   "portal": "Horizontes de Inovação",
+   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/hora-do-pitch-mais-uma-turma-do-ouse-criar-conclui-pre-incubacao-no-pthi-e-chega-ao-demoday",
+   "dataPub": "2026-12-10",
+   "programas": [
+    "inovacao"
+   ],
+   "resumo": ""
+  },
+  {
+   "titulo": "Papo Tech amplia conexões com debates sobre inovação em João Pessoa, Campina Grande e Patos",
+   "portal": "Horizontes de Inovação",
+   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/papo-tech-amplia-conexoes-com-debates-sobre-inovacao-em-joao-pessoa-campina-grande-e-patos",
+   "dataPub": "2026-12-10",
+   "programas": [
+    "inovacao"
+   ],
+   "resumo": ""
+  }
+ ],
  "propostas": [],
  "doeAuto": {
   "data": "2026-12-11",
@@ -435,7 +456,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-11T00:06:55-03:00",
+ "geradoEm": "2026-12-11T01:29:41-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -531,7 +552,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 12,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -585,10 +606,10 @@
    "id": "iadb",
    "nome": "BID",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "obs": ""
   },
   {
    "id": "bndes",
@@ -747,7 +768,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 9,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -780,6 +801,15 @@
    "obs": ""
   },
   {
+   "id": "horizontes",
+   "nome": "Horizontes de Inovação",
+   "ok": true,
+   "itens": 4,
+   "feed": "https://horizontesdeinovacao.pb.gov.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
@@ -801,7 +831,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 29,
+   "itens": 30,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -846,7 +876,7 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 38,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1107,7 +1137,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 8,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1366,14 +1396,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "horizontes",
-   "nome": "Horizontes de Inovação",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "hpcwire",
    "nome": "HPCwire",
    "ok": false,
@@ -1477,5 +1499,5 @@
   "area": "Mecânica",
   "formula": "v = ω · R ≈ 1.650 km/h"
  },
- "capa": "capa-2026-12-11-0006.png"
+ "capa": "capa-2026-12-11-0129.png"
 }
