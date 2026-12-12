@@ -1,253 +1,188 @@
 {
- "data": "2026-12-11",
- "numero": 54,
+ "data": "2026-12-12",
+ "numero": 55,
  "modo": "automatico",
- "destaque": "Ilha Tech leva debate sobre saúde mental e empreendedorismo feminino à UFCG, em Cuité",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Museu de Arte Popular da Paraíba recebe 5ª edição do evento “Farofa na Praia de Campina”, neste sábado (12); e Ilha Tech leva debate sobre saúde mental e empreendedorismo feminino à UFCG, em Cuité.",
+ "destaque": "PTHI promove Ideathon para estimular inovação entre jovens talentos de empresa privada",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: PTHI promove Ideathon para estimular inovação entre jovens talentos de empresa privada; e Embrapii e MCTI investem R$ 60 milhões em novo Centro de Competência em Inteligência Artificial para Produtividade Industrial.",
  "itens": [
   {
-   "id": "c320a43403d8",
-   "titulo": "Hora do pitch: mais uma turma do Ouse Criar conclui pré-incubação no PTHI e chega ao Demoday",
-   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/hora-do-pitch-mais-uma-turma-do-ouse-criar-conclui-pre-incubacao-no-pthi-e-chega-ao-demoday",
-   "resumo": "A parceria entre a Secties e a Secretaria de Estado da Educação – SEE, concluiu, através do Parque Tecnológico Horizontes de Inovação – PTHI, mais um ciclo de pré-incubação do Ouse Criar, Programa de educação voltado para a inovação e o empreendedorismo no âmbito da Rede Estadual de Ensino da Paraíba. A iniciativa…",
-   "fonte": "Horizontes de Inovação",
-   "fonteId": "horizontes",
-   "dataPub": "2026-12-10",
-   "imagem": "",
-   "coletadoEm": "2026-12-11T04:28:01Z",
-   "tipo": "oficial",
-   "programas": [
-    "inovacao"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 46,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "f440d9773572",
-   "titulo": "Papo Tech amplia conexões com debates sobre inovação em João Pessoa, Campina Grande e Patos",
-   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/papo-tech-amplia-conexoes-com-debates-sobre-inovacao-em-joao-pessoa-campina-grande-e-patos",
-   "resumo": "A Secties, através do Parque Tecnológico Horizontes de Inovação – PTHI, realizou mais 3 edições do Papo Tech, um encontro que reúne empreendedores, startups, instituições e demais atores do ecossistema de inovação paraibano. O objetivo destes eventos é oferecer oportunidades para que o público discuta temas…",
-   "fonte": "Horizontes de Inovação",
-   "fonteId": "horizontes",
-   "dataPub": "2026-12-10",
-   "imagem": "",
-   "coletadoEm": "2026-12-11T04:28:01Z",
-   "tipo": "oficial",
-   "programas": [
-    "inovacao"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 46,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "c324d18a83ba",
-   "titulo": "PTHI participa da 15ª FETECH e fortalece conexões no ecossistema de inovação da Paraíba",
-   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/pthi-participa-da-15a-fetech-e-fortalece-conexoes-no-ecossistema-de-inovacao-da-paraiba",
-   "resumo": "O Parque Tecnológico Horizontes de Inovação (PTHI) participou da 15ª edição da Feira de Tecnologia de Campina Grande (FETECH), realizada entre os dias 7 e 12 de julho, no Centro de Convenções de Campina Grande. Com o tema “Inteligência Artificial, Inovação e Sustentabilidade”, a feira marcou o retorno do evento ao…",
-   "fonte": "Horizontes de Inovação",
-   "fonteId": "horizontes",
-   "dataPub": "2026-12-10",
-   "imagem": "",
-   "coletadoEm": "2026-12-11T04:28:01Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "secretaria2030"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 40,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "670f9cb3c34f",
-   "titulo": "Museu de Arte Popular da Paraíba recebe 5ª edição do evento “Farofa na Praia de Campina”, neste sábado (12)",
-   "url": "https://uepb.edu.br/museu-de-arte-popular-da-paraiba-recebe-5a-edicao-do-evento-farofa-na-praia-de-campina-neste-sabado-12",
-   "resumo": "O Museu de Arte Popular da Paraíba (MAPP), da Universidade Estadual da Paraíba (UEPB), recebe neste sábado (12), a partir das 18h, a 5ª edição da “Farofa na Praia de Campina”, que neste ano dispõe do tema “El Niño”. O evento reúne as bandas “Zepelim e o Sopro do Cão”, e “Eddie”, de Olinda (PE), Leia Mais...",
+   "id": "df607e8ca7ec",
+   "titulo": "Egresso do PROFMAT conquista medalha de ouro na Olimpíada de Professores de Matemática do Brasil",
+   "url": "https://uepb.edu.br/egresso-do-profmat-conquista-medalha-de-ouro-na-olimpiada-de-professores-de-matematica-do-brasil",
+   "resumo": "O Mestrado Profissional em Matemática em Rede Nacional (PROFMAT) da Universidade Estadual da Paraíba (UEPB) continua contribuindo para a produtividade de bons frutos. No último dia 6 de dezembro, o professor Bruno Aldo de Oliveira, egresso do programa, recebeu o resultado de uma grande conquista: a medalha de ouro na…",
    "fonte": "UEPB",
    "fonteId": "uepb",
-   "dataPub": "2026-12-10",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Farofa-na-Praia-de-Campina-scaled.jpg",
-   "coletadoEm": "2026-12-11T03:05:05Z",
+   "dataPub": "2026-12-11",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Bruno-Aldo-de-Oliveira.jpg",
+   "coletadoEm": "2026-12-12T03:04:33Z",
    "tipo": "ensino",
    "programas": [
-    "ensino",
-    "patrimonio"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 38,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "aedeb8c899cc",
-   "titulo": "Ilha Tech leva debate sobre saúde mental e empreendedorismo feminino à UFCG, em Cuité",
-   "url": "https://paraibabusiness.com.br/ilha-tech-leva-debate-sobre-saude-mental-e-empreendedorismo-feminino-a-ufcg-em-cuite",
-   "resumo": "A saúde mental no ambiente de trabalho e os desafios enfrentados por mulheres empreendedoras foram alguns dos temas debatidos durante o I Congresso Paraibano de Neurociências (CONPNEURO), realizado no campus da Universidade Federal de Campina Grande (UFCG), em Cuité. A programação contou com a participação de…",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-10",
-   "imagem": "",
-   "coletadoEm": "2026-12-11T03:05:11Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
     "ensino"
    ],
    "escopo": "Paraíba",
    "pontos": 38,
-   "urgente": false,
+   "urgente": true,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "1f4674952b34",
-   "titulo": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
-   "url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
-   "resumo": "IBM projects nearly $5 billion in annual quantum business by 2030 and says quantum could generate $30 billion in annual revenue within a decade. IBM plans to invest more than $10 billion in quantum computing over five years and says about 350 organizations already run workloads on its quantum systems. IBM plans to […]",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-10",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/IBM-Modular-Cryogenics-1-1920x720-1.jpg",
-   "coletadoEm": "2026-12-11T03:05:35Z",
-   "tipo": "quantica",
+   "id": "99a42251cc63",
+   "titulo": "Ouvidoria amplia parcerias e atividades de acolhimento, orientação, mediação e enfrentamento às violências",
+   "url": "https://uepb.edu.br/ouvidoria-amplia-parcerias-e-atividades-de-acolhimento-orientacao-mediacao-e-enfrentamento-as-violencias",
+   "resumo": "O ano de 2026 está encerrando e, com ele, um balanço sobre as ações executadas e os êxitos quanto às demandas registradas na Ouvidoria Geral da Universidade Estadual da Paraíba (UEPB). Ao longo deste período, o setor intensificou sua atuação na escuta e no acolhimento da comunidade universitária e usuários externos…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-11",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2025/10/Professora-Iolanda-Barbosa-Ouvidora-da-UEPB-01.jpeg",
+   "coletadoEm": "2026-12-12T03:04:33Z",
+   "tipo": "ensino",
    "programas": [
-    "ciquanta",
-    "fomento"
+    "ensino"
    ],
-   "escopo": "Global",
+   "escopo": "Paraíba",
+   "pontos": 37,
+   "urgente": true,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "ae1486db1a2b",
+   "titulo": "PTHI promove Ideathon para estimular inovação entre jovens talentos de empresa privada",
+   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/pthi-promove-ideathon-para-estimular-inovacao-entre-jovens-talentos-de-empresa-privada",
+   "resumo": "O Parque Tecnológico Horizontes de Inovação (PTHI) realizou, no dia de setembro, um Ideathon com estagiários e jovens aprendizes da Tutiplast, em uma experiência voltada ao desenvolvimento da criatividade, do pensamento inovador e da capacidade de transformar desafios em possibilidades de solução. Conduzida pela…",
+   "fonte": "Horizontes de Inovação",
+   "fonteId": "horizontes",
+   "dataPub": "2026-12-10",
+   "imagem": "",
+   "coletadoEm": "2026-12-11T04:28:01Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
    "pontos": 36,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "67e4409e184b",
-   "titulo": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
-   "url": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states",
-   "resumo": "MIT researchers developed a protocol called quantum purity amplification that reduces noise in qubits without requiring detailed knowledge of the noise or the quantum state. The protocol combines multiple noisy copies of the same quantum state to produce a cleaner state that can be used in further computations. In…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-10",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.57.55-AM.png",
-   "coletadoEm": "2026-12-11T03:05:35Z",
-   "tipo": "quantica",
+   "id": "2072062b59fb",
+   "titulo": "Servidores da Universidade Estadual da Paraíba recebem pagamento do 13º salário a partir desta sexta-feira (11)",
+   "url": "https://uepb.edu.br/servidores-da-universidade-estadual-da-paraiba-recebem-pagamento-do-13o-salario-a-partir-desta-sexta-feira-11",
+   "resumo": "A Universidade Estadual da Paraíba (UEPB) informa a professores(as) e técnicos(as) administrativos(as) que a Pró-reitoria de Gestão de Pessoas (PROGEP) realizou a transação para o pagamento do 13º salário de todos(as) os(as) servidores(as) da Instituição nesta sexta-feira (11). Dessa forma, a gratificação natalina já…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-11",
+   "imagem": "",
+   "coletadoEm": "2026-12-12T03:04:33Z",
+   "tipo": "ensino",
    "programas": [
-    "ciquanta",
     "ensino"
    ],
-   "escopo": "Global",
+   "escopo": "Paraíba",
+   "pontos": 36,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "b87f27783c3d",
+   "titulo": "Embrapii e MCTI investem R$ 60 milhões em novo Centro de Competência em Inteligência Artificial para Produtividade Industrial",
+   "url": "https://embrapii.org.br/embrapii-e-mcti-investem-r-60-milhoes-em-novo-centro-de-competencia-em-inteligencia-artificial-para-produtividade-industrial",
+   "resumo": "Iniciativa vai desenvolver IA industrial, agentes e sistemas autônomos aplicados ao chão de fábrica, além de formar, atrair e reter no país os talentos para construir a indústria do futuro A Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii) vai criar um Centro de Competência dedicado à Inteligência…",
+   "fonte": "Embrapii",
+   "fonteId": "embrapii",
+   "dataPub": "2026-12-11",
+   "imagem": "",
+   "coletadoEm": "2026-12-12T03:04:48Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento",
+    "secretaria2030"
+   ],
+   "escopo": "Nacional",
+   "pontos": 35,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "29cb7d68625d",
+   "titulo": "Brasil vai investir R$ 60 milhões na criação de centro de pesquisa voltado a minerais críticos para a transição energética",
+   "url": "https://embrapii.org.br/brasil-vai-investir-r-60-milhoes-na-criacao-de-centro-de-pesquisa-voltado-a-minerais-criticos-para-a-transicao-energetica",
+   "resumo": "Embrapii e MCTI lançam chamada para selecionar grupo de pesquisa para atuar em área estratégica à transição energética, mobilidade elétrica e descarbonização A Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii), em parceria com o Ministério da Ciência, Tecnologia e Inovação (MCTI), lança, nesta…",
+   "fonte": "Embrapii",
+   "fonteId": "embrapii",
+   "dataPub": "2026-12-11",
+   "imagem": "",
+   "coletadoEm": "2026-12-12T03:04:48Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento"
+   ],
+   "escopo": "Nacional",
    "pontos": 35,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "aa34dd3d126d",
-   "titulo": "How Quantum Companies Can Tap Europe’s Latest Round of Tech Financing",
-   "url": "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing",
-   "resumo": "European quantum companies can seek equity or venture debt through financing routes backed by the European Investment Bank Group to help technology companies expand. The EQT-managed Scaleup Europe Fund typically invests €30 million to €300 million per company and is co-leading a Series B round for German quantum…",
+   "id": "4dea4f2e5190",
+   "titulo": "NSF Launches $33 Million Quantum+X Research Challenge",
+   "url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge",
+   "resumo": "The U.S. National Science Foundation (NSF) has launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to develop quantum algorithms and applications for practical use. The competition will focus on energy, biotechnology, and financial services and payments, with eight industry…",
    "fonte": "The Quantum Insider",
    "fonteId": "quantuminsider",
-   "dataPub": "2026-12-10",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/7deytj7-8os.jpg",
-   "coletadoEm": "2026-12-11T03:05:35Z",
+   "dataPub": "2026-12-11",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_14-19-1.png",
+   "coletadoEm": "2026-12-12T03:05:04Z",
    "tipo": "quantica",
    "programas": [
     "ciquanta",
-    "inovacao",
     "fomento"
    ],
    "escopo": "Global",
-   "pontos": 34,
+   "pontos": 35,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "d0fe1c150a0e",
-   "titulo": "UFPB premia soluções tecnológicas no 9º Prêmio Delby Fernandes de Inovação",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzJtZlJLRXdSdlRjalhuczVJLWhsX3hhc082QzVBZzd4QVVZS0k4QmxkSUxLMW4xcW1adngya2w1MkU4NUIyVXhBV2Y5OXZjS0F5Q213RHBTMG4zUlpNNTJDeHZhUzg5NDRXUFNSdFllYkQtQTFQc21nQnVlVVRMZmxYaG5OVkdyR2ZUNGlLTHFUVFJMd1BVemRDVnZPSWxucTJXLXhQQm5BczBQeEFDak1WQmR1ZlpmRmhzdVY0R3c?oc=5",
+   "id": "07ffa93bafd0",
+   "titulo": "Professor Dr. Anderson Soares Lopes, pesquisador do GCET/UFPB, ministra curso na Universidade Virtual do Paraná",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzhrNnE1dDliSl82T1RfSG9XV0pWSzFlVkFicUVXay16WGFFYVR4Mk9QdDkxMF9NLXFKVzJYcFZ2UmdiSEpKbm5rbGVpLWtTNS1JY05pNERhRUxzSVE1ME1ueEVuT0VxOTBrQl9QTVBNY1BmRkxubFNvLVpWbkRxX3VaaXROV3lIUm5peTg1c1hLNzBmMGN3QjMycXYxZnFlam9pNGhXdm03UGsxV01FNkJzREx1dVlyZWFVelc0MG5PRXlxZk5nUlhPV201dTdGZVI2WHZuUG5nMElC?oc=5",
    "resumo": "",
    "fonte": "UFPB",
    "fonteId": "ufpb",
-   "dataPub": "2026-12-09",
+   "dataPub": "2026-12-08",
    "imagem": "",
-   "coletadoEm": "2026-12-10T00:38:51Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "inovacao"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 34,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "f6f6c60ecfe1",
-   "titulo": "Sisu 2027: UEPB vai abrir quase 6 mil vagas; veja como será",
-   "url": "https://jornaldaparaiba.com.br/educacao/sisu-2027-uepb-vai-abrir-quase-6-mil-vagas",
-   "resumo": "Sisu 2027: UEPB vai abrir quase 6 mil vagas; veja como será. (Foto: Reprodução) A Universidade Estadual da Paraíba (UEPB) vai oferecer 5.956 vagas em 2027. A informação foi confirmada pela instituição de ensino. A seleção vai acontecer por meio do Sistema de Seleção Unificado (Sisu).Prazo extra para CNH vencida…",
-   "fonte": "Jornal da Paraíba",
-   "fonteId": "jornaldaparaiba",
-   "dataPub": "2026-12-10",
-   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/170000/500x0/Celia-Regina-vence-consulta-publica-e-e-reeleita-c0017339701202406140931-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F170000%2FCelia-Regina-vence-consulta-publica-e-e-reeleita-c0017339701202406140931.png%3Fxid%3D1246101&amp;xid=1246101",
-   "coletadoEm": "2026-12-11T03:05:10Z",
+   "coletadoEm": "2026-12-12T03:04:35Z",
    "tipo": "ensino",
    "programas": [
     "ensino"
    ],
    "escopo": "Paraíba",
-   "pontos": 34,
-   "urgente": true,
-   "relevancia": "media",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "0afc4fd426df",
-   "titulo": "Inscrições para o CFO do Corpo de Bombeiros terminam nesta sexta-feira (11)",
-   "url": "https://portalcorreio.com.br/inscricoes-para-o-cfo-do-corpo-de-bombeiros-terminam-nesta-sexta-feira-11",
-   "resumo": "Termina nesta sexta-feira (11) o prazo de inscrições para o concurso público destinado ao Curso de Formação de Oficiais (CFO/BM 2027) do Corpo de Bombeiros Militar da Paraíba. Segundo o edital, a seleção oferece 20 vagas para candidatos de nível superior e utiliza as notas do Exame Nacional do Ensino Médio (Enem) de…",
-   "fonte": "Portal Correio",
-   "fonteId": "portalcorreio",
+   "id": "1e866fbe769c",
+   "titulo": "Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training",
+   "url": "https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training",
+   "resumo": "Google.org is providing $3 million over two years to support Illinois’ Quantum Built in Illinois Talent (QBIT) initiative, which aims to reach more than 18,800 students, educators and workers. The statewide programme will expand education, technical training, career development and paid work-based learning…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
    "dataPub": "2026-12-11",
-   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2026/12/78805a221a988e79ef3f42d7c5bfd418-53.png",
-   "coletadoEm": "2026-12-11T03:05:12Z",
-   "tipo": "evento",
-   "programas": [
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 34,
-   "urgente": true,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "ea5c4ed163d6",
-   "titulo": "Quantinuum Outlines Bidirectional AI and Quantum Architecture Linking LLM Algorithm Discovery and GenQAI Circuit Synthesis",
-   "url": "https://quantumcomputingreport.com/quantinuum-outlines-bidirectional-ai-and-quantum-architecture-linking-llm-algorithm-discovery-and-genqai-circuit-synthesis",
-   "resumo": "Quantinuum outlined a bidirectional AI-quantum architecture that integrates classical multi-agent LLM algorithm synthesis with trapped-ion quantum processors. The framework leverages evolutionary models and transformer-based GenQAI to accelerate electronic-structure and combinatorial optimization workloads.",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-09",
-   "imagem": "",
-   "coletadoEm": "2026-12-10T00:39:21Z",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-11_16-09.png",
+   "coletadoEm": "2026-12-12T03:05:04Z",
    "tipo": "quantica",
    "programas": [
     "ciquanta",
-    "secretaria2030"
+    "fomento"
    ],
    "escopo": "Global",
    "pontos": 33,
@@ -256,15 +191,57 @@
    "origem": "auto"
   },
   {
-   "id": "621b4dad8738",
-   "titulo": "EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program",
-   "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program",
-   "resumo": "Chattanooga-based EPB received a $4.2 million NIST grant to fund a second cohort for its Quantum Computing Fellowship. The program pairs ten fellows with applied research on hybrid quantum-classical algorithms to optimize EPB's electrical grid. Fellows will also complete a specialized quantum curriculum through IonQ…",
+   "id": "46c7cc2d2e2e",
+   "titulo": "IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade",
+   "url": "https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade",
+   "resumo": "During its Quantum Day 2026 event, IBM projected nearly $5 billion in annual quantum book of business by 2030 and $30 billion in revenue potential within a decade. The company also highlighted a network of 350 clients, a daily execution rate of 1.5 billion quantum circuits, and a hardware roadmap scaling toward a 2029…",
    "fonte": "Quantum Computing Report",
    "fonteId": "qcreport",
-   "dataPub": "2026-12-08",
+   "dataPub": "2026-12-11",
    "imagem": "",
-   "coletadoEm": "2026-12-08T21:48:29Z",
+   "coletadoEm": "2026-12-12T03:05:04Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "e1fc264dc18c",
+   "titulo": "Prefeitura quer comprar 30 mil palitos de dente em licitação de quase R$ 500 mil em produtos de limpeza",
+   "url": "https://portalcorreio.com.br/prefeitura-quer-comprar-30-mil-palitos-de-dente-em-licitacao-de-quase-r-500-mil-em-produtos-de-limpeza",
+   "resumo": "A Prefeitura de Brejo dos Santos, município do Sertão paraibano, vai realizar uma licitação para comprar 97 tipos de produtos de limpeza, totalizando um gasto de R$ 488.932,90. O possível gasto está disponibilizado em edital de licitação disponível no site do Tribunal de Contas do Estado da Paraíba (TCE-PB). Conforme…",
+   "fonte": "Portal Correio",
+   "fonteId": "portalcorreio",
+   "dataPub": "2026-12-11",
+   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2026/12/cc1291857490b662c86f89ed590eade5.jpg",
+   "coletadoEm": "2026-12-12T03:04:38Z",
+   "tipo": "edital",
+   "programas": [
+    "transversal",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "e4db8cb4aa6b",
+   "titulo": "QuEra Computing Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Program to Align Drug Metabolism Algorithms With Fault-Tolerant Neutral-Atom Hardware",
+   "url": "https://quantumcomputingreport.com/quera-computing-joins-wellcome-leaps-40-million-quantum-for-bio-2-0-program-to-align-drug-metabolism-algorithms-with-fault-tolerant-neutral-atom-hardware",
+   "resumo": "QuEra Computing has joined Wellcome Leap’s $40 million Quantum for Bio 2.0 program as a hardware partner to support drug metabolism simulations using neutral-atom quantum computers. Through a three-stage engagement funnel, QuEra will provide compute hours and algorithm co-design leading up to its 2028 Libra processor…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-09",
+   "imagem": "",
+   "coletadoEm": "2026-12-10T00:39:21Z",
    "tipo": "quantica",
    "programas": [
     "ciquanta",
@@ -277,18 +254,19 @@
    "origem": "auto"
   },
   {
-   "id": "3eb47d187e81",
-   "titulo": "Conselho de Ensino, Pesquisa e Extensão aprova calendário acadêmico para os semestres letivos 2027.1 e 2027.2",
-   "url": "https://uepb.edu.br/conselho-de-ensino-pesquisa-e-extensao-aprova-calendario-academico-para-os-semestres-letivos-2027-1-e-2027-2",
-   "resumo": "O Conselho de Ensino, Pesquisa e Extensão (Consepe) da Universidade Estadual da Paraíba (UEPB) aprovou, em reunião extraordinária, realizada na manhã desta quinta-feira (10), o calendário acadêmico da Instituição para os semestres letivos 2027.1 e 2027.2. A reunião realizada de forma on-line em forma de…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-10",
+   "id": "70573fe03ac7",
+   "titulo": "UEPB oferece quase 6 mil vagas no Sisu 2027",
+   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/10/uepb-oferece-quase-6-mil-vagas-no-sisu-2027",
+   "resumo": "A Universidade Estadual da Paraíba (UEPB) vai disponibilizar 5.956 vagas pelo Sistema de Seleção Unificada (Sisu) 2027. Desse total, 2.978 são destinadas à ampla concorrência e outras 2.978 ao sistema de cotas. Podem participar candidatos que fizeram o Enem em 2024, 2025 ou 2026. O edital com o calendário do Sisu 2027…",
+   "fonte": "Paraíba Online",
+   "fonteId": "paraibaonline",
+   "dataPub": "2026-12-11",
    "imagem": "",
-   "coletadoEm": "2026-12-11T03:05:05Z",
+   "coletadoEm": "2026-12-11T03:05:09Z",
    "tipo": "ensino",
    "programas": [
-    "ensino"
+    "ensino",
+    "fomento"
    ],
    "escopo": "Paraíba",
    "pontos": 32,
@@ -297,20 +275,62 @@
    "origem": "auto"
   },
   {
-   "id": "356117a32f24",
-   "titulo": "RNP destaca infraestrutura compartilhada para IA no Seminário INOVA IA 2026",
-   "url": "https://www.rnp.br/2026/12/10/rnp-destaca-infraestrutura-compartilhada-para-ia-no-seminario-inova-ia-2026",
-   "resumo": "Iara Machado apresentou a atuação da organização em supercomputação e conectividade; painéis seguintes abordaram estratégias de inovação do Rio e da Paraíba A Rede Nacional de Ensino e Pesquisa (RNP) participou do Seminário INOVA IA 2026, realizado nos dias 9 e 10 de dezembro, na ESPM-Rio. A instituição apoia o evento…",
-   "fonte": "RNP",
-   "fonteId": "rnp",
+   "id": "afe6df49f149",
+   "titulo": "Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibration",
+   "url": "https://quantumcomputingreport.com/quantum-machines-launches-quanta-agentic-ai-system-for-autonomous-quantum-processor-bring-up-and-calibration",
+   "resumo": "Quantum Machines launched Quanta, an agentic AI system embedded in its quantum control stack designed to autonomously bring up and calibrate uncharacterized quantum processors without human intervention. Utilizing a three-tier closed-loop architecture and integration with QUAlibrate 2.0, Quanta achieved high gate…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
    "dataPub": "2026-12-10",
    "imagem": "",
-   "coletadoEm": "2026-12-11T03:05:24Z",
-   "tipo": "ia-gov",
+   "coletadoEm": "2026-12-11T03:05:35Z",
+   "tipo": "quantica",
    "programas": [
-    "secretaria2030",
-    "inclusao",
-    "inovacao"
+    "ciquanta",
+    "internacional"
+   ],
+   "escopo": "Global",
+   "pontos": 32,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "660564d6d22a",
+   "titulo": "Concurso da Prefeitura de Sousa oferece 45 vagas para professor, com salário de R$ 5,3 mil",
+   "url": "https://jornaldaparaiba.com.br/vamos-trabalhar/concurso-da-prefeitura-de-sousa-2026",
+   "resumo": "Sousa abre concurso para professor.. Foto: Freepik. A Prefeitura de Sousa, no Sertão da Paraíba, abriu um concurso público com 45 vagas para professores da rede municipal de ensino. O edital foi publicado nesta sexta-feira (11) e prevê salário inicial de R$ 5.387,16, para jornada de trabalho de 40 horas semanais.As…",
+   "fonte": "Jornal da Paraíba",
+   "fonteId": "jornaldaparaiba",
+   "dataPub": "2026-12-11",
+   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/170000/500x0/Concurso-para-agentes-de-saude-e-endemias-de-Joao-0017695400202411301916-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F170000%2FConcurso-para-agentes-de-saude-e-endemias-de-Joao-0017695400202411301916.jpg%3Fxid%3D1246217&amp;xid=1246217",
+   "coletadoEm": "2026-12-12T03:04:36Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 32,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "ecdecb3f32e4",
+   "titulo": "Neste sábado, 150 estudantes comercializam produtos na 4ª Feira de empreendedorismo da Rede Municipal de Educação",
+   "url": "https://campinagrande.pb.gov.br/neste-sabado-150-estudantes-comercializam-produtos-na-4a-feira-de-empreendedorismo-da-rede-municipal-de-educacao",
+   "resumo": "Criatividade, inovação e espírito empreendedor vão movimentar a 4ª Feira de Empreendedorismo da Rede Municipal de Educação, neste sábado, 12 de dezembro, das 15h às 18h, na Pirâmide do Parque do Povo. A iniciativa reúne aproximadamente 150 estudantes de 20 escolas, que terão a oportunidade de apresentar e…",
+   "fonte": "Prefeitura de Campina Grande",
+   "fonteId": "pmcg",
+   "dataPub": "2026-12-11",
+   "imagem": "https://campinagrande.pb.gov.br/wp-content/uploads/2026/12/1000331923-1024x682.jpg",
+   "coletadoEm": "2026-12-12T03:05:12Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "ensino",
+    "transversal"
    ],
    "escopo": "Paraíba",
    "pontos": 32,
@@ -319,144 +339,99 @@
    "origem": "auto"
   },
   {
-   "id": "6d92937ea95c",
-   "titulo": "Edital 21-2026 retificado pelo 39 Seleção Mestrado PTI 2027.docx",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT184QXpualZmd29MN1BqVTRLN2Fqckxqbi1OUlFsSHR5djlxSF90a1BidENmX3RqV3MxTnJOcGpabjBMWnFJaVRoNFdyelV6TElDS1BYNDFHVVNhdnd4cmd3bjVVcHdTME1zSXc2ZjlYaUNhbXdQa0tGQ1JzYjAwbWp3OTZta09KMmlEOHZuWTdFUEdjTXNkU3ZCaTIyRElmUDFWNDlRUHhlTWpGcUE?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-09",
+   "id": "3efeee693a21",
+   "titulo": "Da universidade à indústria: Embrapii e IEL unem esforços para formar talentos em inovação",
+   "url": "https://embrapii.org.br/da-universidade-a-industria-embrapii-e-iel-unem-esforcos-para-formar-talentos-em-inovacao",
+   "resumo": "Parceria com o IEL levará pesquisadores para dentro das empresas, conectando a formação profissional ao desenvolvimento de novas tecnologias e aos desafios reais da indústria brasileira Preparar profissionais para uma indústria cada vez mais tecnológica é um dos desafios da educação no Brasil. Para contribuir com essa…",
+   "fonte": "Embrapii",
+   "fonteId": "embrapii",
+   "dataPub": "2026-12-11",
    "imagem": "",
-   "coletadoEm": "2026-12-11T03:05:10Z",
-   "tipo": "edital",
-   "programas": [
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 31,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "bf76aed2e68e",
-   "titulo": "Graduação em dois ciclos abre caminho para diploma em inteligência artificial",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEhwWFdqVVBwRkViQ2tXS3JBSmpLMFExLUotVWk2NEEtUElOcFlFNWNYSHdERWtVa0RLRzkwTUFlLTdBal96VG56bk9BUEJxZ0laSFAtVGszV0R5TFZ6X0QwaGNaTHRMd3dQNGhKclJuZk5DcDRvelJrRkFWZmlHYkU3ZGxMLWZ5ejItSzZYVFZaR1Jtd3F0Y1laZlBweUYwS1R2bTlKYzJ3dDFuaDd4bDZjX1h2OGt4MVZnZDk1TFJrd1pG?oc=5",
-   "resumo": "",
-   "fonte": "CAPES",
-   "fonteId": "capes",
-   "dataPub": "2026-12-10",
-   "imagem": "",
-   "coletadoEm": "2026-12-11T03:05:16Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "secretaria2030"
-   ],
-   "escopo": "Nacional",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "486ffaa9d59a",
-   "titulo": "Inovação precisa justificar a mudança: os principais aprendizados do Web Summit Lisboa 2026",
-   "url": "https://startupi.com.br/inovacao-precisa-justificar-a-mudanca-os-principais-aprendizados-do-web-summit-lisboa-2026",
-   "resumo": "Startupi Inovação precisa justificar a mudança: os principais aprendizados do Web Summit Lisboa 2026 Vinicius Boemeke é fundador e CEO da Pulsus. O post Inovação precisa justificar a mudança: os principais aprendizados do Web Summit Lisboa 2026 aparece primeiro em Startupi e foi escrito por Convidado Especial O post…",
-   "fonte": "Startupi",
-   "fonteId": "startupi",
-   "dataPub": "2026-12-10",
-   "imagem": "https://startupi.com.br/wp-content/uploads/2025/04/web-summit.webp",
-   "coletadoEm": "2026-12-11T03:05:32Z",
+   "coletadoEm": "2026-12-12T03:04:48Z",
    "tipo": "inovacao",
    "programas": [
     "inovacao",
+    "ensino"
+   ],
+   "escopo": "Nacional",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "ae8d20d37fac",
+   "titulo": "Governo do Estado lança Edital Prêmio Paraíba Folia 2027",
+   "url": "https://paraiba.pb.gov.br/diretas/secretaria-da-cultura/noticias/governo-do-estado-lanca-edital-premio-paraiba-folia-2027",
+   "resumo": "Ao todo, 100 coletividades carnavalescas vão ser beneficiadas com R$ 20 mil cada",
+   "fonte": "Portal do Governo da Paraíba",
+   "fonteId": "governo-pb",
+   "dataPub": "2026-12-11",
+   "imagem": "",
+   "coletadoEm": "2026-12-12T03:04:34Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "73eba7b1452f",
+   "titulo": "Abertas inscrições para a 5ª edição do Edital Vladimir Carvalho de Fomento a Mostras e Festivais de Cinema da Paraíba",
+   "url": "https://paraiba.pb.gov.br/noticias/abertas-inscricoes-para-a-5a-edicao-do-edital-vladimir-carvalho-de-fomento-a-mostras-e-festivais-de-cinema-da-paraiba",
+   "resumo": "",
+   "fonte": "Portal do Governo da Paraíba",
+   "fonteId": "governo-pb",
+   "dataPub": "2026-12-11",
+   "imagem": "",
+   "coletadoEm": "2026-12-12T03:04:34Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "4cfb77a4542c",
+   "titulo": "Seminário Rota da Ciência, Tecnologia e Inovação Brasil-China 2026 é encerrado com premiação de jovens talentos brasileiros e chineses",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZ2JvZVE1aXZBQ0F4ZTRBMC04WDhqRXl3NVluZE9FZEx2U0ZFWnp4c05fZm5sM3gtMWcyU0xaTlJmOGVnU2dveHBWWFREWGZtYm9Cd2YwOXpqWlI0QkFYS29qcGZSSWdhcnBFbEdYR3h1ZV9POVltMUhaOHFaQk12a3pDTGxFbEVZdWc3bHJSQnZYSl9RM3JwdkJmamlhaEUyeE05UlRrV21OOHFTa1JldnZvWU5Ia21TZWNNWnBlMXl1U0JtNDBOSHh2bjZ0aGtlczB0VGlnTmdhUTVCRi1fS0xkT3hMMjVOTEEwTWIxcw?oc=5",
+   "resumo": "",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-09",
+   "imagem": "",
+   "coletadoEm": "2026-12-12T03:05:32Z",
+   "tipo": "evento",
+   "programas": [
     "internacional",
-    "transversal"
+    "inovacao"
    ],
    "escopo": "Nacional",
    "pontos": 28,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "ee073eaa5564",
-   "titulo": "MCom quer 90% dos compromissos do leilão de 6 GHz alinhados ao Plano de Inclusão Digital",
-   "url": "https://telesintese.com.br/mcom-quer-90-dos-compromissos-do-leilao-de-6-ghz-alinhados-ao-plano-de-inclusao-digital",
-   "resumo": "Plano de até R$ 40 bilhões deve sair até 24 de dezembro; governo prepara também políticas para cabos submarinos e data centers. O post MCom quer 90% dos compromissos do leilão de 6 GHz alinhados ao Plano de Inclusão Digital apareceu primeiro em TeleSíntese .",
-   "fonte": "Tele.Síntese",
-   "fonteId": "telesintese",
-   "dataPub": "2026-12-09",
-   "imagem": "https://telesintese.com.br/wp-content/uploads/2026/12/pnid-evento-neo26.jpeg",
-   "coletadoEm": "2026-12-10T00:39:19Z",
-   "tipo": "inclusao",
-   "programas": [
-    "inclusao",
-    "fomento"
-   ],
-   "escopo": "Nacional",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "81f8a3a77214",
-   "titulo": "AGU processou 348 bilhões de tokens para inteligência artificial no mês de novembro",
-   "url": "https://convergenciadigital.com.br/governo/agu-processou-348-bilhoes-de-tokens-para-inteligencia-artificial-no-mes-de-novembro",
-   "resumo": "Instituição está com uso intenso da IA e estão sendo usadas 24 GPUs próprias, com metade da capacidade em uso, conta o Secretário de Governança e Gestão Estratégica, Caio Castelliano.",
-   "fonte": "Convergência Digital",
-   "fonteId": "convergencia",
-   "dataPub": "2026-12-10",
-   "imagem": "https://convergenciadigital.com.br/wp-content/uploads/2026/11/IA-GOV-Summit-2026.jpg",
-   "coletadoEm": "2026-12-11T03:05:31Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030",
-    "fomento"
-   ],
-   "escopo": "Nacional",
-   "pontos": 27,
-   "urgente": false,
+   "urgente": true,
    "relevancia": "radar",
    "origem": "auto"
   }
  ],
  "doe": {},
- "secom": [
-  {
-   "titulo": "Hora do pitch: mais uma turma do Ouse Criar conclui pré-incubação no PTHI e chega ao Demoday",
-   "portal": "Horizontes de Inovação",
-   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/hora-do-pitch-mais-uma-turma-do-ouse-criar-conclui-pre-incubacao-no-pthi-e-chega-ao-demoday",
-   "dataPub": "2026-12-10",
-   "programas": [
-    "inovacao"
-   ],
-   "resumo": ""
-  },
-  {
-   "titulo": "Papo Tech amplia conexões com debates sobre inovação em João Pessoa, Campina Grande e Patos",
-   "portal": "Horizontes de Inovação",
-   "url": "https://horizontesdeinovacao.pb.gov.br/2026/12/10/papo-tech-amplia-conexoes-com-debates-sobre-inovacao-em-joao-pessoa-campina-grande-e-patos",
-   "dataPub": "2026-12-10",
-   "programas": [
-    "inovacao"
-   ],
-   "resumo": ""
-  }
- ],
+ "secom": [],
  "propostas": [],
  "doeAuto": {
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "lido": false,
   "obs": "Nenhuma edição do Diário Oficial publicada para esta data até o momento da coleta.",
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-11T01:29:41-03:00",
+ "geradoEm": "2026-12-12T00:06:22-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -471,16 +446,16 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 18,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 2,
+   "feed": "https://www.abc.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
    "id": "agenciabori",
    "nome": "Agência Bori",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "https://abori.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -525,9 +500,9 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 7,
-   "feed": "https://agencia.fapesp.br/rss/",
-   "via": "feed",
+   "itens": 22,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -552,7 +527,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 13,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -561,7 +536,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 2,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -606,10 +581,10 @@
    "id": "iadb",
    "nome": "BID",
    "ok": true,
-   "itens": 1,
+   "itens": 0,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "bndes",
@@ -624,7 +599,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 9,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -642,10 +617,10 @@
    "id": "cienciahoje",
    "nome": "Ciência Hoje",
    "ok": true,
-   "itens": 0,
-   "feed": "https://cienciahoje.org.br/feed/",
-   "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "itens": 10,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
   },
   {
    "id": "clickpb",
@@ -660,7 +635,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 16,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -678,27 +653,27 @@
    "id": "ec-digital",
    "nome": "Comissão Europeia Digital",
    "ok": true,
-   "itens": 1,
+   "itens": 0,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 7,
-   "feed": "https://confap.org.br/news/feed/",
-   "via": "feed",
+   "itens": 20,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
    "id": "consecti",
    "nome": "Consecti",
    "ok": true,
-   "itens": 10,
-   "feed": "https://www.consecti.org.br/feed/",
-   "via": "feed",
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -714,7 +689,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 15,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -732,7 +707,7 @@
    "id": "embrapii",
    "nome": "Embrapii",
    "ok": true,
-   "itens": 5,
+   "itens": 9,
    "feed": "https://embrapii.org.br/feed/",
    "via": "feed",
    "obs": ""
@@ -750,7 +725,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -759,7 +734,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 14,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -786,7 +761,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 31,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -813,7 +788,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -822,7 +797,7 @@
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "via": "feed",
    "obs": ""
@@ -831,7 +806,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 30,
+   "itens": 27,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -840,7 +815,7 @@
    "id": "insa",
    "nome": "INSA",
    "ok": true,
-   "itens": 2,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -867,7 +842,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 13,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -876,9 +851,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 39,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 32,
+   "feed": "https://itforum.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -939,7 +914,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 37,
+   "itens": 34,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1002,7 +977,7 @@
    "id": "oecd-ai",
    "nome": "OECD.AI",
    "ok": true,
-   "itens": 2,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1074,7 +1049,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 22,
+   "itens": 20,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1083,7 +1058,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 29,
+   "itens": 31,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1119,9 +1094,9 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 3,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 15,
+   "feed": "https://paraiba.pb.gov.br/RSS",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1146,7 +1121,7 @@
    "id": "quanta",
    "nome": "Quanta Magazine",
    "ok": true,
-   "itens": 4,
+   "itens": 5,
    "feed": "https://api.quantamagazine.org/feed/",
    "via": "feed",
    "obs": ""
@@ -1218,7 +1193,7 @@
    "id": "serpro",
    "nome": "Serpro",
    "ok": true,
-   "itens": 13,
+   "itens": 15,
    "feed": "https://www.serpro.gov.br/RSS",
    "via": "feed",
    "obs": ""
@@ -1227,7 +1202,7 @@
    "id": "spacenews",
    "nome": "SpaceNews",
    "ok": true,
-   "itens": 12,
+   "itens": 11,
    "feed": "https://spacenews.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1308,7 +1283,7 @@
    "id": "unesco",
    "nome": "UNESCO",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1326,9 +1301,9 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.wscom.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1493,14 +1468,14 @@
   }
  ],
  "curiosidade": {
-  "texto": "Agora mesmo, em João Pessoa, você está girando a cerca de 1.650 km/h. E nem despenteou.",
-  "porque": "É a velocidade da rotação da Terra perto do equador. Como tudo à sua volta gira junto, você não sente nada.",
-  "tema": "rotacao",
-  "area": "Mecânica",
-  "formula": "v = ω · R ≈ 1.650 km/h"
+  "texto": "A luz do Sol que bate no seu rosto hoje saiu de lá há uns 8 minutos e 20 segundos. Você está sempre vendo o Sol do passado.",
+  "porque": "A luz viaja a quase 300 mil km por segundo, e o Sol fica a cerca de 150 milhões de km.",
+  "tema": "luz",
+  "area": "Óptica",
+  "formula": "t = d / c ≈ 8 min 20 s"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-11-0129.png",
- "link": "https://radar.secties.pb.gov.br/edicao/54/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 54\n_Sexta-feira, 11 de dezembro de 2026_\n\n*ILHA TECH LEVA DEBATE SOBRE SAÚDE MENTAL E EMPREENDEDORISMO FEMININO À UFCG, EM CUITÉ*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Hora do pitch: mais uma turma do Ouse Criar conclui pré-incubação no PTHI e chega ao Demoday _(Horizontes de Inovação)_\n2. Museu de Arte Popular da Paraíba recebe 5ª edição do evento “Farofa na Praia de Campina”, neste sábado (12) _(UEPB)_\n3. IBM Projects Annual Revenue Potential of $30 Billion Within a Decade _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Papo Tech amplia conexões com debates sobre inovação em João Pessoa, Campina Grande e Patos\n*Brasil:* Graduação em dois ciclos abre caminho para diploma em inteligência artificial\n*Mundo:* New Protocol ‘Purifies’ Qubits to Preserve Fragile States\n\n> *Você sabia?* Agora mesmo, em João Pessoa, você está girando a cerca de 1.650 km/h. E nem despenteou.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/54/"
+ "capa": "capa-2026-12-12-0006.png",
+ "link": "https://radar.secties.pb.gov.br/edicao/55/",
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 55\n_Sábado, 12 de dezembro de 2026_\n\n*PTHI PROMOVE IDEATHON PARA ESTIMULAR INOVAÇÃO ENTRE JOVENS TALENTOS DE EMPRESA PRIVADA*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. *Prazo:* Egresso do PROFMAT conquista medalha de ouro na Olimpíada de Professores de Matemática do Brasil _(UEPB)_\n2. Embrapii e MCTI investem R$ 60 milhões em novo Centro de Competência em Inteligência Artificial para Produtividade Industrial _(Embrapii)_\n3. NSF Launches $33 Million Quantum+X Research Challenge _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Professor Dr. Anderson Soares Lopes, pesquisador do GCET/UFPB, ministra curso na Universidade Virtual do Paraná\n*Brasil:* Brasil vai investir R$ 60 milhões na criação de centro de pesquisa voltado a minerais críticos para a transição energética\n*Mundo:* Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training\n\n> *Você sabia?* A luz do Sol que bate no seu rosto hoje saiu de lá há uns 8 minutos e 20 segundos. Você está sempre vendo o Sol do passado.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/55/"
 }
