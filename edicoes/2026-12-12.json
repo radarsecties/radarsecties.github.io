@@ -233,6 +233,28 @@
    "origem": "auto"
   },
   {
+   "id": "f3b56a32fa46",
+   "titulo": "RNP destaca infraestrutura compartilhada para IA no Seminário INOVA IA 2026",
+   "url": "https://consecti.org.br/rnp-destaca-infraestrutura-compartilhada-para-ia-no-seminario-inova-ia-2026",
+   "resumo": "Iara Machado apresentou a atuação da organização em supercomputação e conectividade; painéis seguintes abordaram estratégias de inovação do Rio e da Paraíba A Rede Nacional de Ensino e Pesquisa (RNP) participou do Seminário INOVA IA 2026, realizado nos dias 9 e 10 de dezembro, na ESPM-Rio. A instituição apoia o evento…",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-11",
+   "imagem": "",
+   "coletadoEm": "2026-12-12T04:17:43Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "secretaria2030",
+    "inovacao",
+    "inclusao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "e4db8cb4aa6b",
    "titulo": "QuEra Computing Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Program to Align Drug Metabolism Algorithms With Fault-Tolerant Neutral-Atom Hardware",
    "url": "https://quantumcomputingreport.com/quera-computing-joins-wellcome-leaps-40-million-quantum-for-bio-2-0-program-to-align-drug-metabolism-algorithms-with-fault-tolerant-neutral-atom-hardware",
@@ -313,28 +335,6 @@
    "escopo": "Paraíba",
    "pontos": 32,
    "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "ecdecb3f32e4",
-   "titulo": "Neste sábado, 150 estudantes comercializam produtos na 4ª Feira de empreendedorismo da Rede Municipal de Educação",
-   "url": "https://campinagrande.pb.gov.br/neste-sabado-150-estudantes-comercializam-produtos-na-4a-feira-de-empreendedorismo-da-rede-municipal-de-educacao",
-   "resumo": "Criatividade, inovação e espírito empreendedor vão movimentar a 4ª Feira de Empreendedorismo da Rede Municipal de Educação, neste sábado, 12 de dezembro, das 15h às 18h, na Pirâmide do Parque do Povo. A iniciativa reúne aproximadamente 150 estudantes de 20 escolas, que terão a oportunidade de apresentar e…",
-   "fonte": "Prefeitura de Campina Grande",
-   "fonteId": "pmcg",
-   "dataPub": "2026-12-11",
-   "imagem": "https://campinagrande.pb.gov.br/wp-content/uploads/2026/12/1000331923-1024x682.jpg",
-   "coletadoEm": "2026-12-12T03:05:12Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "ensino",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 32,
-   "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
   },
@@ -352,6 +352,27 @@
    "programas": [
     "inovacao",
     "ensino"
+   ],
+   "escopo": "Nacional",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "6c0f48a7f173",
+   "titulo": "Governo de SP moderniza incubadora do agro e fortalece cadeia do amendoim em Jaboticabal",
+   "url": "https://consecti.org.br/governo-de-sp-moderniza-incubadora-do-agro-e-fortalece-cadeia-do-amendoim-em-jaboticabal",
+   "resumo": "Iniciativa, com investimento de quase R$ 350 mil, moderniza estrutura para startups e leva cursos pelo celular e transferência de tecnologia a pequenos produtores O Governo de São Paulo, por meio da Secretaria de Ciência, Tecnologia e Inovação (SCTI-SP), destinou R$ 348 mil para modernizar a incubadora Inova.Jab, em…",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-11",
+   "imagem": "https://www.inovacao.sp.gov.br/dx/api/dam/v1/collections/e4a5f6e2-cc87-430a-a383-c8c3c44dc878/items/7edce39b-790d-49c2-8984-0964e072f4fb/renditions/5948a978-1e78-43db-842d-110735bbf6f6?binary=true",
+   "coletadoEm": "2026-12-12T04:17:43Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento"
    ],
    "escopo": "Nacional",
    "pontos": 30,
@@ -398,27 +419,6 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "4cfb77a4542c",
-   "titulo": "Seminário Rota da Ciência, Tecnologia e Inovação Brasil-China 2026 é encerrado com premiação de jovens talentos brasileiros e chineses",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZ2JvZVE1aXZBQ0F4ZTRBMC04WDhqRXl3NVluZE9FZEx2U0ZFWnp4c05fZm5sM3gtMWcyU0xaTlJmOGVnU2dveHBWWFREWGZtYm9Cd2YwOXpqWlI0QkFYS29qcGZSSWdhcnBFbEdYR3h1ZV9POVltMUhaOHFaQk12a3pDTGxFbEVZdWc3bHJSQnZYSl9RM3JwdkJmamlhaEUyeE05UlRrV21OOHFTa1JldnZvWU5Ia21TZWNNWnBlMXl1U0JtNDBOSHh2bjZ0aGtlczB0VGlnTmdhUTVCRi1fS0xkT3hMMjVOTEEwTWIxcw?oc=5",
-   "resumo": "",
-   "fonte": "Consecti",
-   "fonteId": "consecti",
-   "dataPub": "2026-12-09",
-   "imagem": "",
-   "coletadoEm": "2026-12-12T03:05:32Z",
-   "tipo": "evento",
-   "programas": [
-    "internacional",
-    "inovacao"
-   ],
-   "escopo": "Nacional",
-   "pontos": 28,
-   "urgente": true,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
@@ -431,7 +431,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-12T00:06:22-03:00",
+ "geradoEm": "2026-12-12T01:19:07-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -671,9 +671,9 @@
    "id": "consecti",
    "nome": "Consecti",
    "ok": true,
-   "itens": 6,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.consecti.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -689,7 +689,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 16,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -734,7 +734,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -761,7 +761,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 18,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -788,7 +788,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 6,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -905,7 +905,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 16,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1474,5 +1474,5 @@
   "area": "Óptica",
   "formula": "t = d / c ≈ 8 min 20 s"
  },
- "capa": "capa-2026-12-12-0006.png"
+ "capa": "capa-2026-12-12-0119.png"
 }
