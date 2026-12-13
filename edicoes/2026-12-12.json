@@ -255,6 +255,28 @@
    "origem": "auto"
   },
   {
+   "id": "4ec6bcd121a8",
+   "titulo": "NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects",
+   "url": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects",
+   "resumo": "The Dutch Research Council and Holland High Tech are investing over €15.5 million in eight consortia to advance quantum technology and semiconductor integration. The funding supports projects led by institutions like TU Delft and the University of Amsterdam, focusing on scalable quantum processors, error correction…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-13",
+   "imagem": "",
+   "coletadoEm": "2026-12-13T01:51:29Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento",
+    "ensino"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "e4db8cb4aa6b",
    "titulo": "QuEra Computing Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Program to Align Drug Metabolism Algorithms With Fault-Tolerant Neutral-Atom Hardware",
    "url": "https://quantumcomputingreport.com/quera-computing-joins-wellcome-leaps-40-million-quantum-for-bio-2-0-program-to-align-drug-metabolism-algorithms-with-fault-tolerant-neutral-atom-hardware",
@@ -297,27 +319,6 @@
    "origem": "auto"
   },
   {
-   "id": "afe6df49f149",
-   "titulo": "Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibration",
-   "url": "https://quantumcomputingreport.com/quantum-machines-launches-quanta-agentic-ai-system-for-autonomous-quantum-processor-bring-up-and-calibration",
-   "resumo": "Quantum Machines launched Quanta, an agentic AI system embedded in its quantum control stack designed to autonomously bring up and calibrate uncharacterized quantum processors without human intervention. Utilizing a three-tier closed-loop architecture and integration with QUAlibrate 2.0, Quanta achieved high gate…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-10",
-   "imagem": "",
-   "coletadoEm": "2026-12-11T03:05:35Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "internacional"
-   ],
-   "escopo": "Global",
-   "pontos": 32,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
    "id": "660564d6d22a",
    "titulo": "Concurso da Prefeitura de Sousa oferece 45 vagas para professor, com salário de R$ 5,3 mil",
    "url": "https://jornaldaparaiba.com.br/vamos-trabalhar/concurso-da-prefeitura-de-sousa-2026",
@@ -334,6 +335,27 @@
    ],
    "escopo": "Paraíba",
    "pontos": 32,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "1e1bc90079fc",
+   "titulo": "DOUTORADO – EDITAL DE SELEÇÃO – ANO LETIVO 2022.1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlemlfMjdGbUM4Y1VnOWR1SGJrZjN3dUxha2ZlaDVGX0VoMVN4aXZfM05VcllaZmpJaUdpMkZBbk5WOWV1NXgxblNJWDBXZUxtLUxqalhBcUo3cTJCNG1JRzV3?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-11",
+   "imagem": "",
+   "coletadoEm": "2026-12-13T01:50:58Z",
+   "tipo": "edital",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 31,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
@@ -399,26 +421,6 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "73eba7b1452f",
-   "titulo": "Abertas inscrições para a 5ª edição do Edital Vladimir Carvalho de Fomento a Mostras e Festivais de Cinema da Paraíba",
-   "url": "https://paraiba.pb.gov.br/noticias/abertas-inscricoes-para-a-5a-edicao-do-edital-vladimir-carvalho-de-fomento-a-mostras-e-festivais-de-cinema-da-paraiba",
-   "resumo": "",
-   "fonte": "Portal do Governo da Paraíba",
-   "fonteId": "governo-pb",
-   "dataPub": "2026-12-11",
-   "imagem": "",
-   "coletadoEm": "2026-12-12T03:04:34Z",
-   "tipo": "edital",
-   "programas": [
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
@@ -431,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-12T01:19:07-03:00",
+ "geradoEm": "2026-12-12T22:52:51-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -446,9 +448,9 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 2,
-   "feed": "https://www.abc.org.br/feed/",
-   "via": "feed",
+   "itens": 17,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -500,7 +502,7 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 22,
+   "itens": 23,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -527,7 +529,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -536,7 +538,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -545,7 +547,7 @@
    "id": "anprotec",
    "nome": "Anprotec",
    "ok": true,
-   "itens": 11,
+   "itens": 7,
    "feed": "https://anprotec.org.br/site/feed/",
    "via": "feed",
    "obs": ""
@@ -563,7 +565,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 40,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -599,7 +601,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 11,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -617,10 +619,10 @@
    "id": "cienciahoje",
    "nome": "Ciência Hoje",
    "ok": true,
-   "itens": 10,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
+   "itens": 0,
+   "feed": "https://cienciahoje.org.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "clickpb",
@@ -635,7 +637,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 11,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -662,7 +664,7 @@
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 20,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -689,7 +691,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 15,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -707,7 +709,7 @@
    "id": "embrapii",
    "nome": "Embrapii",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "https://embrapii.org.br/feed/",
    "via": "feed",
    "obs": ""
@@ -734,7 +736,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 12,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -743,7 +745,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 10,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -761,7 +763,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 14,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -788,7 +790,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 7,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -806,16 +808,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 27,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "insa",
-   "nome": "INSA",
-   "ok": true,
-   "itens": 1,
+   "itens": 25,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -842,7 +835,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 11,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -851,9 +844,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 32,
-   "feed": "https://itforum.com.br/feed/",
-   "via": "feed",
+   "itens": 39,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -914,7 +907,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 34,
+   "itens": 36,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -959,7 +952,7 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "https://nossaciencia.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -977,7 +970,7 @@
    "id": "oecd-ai",
    "nome": "OECD.AI",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1040,7 +1033,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 13,
+   "itens": 12,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1058,7 +1051,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 31,
+   "itens": 25,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1112,7 +1105,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 10,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1121,7 +1114,7 @@
    "id": "quanta",
    "nome": "Quanta Magazine",
    "ok": true,
-   "itens": 5,
+   "itens": 4,
    "feed": "https://api.quantamagazine.org/feed/",
    "via": "feed",
    "obs": ""
@@ -1175,7 +1168,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1193,7 +1186,7 @@
    "id": "serpro",
    "nome": "Serpro",
    "ok": true,
-   "itens": 15,
+   "itens": 14,
    "feed": "https://www.serpro.gov.br/RSS",
    "via": "feed",
    "obs": ""
@@ -1202,7 +1195,7 @@
    "id": "spacenews",
    "nome": "SpaceNews",
    "ok": true,
-   "itens": 11,
+   "itens": 9,
    "feed": "https://spacenews.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1292,7 +1285,7 @@
    "id": "unesco-whc",
    "nome": "UNESCO Patrimônio Mundial",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "https://whc.unesco.org/en/news/rss/",
    "via": "feed",
    "obs": ""
@@ -1301,9 +1294,9 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 10,
-   "feed": "https://www.wscom.com.br/feed/",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1395,6 +1388,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "insa",
+   "nome": "INSA",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": false,
@@ -1474,5 +1475,5 @@
   "area": "Óptica",
   "formula": "t = d / c ≈ 8 min 20 s"
  },
- "capa": "capa-2026-12-12-0119.png"
+ "capa": "capa-2026-12-12-2252.png"
 }
