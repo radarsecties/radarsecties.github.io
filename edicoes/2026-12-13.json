@@ -433,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-13T22:38:47-03:00",
+ "geradoEm": "2026-12-13T23:33:11-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -448,7 +448,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 14,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -502,7 +502,7 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 23,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -523,24 +523,6 @@
    "itens": 15,
    "feed": "https://www12.senado.leg.br/noticias/RSS",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "anatel",
-   "nome": "Anatel",
-   "ok": true,
-   "itens": 9,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "anpd",
-   "nome": "ANPD",
-   "ok": true,
-   "itens": 8,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -598,15 +580,6 @@
    "obs": ""
   },
   {
-   "id": "capes",
-   "nome": "CAPES",
-   "ok": true,
-   "itens": 12,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "cgibr",
    "nome": "CGI.br",
    "ok": true,
@@ -620,8 +593,8 @@
    "nome": "Ciência Hoje",
    "ok": true,
    "itens": 0,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "feed": "https://cienciahoje.org.br/feed/",
+   "via": "feed",
    "obs": "Respondeu, mas sem notícias recentes"
   },
   {
@@ -631,15 +604,6 @@
    "itens": 20,
    "feed": "https://www.clickpb.com.br/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "cnpq",
-   "nome": "CNPq",
-   "ok": true,
-   "itens": 8,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -697,15 +661,6 @@
    "obs": ""
   },
   {
-   "id": "embrapa-algodao",
-   "nome": "Embrapa Algodão",
-   "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "embrapii",
    "nome": "Embrapii",
    "ok": true,
@@ -745,7 +700,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 10,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -778,10 +733,19 @@
    "obs": ""
   },
   {
+   "id": "horizontes",
+   "nome": "Horizontes de Inovação",
+   "ok": true,
+   "itens": 4,
+   "feed": "https://horizontesdeinovacao.pb.gov.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 9,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -934,9 +898,9 @@
    "id": "nasa",
    "nome": "NASA",
    "ok": true,
-   "itens": 1,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.nasa.gov/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1316,6 +1280,22 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "anatel",
+   "nome": "Anatel",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "anpd",
+   "nome": "ANPD",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "apolitical",
    "nome": "Apolitical",
    "ok": false,
@@ -1326,6 +1306,14 @@
   {
    "id": "brasilcg",
    "nome": "Brasil CG",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "capes",
+   "nome": "CAPES",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1348,6 +1336,22 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "cnpq",
+   "nome": "CNPq",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "embrapa-algodao",
+   "nome": "Embrapa Algodão",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "europeana",
    "nome": "Europeana",
    "ok": false,
@@ -1358,14 +1362,6 @@
   {
    "id": "fapesq",
    "nome": "FAPESQ",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "horizontes",
-   "nome": "Horizontes de Inovação",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1475,5 +1471,5 @@
   "area": "Astronomia",
   "formula": "1 dia venusiano > 1 ano venusiano"
  },
- "capa": "capa-2026-12-13-2238.png"
+ "capa": "capa-2026-12-13-2333.png"
 }
