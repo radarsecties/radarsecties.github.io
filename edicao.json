@@ -172,6 +172,27 @@
    "origem": "auto"
   },
   {
+   "id": "f506c1061b8c",
+   "titulo": "edital-no-90-2026_dde-campus-cabedelo-heteroidentificacao.pdf",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMjI0ajNINEVLWEx0R1ktNWJiTEhzSXlxbG5mbW82bVo0YW01YjRBYWV4cXRiSndhbXlEc0d2NEY1eUFnaGpuN0ZCM3FocG1sOUtma3lfZjZZODM3cU9wdzF2eHpTY2hCREY0SUs0Ui13RDJrdVdPWnZFYTA3WUd5TnNKYjRyOXFPX2J5VEhYQnVEZVg3RGJQTy1MTXZRSkdCcmt6UURTSmI3MTJFakZVeFR1MUdRcjd2VzBMdHNRaTVKNno3RmcxeE1IUUNMSGlhQzRreGY1emN4OEl1R2hzOHgybGNHWkI2WVI2djF1UHQ?oc=5",
+   "resumo": "",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
+   "dataPub": "2026-12-14",
+   "imagem": "",
+   "coletadoEm": "2026-12-15T08:43:13Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "00e5648e9491",
    "titulo": "CAPES publica portaria com diretrizes para o uso da inteligência artificial na pós-graduação e em pesquisas",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEdCZkZ1bXVBS2lGSzhZQjdnVkN4TzdlQWZsaHlSUm5lVDlWcU1ZXzc1cGlza0p4VXlBUGlQMmxZMzVEdlJJbHhQT2JlT2FVMDdKc3Bsam5uZW5Wc2cyQVg0VzNvVElRZVhvNUtneUsxR3NRN1FPQVFQUnBQbnVjSU9BNXFIRTFkcjNwWkZRN1RYZnFBSWRrOWY4d0poX3dtR2ZCcWV6X05sN2dpTTRiRWJrbWlSNk1Cbm5DMDdXcUZLYmRGTmxCYVNJSGkxTkVjLTUwcFdsUHNBbjYyaGdIZVN6M3RaMFRfMEJ5WA?oc=5",
@@ -188,26 +209,6 @@
    ],
    "escopo": "Nacional",
    "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "b410f327ab6f",
-   "titulo": "Professor do PPGDR e do PPGECEM publica artigo em revista especializada com abordagem na crise ambiental",
-   "url": "https://uepb.edu.br/professor-do-ppgdr-e-do-ppgecem-publica-artigo-em-revista-especializada-com-abordagem-na-crise-ambiental",
-   "resumo": "O professor da Universidade Estadual da Paraíba (UEPB), Cidoval Morais de Sousa, teve um artigo publicado na revista especializada “Nossa Ciência”. Com título “A face oculta da crise ambiental”, o docente retrata aspectos que envolvem tais problemáticas, principalmente relacionadas ao capitalismo e a busca…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-11",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2024/10/Cidoval-Morais-Diretor-da-Editora-da-UEPB.jpeg",
-   "coletadoEm": "2026-12-12T03:04:33Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 32,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
@@ -432,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-15T04:25:32-03:00",
+ "geradoEm": "2026-12-15T05:46:59-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -447,7 +448,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 24,
+   "itens": 25,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -474,9 +475,9 @@
    "id": "agenciacamara",
    "nome": "Agência Câmara",
    "ok": true,
-   "itens": 20,
-   "feed": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -528,15 +529,6 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 9,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "anpd",
-   "nome": "ANPD",
-   "ok": true,
    "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
@@ -564,7 +556,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 39,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -600,7 +592,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -690,7 +682,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 15,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -699,7 +691,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 30,
+   "itens": 29,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -726,7 +718,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -735,7 +727,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 12,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -744,7 +736,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 19,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -762,7 +754,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -786,6 +778,15 @@
    "obs": ""
   },
   {
+   "id": "ibram",
+   "nome": "Ibram",
+   "ok": true,
+   "itens": 7,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
@@ -798,7 +799,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 37,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -906,7 +907,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 37,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1098,6 +1099,15 @@
    "itens": 10,
    "feed": "https://campinagrande.pb.gov.br/feed/",
    "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": true,
+   "itens": 13,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1315,6 +1325,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "anpd",
+   "nome": "ANPD",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "apolitical",
    "nome": "Apolitical",
    "ok": false,
@@ -1371,14 +1389,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "ibram",
-   "nome": "Ibram",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "icom",
    "nome": "ICOM",
    "ok": false,
@@ -1405,14 +1415,6 @@
   {
    "id": "jampanews",
    "nome": "Jampa News",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "pmjp",
-   "nome": "Prefeitura de João Pessoa",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1475,7 +1477,7 @@
   "formula": "≈ 6,5 × 10¹⁰ neutrinos por cm² a cada segundo"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-15-0425.png",
+ "capa": "capa-2026-12-15-0546.png",
  "link": "https://radar.secties.pb.gov.br/edicao/57/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 57\n_Terça-feira, 15 de dezembro de 2026_\n\n*QUAMCORE SECURES $34 MILLION IN SERIES A-1 FUNDING*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Recife recebe instituto nacional de inteligência artificial com investimento de R$ 120 milhões _(Paraíba Business)_\n2. Universidade Estadual da Paraíba estabelece critérios para uso dos recursos do Programa Interno de Auxílio Financeiro à Pós-graduação _(UEPB)_\n3. Luciana Santos anuncia R$ 120 milhões para novos centros de pesquisa, amplia rede Embrapii e apresenta balanço de investimentos em ciência — Ministério da Ciência, Tecnologia e Inovação _(MCTI)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Informativo sobre envio da documentação das indicações de bolsistas pela CAPES\n*Brasil:* CAPES publica portaria com diretrizes para o uso da inteligência artificial na pós-graduação e em pesquisas\n*Mundo:* Sheffield Team Receives £500,000 Grant for Quantum Chip Security Research\n\n> *Você sabia?* A cada segundo, dezenas de bilhões de neutrinos vindos do Sol atravessam a ponta do seu dedo. Sem pedir licença.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/57/"
 }
