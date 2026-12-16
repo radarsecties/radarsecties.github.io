@@ -297,6 +297,47 @@
    "origem": "auto"
   },
   {
+   "id": "d63932957968",
+   "titulo": "Centro Artístico Cultural recebe lançamento de livro de André Nakamura e apresenta obra mais recente de Xico Nóbrega",
+   "url": "https://uepb.edu.br/centro-artistico-cultural-recebe-lancamento-de-livro-de-andre-nakamura-e-apresenta-obra-mais-recente-de-xico-nobrega",
+   "resumo": "Nesta quinta-feira (17), às 19h, o Centro Artístico Cultural (CAC) da Universidade Estadual da Paraíba (UEPB), em Campina Grande, recebe o lançamento do livro “Carcaças de Feras”, de André Luiz Nakamura. A programação também contará com a participação do jornalista Xico Nóbrega, apresentando sua mais recente…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-15",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/programacao-completa1.png",
+   "coletadoEm": "2026-12-16T04:40:03Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 32,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "b6a6961c48bd",
+   "titulo": "Governo Federal anuncia R$ 120 milhões para novos centros de pesquisa, amplia rede Embrapii e apresenta balanço de investimentos em ciência",
+   "url": "https://consecti.org.br/governo-federal-anuncia-r-120-milhoes-para-novos-centros-de-pesquisa-amplia-rede-embrapii-e-apresenta-balanco-de-investimentos-em-ciencia",
+   "resumo": "Serão credenciadas quatro novas Embrapii, com previsão de R$ 65 milhões em investimentos até 2030. Com expansão, rede alcança a marca de 100 unidades Ao apresentar o balanço da gestão, a ministra do Ministério da Ciência, Tecnologia e Inovação (MCTI) destacou a recomposição do Fundo Nacional de Desenvolvimento…",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T05:04:11Z",
+   "tipo": "inovacao",
+   "programas": [
+    "fomento",
+    "inovacao"
+   ],
+   "escopo": "Nacional",
+   "pontos": 31,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
    "id": "c577f5a92431",
    "titulo": "CNPq investe R$ 4 milhões contra violência de gênero — Ministério da Ciência, Tecnologia e Inovação",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkUwelJ4VC1kMW9IY0dPSDBpX01DQ0toUTZkZktvYXd6YlVCVjQtaVNOempuLTZydnVjcEJRT0xyMTg4eUxmUFJUNFVaX1FTX0luTkFnX0JSbC1KSEI4RkF4aXAxLW5RTFdONWkxSURuRjk3d2xGVlMyZ3B3UVlLX2xCaF9IX1hqa2R5ZW9lUWp2TmNmcUFqa09Vd1Z1WW1DN1N1SmZpc0ZLYzF3b291WC1TdHJqZw?oc=5",
@@ -314,7 +355,7 @@
    "escopo": "Nacional",
    "pontos": 30,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -339,22 +380,23 @@
    "origem": "auto"
   },
   {
-   "id": "f9e94957769e",
-   "titulo": "Inscrições para o Programa Cátedra Jorge Amado, da CAPES, terminam em 30 de dezembro",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmdtd1JGaGs1Yk95QWFSeGo5YjBTbDc1UmNRaUV3eWttYWdmQ1JaOTBQSlNHM29EbWI2Q0hpRVp5QVczc1ROYS1IT1MzYjFoYmthTXJNY0E0QWJ3ckN0dEgtR2RuMm5Ocm1fZmx4amJjTGp6NndoeTJaZllWcURvOS02THpDZkxMRjNXeUczZjE5X1JyN0hrWHFQZDdZaXNjQ0lydHBMcldYZmNlXzVvN28xcTZCT3lQOVJTUDRVTjlsUmF1ZHdCcEhVaw?oc=5",
-   "resumo": "",
-   "fonte": "CAPES",
-   "fonteId": "capes",
-   "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T07:23:55Z",
-   "tipo": "ensino",
+   "id": "3ecf9426b6bb",
+   "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
+   "url": "https://consecti.org.br/instituto-nacional-de-ia-comeca-a-funcionar-em-janeiro-no-recife",
+   "resumo": "Objetivo é criar infraestrutura nacional de inteligência artificial O Instituto Nacional de Inteligência Artificial (Inia) vai começar a funcionar no Recife (PE) a partir da primeira semana de janeiro.O investimento inicial previsto é de R$ 120 milhões, com recursos do Fundo Nacional de Desenvolvimento Científico e…",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-15",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712075&amp;o=node",
+   "coletadoEm": "2026-12-16T05:04:11Z",
+   "tipo": "ia-gov",
    "programas": [
-    "ensino"
+    "secretaria2030",
+    "fomento"
    ],
    "escopo": "Nacional",
-   "pontos": 29,
-   "urgente": true,
+   "pontos": 30,
+   "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
   },
@@ -374,49 +416,6 @@
     "transversal"
    ],
    "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "b2a569c91ede",
-   "titulo": "Funttel destina R$ 1,43 bilhão a projetos de tecnologia e inovação entre 2023 e 2026",
-   "url": "https://paraibatotal.com.br/2026/12/14/funttel-destina-r-143-bilhao-a-inovacao-em-telecomunicacoes",
-   "resumo": "Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela […]",
-   "fonte": "Paraíba Total",
-   "fonteId": "paraibatotal",
-   "dataPub": "2026-12-14",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711936&amp;o=node",
-   "coletadoEm": "2026-12-15T07:23:52Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "fomento",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "610d185e78a1",
-   "titulo": "Prêmio Finep de Inovação 2026 revela finalistas em áreas estratégicas para o futuro do país",
-   "url": "https://consecti.org.br/premio-finep-de-inovacao-2026-revela-finalistas-em-areas-estrategicas-para-o-futuro-do-pais",
-   "resumo": "São dez categorias alinhadas às missões da Nova Indústria Brasil, à infraestrutura de pesquisa e a diferentes modalidades de fomento à inovação, além de destaque para projeto liderado por mulher A Finep já selecionou os projetos finalistas do Prêmio Finep de Inovação 2026, principal reconhecimento nacional voltado à…",
-   "fonte": "Consecti",
-   "fonteId": "consecti",
-   "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T07:24:08Z",
-   "tipo": "inovacao",
-   "programas": [
-    "fomento",
-    "inovacao"
-   ],
-   "escopo": "Nacional",
    "pontos": 29,
    "urgente": false,
    "relevancia": "radar",
@@ -466,7 +465,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-16T01:42:18-03:00",
+ "geradoEm": "2026-12-16T02:05:34-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -622,15 +621,6 @@
    "obs": ""
   },
   {
-   "id": "bndes",
-   "nome": "BNDES",
-   "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
@@ -670,7 +660,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 16,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -706,9 +696,9 @@
    "id": "consecti",
    "nome": "Consecti",
    "ok": true,
-   "itens": 18,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.consecti.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -760,7 +750,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -778,7 +768,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 20,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -833,6 +823,15 @@
    "nome": "IFPB",
    "ok": true,
    "itens": 37,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "insa",
+   "nome": "INSA",
+   "ok": true,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1129,7 +1128,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 16,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1348,6 +1347,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "bndes",
+   "nome": "BNDES",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "brasilcg",
    "nome": "Brasil CG",
    "ok": false,
@@ -1414,14 +1421,6 @@
   {
    "id": "ifsertaopb",
    "nome": "IF Sertão Paraibano",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "insa",
-   "nome": "INSA",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1507,5 +1506,5 @@
   "area": "Relatividade",
   "formula": "Δt ≈ 38 microssegundos por dia"
  },
- "capa": "capa-2026-12-16-0142.png"
+ "capa": "capa-2026-12-16-0205.png"
 }
