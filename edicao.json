@@ -3,7 +3,7 @@
  "numero": 58,
  "modo": "automatico",
  "destaque": "Abertas inscrições para o Web Summit Spotlight Paraíba 2027 que será realizado em março",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba. Também em destaque: Abertas inscrições para o Web Summit Spotlight Paraíba 2027 que será realizado em março; e Universidade Aberta à Maturidade promove seminário sobre segurança e proteção da pessoa idosa no ambiente digital.",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Abertas inscrições para o Web Summit Spotlight Paraíba 2027 que será realizado em março; e Câmpus I: Universidade Estadual da Paraíba realiza solenidade de inauguração do Laboratório de Tecnologia da Cachaça.",
  "itens": [
   {
    "id": "6be68b3d55c6",
@@ -48,6 +48,27 @@
    "origem": "auto"
   },
   {
+   "id": "f4171a1b323d",
+   "titulo": "Câmpus I: Universidade Estadual da Paraíba realiza solenidade de inauguração do Laboratório de Tecnologia da Cachaça",
+   "url": "https://uepb.edu.br/campus-i-universidade-estadual-da-paraiba-realiza-solenidade-de-inauguracao-do-laboratorio-de-tecnologia-da-cachaca",
+   "resumo": "Nesta sexta-feira (18), acontece oficialmente a inauguração do Laboratório de Tecnologia da Cachaça (LABTEC) da Universidade Estadual da Paraíba (UEPB), um espaço dedicado à pesquisa, à inovação e à valorização da tradição da cachaça brasileira. A ação acontece a partir das 9h30, na Central de Laboratórios…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-16",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Laboratorio-de-Tecnologia-da-Cachaca.jpeg",
+   "coletadoEm": "2026-12-16T19:48:32Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 40,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
    "id": "74c0ece2aae0",
    "titulo": "PPGP é contemplado com uma bolsa FAPESQ-PB",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUWFXcW9ZTkE3UnBPejYwQzFjdVEycWNrak9KNk5pdlpLeDEtdmlVU2hpUzZ4d1U0S1FtTXIyVUtJMy04YUFPTkt2R3dzeWNzbGQ2SFJUdV9UaVA0eVAydWxFZ3oxQklCSngtdFBBaGZqX2E3RlFyeTJfUjlLSktCNWc5MkJfVU0?oc=5",
@@ -84,7 +105,7 @@
    "escopo": "Paraíba",
    "pontos": 36,
    "urgente": false,
-   "relevancia": "alta",
+   "relevancia": "media",
    "origem": "auto"
   },
   {
@@ -106,6 +127,47 @@
    "pontos": 36,
    "urgente": false,
    "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "32a9a2c4eadf",
+   "titulo": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+   "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers",
+   "resumo": "QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing. The company’s quantum transducer converts microwave photons into optical photons, enabling quantum processors to communicate over…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-16",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/QphoX-Delft-Netherlands_team-1.jpeg",
+   "coletadoEm": "2026-12-16T19:49:00Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 36,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "7be0d1209e51",
+   "titulo": "“A replicação do sangue”: livro de professor da Universidade Estadual da Paraíba é lançado no Rio de Janeiro",
+   "url": "https://uepb.edu.br/a-replicacao-do-sangue-livro-de-professor-da-universidade-estadual-da-paraiba-e-lancado-no-rio-de-janeiro",
+   "resumo": "Professor da Universidade Estadual da Paraíba (UEPB), Anacã Agra foi um dos vencedores do Prêmio Sesc de Literatura 2026, na categoria Conto, com o livro “A replicação do sangue”. A cerimônia de lançamento das obras premiadas aconteceu na sexta-feira (11), no Sesc Copacabana, no Rio de Janeiro (RJ). O resultado havia…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-16",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Retrato-e-livro-premiado-em-destaque-1.png",
+   "coletadoEm": "2026-12-16T19:48:32Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 36,
+   "urgente": false,
+   "relevancia": "media",
    "origem": "auto"
   },
   {
@@ -131,21 +193,21 @@
    "origem": "auto"
   },
   {
-   "id": "dab5a48ec297",
-   "titulo": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
-   "url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery",
-   "resumo": "Terra Quantum and Axiom Intelligence Acquisition Corp 1 have confidentially submitted regulatory paperwork for a proposed merger that would take the Swiss quantum technology company public at a valuation of approximately $3.5 billion. The companies amended their merger agreement to give certain Terra Quantum…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-15",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Terra-Quantum-in-Teal-Darkness.png",
-   "coletadoEm": "2026-12-16T04:40:49Z",
-   "tipo": "quantica",
+   "id": "ace7ebc15e11",
+   "titulo": "Agentes de IA influenciaram quase um quarto das compras online na Cyber Week",
+   "url": "https://paraibabusiness.com.br/agentes-de-ia-influenciaram-quase-um-quarto-das-compras-online-na-cyber-week",
+   "resumo": "Agentes e ferramentas de inteligência artificial (IA) influenciaram US$ 77,5 bilhões em vendas online no mundo durante a Cyber Week de 2026, quase US$ 1 de cada US$ 4 gastos, segundo a Salesforce. A semana, de 24 a 30 de novembro, somou US$ 352,4 bilhões em vendas online globais, alta de 4,7% sobre 2025. Quase […]",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-16",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T19:48:36Z",
+   "tipo": "ia-gov",
    "programas": [
-    "ciquanta",
+    "secretaria2030",
     "fomento"
    ],
-   "escopo": "Global",
+   "escopo": "Paraíba",
    "pontos": 35,
    "urgente": false,
    "relevancia": "media",
@@ -173,21 +235,43 @@
    "origem": "auto"
   },
   {
-   "id": "6633270c3547",
-   "titulo": "UFPB supera médias nacional e das universidades federais no Enade 2025",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN2pMenpPLW5LaUNCV1pDNnBQMFMxeFdEX0cyQ0hYRVZoTWZmdUo2V2o2SElBdjJSNU1LeVFzXy1ycWZYUTktNm4xT1BDLUJZa1FvLWJoSVVld1BjT193OWJhVGRXLTVnVlU1X1diUlcwVmVwWkJoMnFEOTdkWUJaS2ZTbFJSRTFQWGp3TTM4MlBqelpCejRxRVVkMDBUTW9ya0E?oc=5",
+   "id": "e1a8e4260099",
+   "titulo": "Inteligência Artificial é destaque em nova seleção do IFPB",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNekRhVHp5Q2NJdTZoNExXdC1oZTI5dmtZZFFmRGhyV1dNNGl4SVdyaHE1eF9mbW9pUVhiY3RhVHhwUGN2U2E1SzVxYnEwVVM5UWNyd3RiTmt1MGlGTTNUS1FEb0E1Y1FDVjNITW9ZT1diU1RNT2o0TjZiVnVTODVXZzRHMW9SWVhJXzdHYUdUYmszQmdqamVvcEoySjYxNDZrM1JJaW0wY0trWDBlY2c5bUZrUHpia3lFcVpzOU82QmlHWUZ0cVdYTXJETDk0TFc4NV84?oc=5",
    "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
-   "dataPub": "2026-12-15",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
+   "dataPub": "2026-12-16",
    "imagem": "",
-   "coletadoEm": "2026-12-16T04:40:07Z",
+   "coletadoEm": "2026-12-16T19:48:35Z",
    "tipo": "ensino",
    "programas": [
-    "ensino"
+    "ensino",
+    "secretaria2030"
    ],
    "escopo": "Paraíba",
-   "pontos": 33,
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "31b415be3d4a",
+   "titulo": "Com apoio do SENAI, cinco projetos de startups paraibanas são aprovados em chamada nacional de inovação",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjNDYlk4Z3dTWVh2VUlnV2hqbUVGcG5WWU5ITHpHRE9teW5ibGpleHpmRGdsblRHUHdXY2JXTFpTTk9OeTVXb3JhVUY2VjFUMmpDZmtGQVcyZV9NYjlPYnhveHF3VHhLeDctX2prZ1pJNHI2ZGJEbk5Nd3dMSXIwaEJKazhPdUx3Tml5S1BlODFFQXBzSEdjMU5wWmVHaVVXS0VkS0lWMXBmd19LLTYyT09nLThwOF9NVE5TalpMem5zLXFUbUlpRHNKcWxxTzJC?oc=5",
+   "resumo": "",
+   "fonte": "FIEP",
+   "fonteId": "fiepb",
+   "dataPub": "2026-12-16",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T19:49:31Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 34,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
@@ -214,13 +298,13 @@
    "origem": "auto"
   },
   {
-   "id": "55c230651dd7",
-   "titulo": "UNIVERSIDADE FEDERAL DA PARAÍBA - UFPB GCET - Grupo de Cultura e Estudos em Turismo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFhqQ1pNRXpraEZwM1VvNEpaUGpLRURWVTAycGlTX20tY3JXSFpCTWo1V0o2UmVpc3VJYTVwckgycjlpVE0zOHpDWjV0Q0xPbGg0OFk5ZDlYOUR3ODNXS1FhcTdJVzFEaXVhRno5T19hajRaMTE5RmtEMU5pa1BYRmFrNTUtRFRia25KRzB1bzZkMEkzQXpuTk1IVHdiYTl4Znc?oc=5",
+   "id": "6633270c3547",
+   "titulo": "UFPB supera médias nacional e das universidades federais no Enade 2025",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN2pMenpPLW5LaUNCV1pDNnBQMFMxeFdEX0cyQ0hYRVZoTWZmdUo2V2o2SElBdjJSNU1LeVFzXy1ycWZYUTktNm4xT1BDLUJZa1FvLWJoSVVld1BjT193OWJhVGRXLTVnVlU1X1diUlcwVmVwWkJoMnFEOTdkWUJaS2ZTbFJSRTFQWGp3TTM4MlBqelpCejRxRVVkMDBUTW9ya0E?oc=5",
    "resumo": "",
    "fonte": "UFPB",
    "fonteId": "ufpb",
-   "dataPub": "2026-12-14",
+   "dataPub": "2026-12-15",
    "imagem": "",
    "coletadoEm": "2026-12-16T04:40:07Z",
    "tipo": "ensino",
@@ -230,28 +314,7 @@
    "escopo": "Paraíba",
    "pontos": 33,
    "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "aca945f31dce",
-   "titulo": "edital-no-39-2026_resultado-analise-documental_-cr-psct-2027-1_campus-pi.pdf",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWnFFUFpUMmhTcnZ5WW9zOHVzZG9Bb0RsVHRnNllFYThtRTZ4WWoxVHBxekNscmJBcmJKSE40OEhqN2dvWGZTV20zQ2VoY0VtX2hqc215ZlZ2N19uOGIyMzRlV0ZWWmY0X05zQmNDNkRzXy1uRzhQWFlrSzdzS2RYWGdLUHZnTnFaV08yb0Rfb3pYbEFWSVRMbHd3T2l1LUVOZGdEQm45c1A5azFzRjZUeldNaWhlVzZ2NElNTkxFMWhBNFBHbTc0MzRoaWZEczd5NHA0M3dwdVl2Y1FqVWtDSDJUeTRKakhVX0ZOVmstckN5WW1xYktj?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-15",
-   "imagem": "",
-   "coletadoEm": "2026-12-16T04:40:08Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -272,7 +335,7 @@
    "escopo": "Paraíba",
    "pontos": 33,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -297,23 +360,25 @@
    "origem": "auto"
   },
   {
-   "id": "d63932957968",
-   "titulo": "Centro Artístico Cultural recebe lançamento de livro de André Nakamura e apresenta obra mais recente de Xico Nóbrega",
-   "url": "https://uepb.edu.br/centro-artistico-cultural-recebe-lancamento-de-livro-de-andre-nakamura-e-apresenta-obra-mais-recente-de-xico-nobrega",
-   "resumo": "Nesta quinta-feira (17), às 19h, o Centro Artístico Cultural (CAC) da Universidade Estadual da Paraíba (UEPB), em Campina Grande, recebe o lançamento do livro “Carcaças de Feras”, de André Luiz Nakamura. A programação também contará com a participação do jornalista Xico Nóbrega, apresentando sua mais recente…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-15",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/programacao-completa1.png",
-   "coletadoEm": "2026-12-16T04:40:03Z",
-   "tipo": "ensino",
+   "id": "47ddf643204d",
+   "titulo": "Hub GovTech Paraná encerra 2026 com 57 startups graduadas e novo edital aberto",
+   "url": "https://consecti.org.br/hub-govtech-parana-encerra-2026-com-57-startups-graduadas-e-novo-edital-aberto",
+   "resumo": "Em seu primeiro ano de operação, a iniciativa desenvolveu uma metodologia especializada no mercado GovTech, concluiu o primeiro ciclo de aceleração e iniciou a incubação. Para 2027, o foco será ampliar o atendimento, fortalecer o governo digital e preparar gestores públicos para as compras de inovação. Hub GovTech…",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-16",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T19:48:55Z",
+   "tipo": "ia-gov",
    "programas": [
-    "ensino"
+    "secretaria2030",
+    "inovacao",
+    "fomento"
    ],
-   "escopo": "Paraíba",
+   "escopo": "Nacional",
    "pontos": 32,
-   "urgente": false,
-   "relevancia": "media",
+   "urgente": true,
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -354,69 +419,6 @@
    ],
    "escopo": "Nacional",
    "pontos": 30,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "1224113c0b5e",
-   "titulo": "Presidente da Embrapii, Alvaro Prata, recebe título de Professor Emérito da UFSC",
-   "url": "https://embrapii.org.br/presidente-da-embrapii-alvaro-prata-recebe-titulo-de-professor-emerito-da-ufsc",
-   "resumo": "Em 44 anos de atuação na Universidade Federal de Santa Catarina, Prata foi professor, cofundador de laboratórios de referência, pró-reitor de Pesquisa e Pós-Graduação e reitor O presidente da Embrapii, Alvaro Prata, recebeu o título de Professor Emérito da Universidade Federal de Santa Catarina (UFSC), durante sessão…",
-   "fonte": "Embrapii",
-   "fonteId": "embrapii",
-   "dataPub": "2026-12-15",
-   "imagem": "",
-   "coletadoEm": "2026-12-16T04:40:30Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "ensino"
-   ],
-   "escopo": "Nacional",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "3ecf9426b6bb",
-   "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
-   "url": "https://consecti.org.br/instituto-nacional-de-ia-comeca-a-funcionar-em-janeiro-no-recife",
-   "resumo": "Objetivo é criar infraestrutura nacional de inteligência artificial O Instituto Nacional de Inteligência Artificial (Inia) vai começar a funcionar no Recife (PE) a partir da primeira semana de janeiro.O investimento inicial previsto é de R$ 120 milhões, com recursos do Fundo Nacional de Desenvolvimento Científico e…",
-   "fonte": "Consecti",
-   "fonteId": "consecti",
-   "dataPub": "2026-12-15",
-   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712075&amp;o=node",
-   "coletadoEm": "2026-12-16T05:04:11Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030",
-    "fomento"
-   ],
-   "escopo": "Nacional",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "af4ff5d16dac",
-   "titulo": "Polícia Federal lança novo formulário para solicitação de passaporte e passa a exigir conta no Gov.br",
-   "url": "https://www.polemicaparaiba.com.br/cidades/policia-federal-lanca-novo-formulario-para-solicitacao-de-passaporte-e-passa-a-exigir-conta-no-gov-br",
-   "resumo": "Foto: Reprodução/Agência Brasil A Polícia Federal (PF) lançou, nesta segunda-feira (14), um novo formulário eletrônico para a solicitação de passaportes. A ferramenta está integrada à plataforma Gov.br e busca simplificar o preenchimento dos dados, reduzir erros cadastrais e garantir mais segurança aos usuários. Com a…",
-   "fonte": "Polêmica Paraíba",
-   "fonteId": "polemicapb",
-   "dataPub": "2026-12-15",
-   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/pssporte.webp",
-   "coletadoEm": "2026-12-15T07:23:51Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
@@ -465,7 +467,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-16T02:05:34-03:00",
+ "geradoEm": "2026-12-16T16:50:34-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -480,7 +482,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 28,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -516,7 +518,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 38,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -561,7 +563,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 7,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -579,7 +581,7 @@
    "id": "anprotec",
    "nome": "Anprotec",
    "ok": true,
-   "itens": 5,
+   "itens": 10,
    "feed": "https://anprotec.org.br/site/feed/",
    "via": "feed",
    "obs": ""
@@ -597,7 +599,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 38,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -615,7 +617,16 @@
    "id": "iadb",
    "nome": "BID",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "bndes",
+   "nome": "BNDES",
+   "ok": true,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -624,7 +635,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 10,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -660,7 +671,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 17,
+   "itens": 21,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -669,10 +680,10 @@
    "id": "codata",
    "nome": "CODATA",
    "ok": true,
-   "itens": 1,
+   "itens": 0,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "ec-digital",
@@ -687,7 +698,7 @@
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "https://confap.org.br/news/feed/",
    "via": "feed",
    "obs": ""
@@ -723,7 +734,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 16,
+   "itens": 19,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -732,7 +743,7 @@
    "id": "embrapii",
    "nome": "Embrapii",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "https://embrapii.org.br/feed/",
    "via": "feed",
    "obs": ""
@@ -759,7 +770,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 13,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -786,7 +797,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -797,6 +808,15 @@
    "ok": true,
    "itens": 10,
    "feed": "https://www.govtech.com/artificial-intelligence.rss",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "horizontes",
+   "nome": "Horizontes de Inovação",
+   "ok": true,
+   "itens": 4,
+   "feed": "https://horizontesdeinovacao.pb.gov.br/feed/",
    "via": "feed",
    "obs": ""
   },
@@ -813,7 +833,7 @@
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "via": "feed",
    "obs": ""
@@ -894,7 +914,7 @@
    "id": "unicamp",
    "nome": "Jornal da Unicamp",
    "ok": true,
-   "itens": 39,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -921,7 +941,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 27,
+   "itens": 23,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -930,7 +950,7 @@
    "id": "mec",
    "nome": "MEC",
    "ok": true,
-   "itens": 39,
+   "itens": 37,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1056,7 +1076,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 12,
+   "itens": 13,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1065,7 +1085,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 19,
+   "itens": 21,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1074,7 +1094,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 27,
+   "itens": 31,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1083,9 +1103,9 @@
    "id": "poderparaiba",
    "nome": "Poder Paraíba",
    "ok": true,
-   "itens": 10,
-   "feed": "https://poderparaiba.com.br/feed/",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1110,7 +1130,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 4,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1128,7 +1148,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 14,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1137,7 +1157,7 @@
    "id": "quanta",
    "nome": "Quanta Magazine",
    "ok": true,
-   "itens": 4,
+   "itens": 5,
    "feed": "https://api.quantamagazine.org/feed/",
    "via": "feed",
    "obs": ""
@@ -1197,6 +1217,15 @@
    "obs": ""
   },
   {
+   "id": "sebrae-startups",
+   "nome": "Sebrae Startups",
+   "ok": true,
+   "itens": 0,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
    "id": "semiengineering",
    "nome": "Semiconductor Engineering",
    "ok": true,
@@ -1218,7 +1247,7 @@
    "id": "spacenews",
    "nome": "SpaceNews",
    "ok": true,
-   "itens": 6,
+   "itens": 9,
    "feed": "https://spacenews.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1254,7 +1283,7 @@
    "id": "theconversation-br",
    "nome": "The Conversation Brasil",
    "ok": true,
-   "itens": 35,
+   "itens": 40,
    "feed": "https://theconversation.com/br/articles.atom",
    "via": "feed",
    "obs": ""
@@ -1281,7 +1310,7 @@
    "id": "uepb",
    "nome": "UEPB",
    "ok": true,
-   "itens": 19,
+   "itens": 20,
    "feed": "https://uepb.edu.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1290,7 +1319,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 38,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1299,7 +1328,7 @@
    "id": "unesco",
    "nome": "UNESCO",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1347,14 +1376,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "bndes",
-   "nome": "BNDES",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "brasilcg",
    "nome": "Brasil CG",
    "ok": false,
@@ -1389,14 +1410,6 @@
   {
    "id": "fapesq",
    "nome": "FAPESQ",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "horizontes",
-   "nome": "Horizontes de Inovação",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1459,14 +1472,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "sebrae-startups",
-   "nome": "Sebrae Startups",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "ufcg",
    "nome": "UFCG",
    "ok": false,
@@ -1507,7 +1512,7 @@
   "formula": "Δt ≈ 38 microssegundos por dia"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-16-0205.png",
+ "capa": "capa-2026-12-16-1650.png",
  "link": "https://radar.secties.pb.gov.br/edicao/58/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 58\n_Quarta-feira, 16 de dezembro de 2026_\n\n*ABERTAS INSCRIÇÕES PARA O WEB SUMMIT SPOTLIGHT PARAÍBA 2027 QUE SERÁ REALIZADO EM MARÇO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Secties apresenta Mapa Interativo Digital e reconhece 24 projetos apoiados pelo Governo da Paraíba _(Polêmica Paraíba)_\n2. Universidade Aberta à Maturidade promove seminário sobre segurança e proteção da pessoa idosa no ambiente digital _(UEPB)_\n3. Quantinuum Invests $40 Million in Monarch Quantum _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* PPGP é contemplado com uma bolsa FAPESQ-PB\n*Brasil:* SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação em Fluxo Contínuo Finep Mais Inovação Brasil – Ro\n*Mundo:* North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead\n\n> *Você sabia?* O GPS do seu celular só acerta o caminho porque corrige a relatividade de Einstein. Sem isso, erraria uns 10 km por dia.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/58/"
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 58\n_Quarta-feira, 16 de dezembro de 2026_\n\n*ABERTAS INSCRIÇÕES PARA O WEB SUMMIT SPOTLIGHT PARAÍBA 2027 QUE SERÁ REALIZADO EM MARÇO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Secties apresenta Mapa Interativo Digital e reconhece 24 projetos apoiados pelo Governo da Paraíba _(Polêmica Paraíba)_\n2. Câmpus I: Universidade Estadual da Paraíba realiza solenidade de inauguração do Laboratório de Tecnologia da Cachaça _(UEPB)_\n3. Quantinuum Invests $40 Million in Monarch Quantum _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* PPGP é contemplado com uma bolsa FAPESQ-PB\n*Brasil:* SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação em Fluxo Contínuo Finep Mais Inovação Brasil – Ro\n*Mundo:* QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers\n\n> *Você sabia?* O GPS do seu celular só acerta o caminho porque corrige a relatividade de Einstein. Sem isso, erraria uns 10 km por dia.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/58/"
 }
