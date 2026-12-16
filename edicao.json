@@ -1,201 +1,347 @@
 {
- "data": "2026-12-15",
- "numero": 57,
+ "data": "2026-12-16",
+ "numero": 58,
  "modo": "automatico",
- "destaque": "QuamCore Secures $34 Million in Series A-1 Funding",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Universidade Estadual da Paraíba estabelece critérios para uso dos recursos do Programa Interno de Auxílio Financeiro à Pós-graduação; e Luciana Santos anuncia R$ 120 milhões para novos centros de pesquisa, amplia rede Embrapii e apresenta balanço de investimentos em ciência — Ministério da Ciência, Tecnologia e Inovação.",
+ "destaque": "Abertas inscrições para o Web Summit Spotlight Paraíba 2027 que será realizado em março",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba. Também em destaque: Abertas inscrições para o Web Summit Spotlight Paraíba 2027 que será realizado em março; e Universidade Aberta à Maturidade promove seminário sobre segurança e proteção da pessoa idosa no ambiente digital.",
  "itens": [
   {
-   "id": "d9caba8812ae",
-   "titulo": "Recife recebe instituto nacional de inteligência artificial com investimento de R$ 120 milhões",
-   "url": "https://paraibabusiness.com.br/recife-recebe-instituto-nacional-de-inteligencia-artificial-com-investimento-de-r-120-milhoes",
-   "resumo": "O Nordeste vai ganhar uma nova estrutura nacional de pesquisa e desenvolvimento em inteligência artificial. O Instituto Nacional de Inteligência Artificial (Inia) começará a funcionar na primeira semana de janeiro de 2027, no Recife, com investimento inicial de R$ 120 milhões provenientes do Fundo Nacional de…",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T07:23:51Z",
-   "tipo": "ia-gov",
+   "id": "6be68b3d55c6",
+   "titulo": "Secties apresenta Mapa Interativo Digital e reconhece 24 projetos apoiados pelo Governo da Paraíba",
+   "url": "https://www.polemicaparaiba.com.br/cidades/secties-apresenta-mapa-interativo-digital-e-reconhece-24-projetos-apoiados-pelo-governo-da-paraiba",
+   "resumo": "O Governo da Paraíba, por meio da Secretaria de Estado da Ciência, Tecnologia, Inovação e Ensino Superior (Secties), lançou, nesta terça-feira (15), o Mapa Interativo Digital do projeto “Aqui Tem Secties”. O evento, realizado no Oceana Atlântico Hotel, em João Pessoa, também contou com a apresentação de projetos…",
+   "fonte": "Polêmica Paraíba",
+   "fonteId": "polemicapb",
+   "dataPub": "2026-12-15",
+   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/WhatsApp-Image-2026-12-15-at-20.19.33.jpeg",
+   "coletadoEm": "2026-12-16T04:40:11Z",
+   "tipo": "oficial",
    "programas": [
-    "secretaria2030",
+    "ensino",
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 40,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "6bbab1799140",
+   "titulo": "Abertas inscrições para o Web Summit Spotlight Paraíba 2027 que será realizado em março",
+   "url": "https://paraibatotal.com.br/2026/12/15/130689",
+   "resumo": "O Governo da Paraíba, por meio da Secretaria de Estado da Ciência, Tecnologia, Inovação e Ensino Superior (Secties), […]",
+   "fonte": "Paraíba Total",
+   "fonteId": "paraibatotal",
+   "dataPub": "2026-12-15",
+   "imagem": "https://paraibatotal.com.br/wp-content/uploads/2023/11/BANNER-WEB-300x250-SIbele.gif",
+   "coletadoEm": "2026-12-16T04:40:12Z",
+   "tipo": "oficial",
+   "programas": [
+    "inovacao",
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 40,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "74c0ece2aae0",
+   "titulo": "PPGP é contemplado com uma bolsa FAPESQ-PB",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUWFXcW9ZTkE3UnBPejYwQzFjdVEycWNrak9KNk5pdlpLeDEtdmlVU2hpUzZ4d1U0S1FtTXIyVUtJMy04YUFPTkt2R3dzeWNzbGQ2SFJUdV9UaVA0eVAydWxFZ3oxQklCSngtdFBBaGZqX2E3RlFyeTJfUjlLSktCNWc5MkJfVU0?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-16",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:07Z",
+   "tipo": "oficial",
+   "programas": [
     "fomento"
    ],
    "escopo": "Paraíba",
-   "pontos": 37,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "7049e317c14e",
-   "titulo": "Universidade Estadual da Paraíba estabelece critérios para uso dos recursos do Programa Interno de Auxílio Financeiro à Pós-graduação",
-   "url": "https://uepb.edu.br/universidade-estadual-da-paraiba-estabelece-criterios-para-uso-dos-recursos-do-programa-interno-de-auxilio-financeiro-a-pos-graduacao",
-   "resumo": "A Pró-reitoria de Pós-Graduação e Pesquisa (PRPGP) da Universidade Estadual da Paraíba (UEPB) e representações das Coordenações dos Programas de Pós-graduação Profissionais da Instituição, realizaram, nesta segunda-feira (14), uma reunião para debater sobre os critérios de uso dos recursos do Programa Interno de…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-14",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Reuniao-PRPGP-e-Programas-de-Pos-graduacao-Profissionais-1.jpeg",
-   "coletadoEm": "2026-12-15T07:23:46Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 36,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "63a3a85a051a",
-   "titulo": "Sistema Integrado de Bibliotecas e Orbis promovem live sobre gestão e publicação de dados de pesquisa no DATAPB",
-   "url": "https://uepb.edu.br/sistema-integrado-de-bibliotecas-e-orbis-promovem-live-sobre-gestao-e-publicacao-de-dados-de-pesquisa-no-datapb",
-   "resumo": "O Sistema Integrado de Bibliotecas (SIB) da Universidade Estadual da Paraíba (UEPB) e o Repositório Institucional (Orbis), com o apoio da Pró-reitoria de Pós-graduação e Pesquisa (PRPGP), da Comissão de Inclusão e Acessibilidade em Ambientes das Bibliotecas (CIAAB) e do Núcleo de Acessibilidade e Inclusão (NAI)…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-14",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Repositorio.jpeg",
-   "coletadoEm": "2026-12-15T07:23:46Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 36,
+   "pontos": 39,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "fd7aaeba0eb8",
-   "titulo": "Luciana Santos anuncia R$ 120 milhões para novos centros de pesquisa, amplia rede Embrapii e apresenta balanço de investimentos em ciência — Ministério da Ciência, Tecnologia e Inovação",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOcVowVVA4SVE3Q19VM0p1WElIZ1g3M25GN0ZINVNOME1kTGotODd0UlE0WS1ucjBZaEpqNnZfRDIyekpiM3dPQVI3RHduMTM1c3RJckZCcjg5S2NyRm45UlUxQ3Y3Mzg0SWdRanJHcUMwTUE3MzdFV3FROWRzM1U1RkZtQ0JIREtETzZjb3ZUMHBQRk9DY0VPenZucXFwWnRSSDZCUERYZjNlSG5uc01CZkZfeGZTVl9iOWttTFJQUUpZSFZkUlFoaVBBQkgzLWQ4Rmt6V3IwTnhLNDZPSDJYWFgtY0JoNnE3aXpyWjN1TkdjOWV3V3hteTdSRVBLU0cyTTBXY1luMkhhQnNrdkEtNF9JQWN6Z25KU05DanZYU0RMMEdrZkZ3?oc=5",
+   "id": "767585f73242",
+   "titulo": "Universidade Aberta à Maturidade promove seminário sobre segurança e proteção da pessoa idosa no ambiente digital",
+   "url": "https://uepb.edu.br/universidade-aberta-a-maturidade-promove-seminario-sobre-seguranca-e-protecao-da-pessoa-idosa-no-ambiente-digital",
+   "resumo": "A Universidade Aberta à Maturidade (UAMA) da Universidade Estadual da Paraíba (UEPB) realiza, nesta sexta-feira (18), a partir das 8h, o 10º Seminário Interdisciplinar de Maturidade e Cidadania (SIMAC). Com o tema “A proteção da pessoa idosa na era digital :informação, direitos e segurança para uma maturidade…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-15",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Seminario-Interdisciplinar-de-Maturidade-e-Cidadania.jpeg",
+   "coletadoEm": "2026-12-16T04:40:03Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 36,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "ad5025652a92",
+   "titulo": "Quantinuum Invests $40 Million in Monarch Quantum",
+   "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum",
+   "resumo": "Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for an additional $20 million to support its growth. The financing brings Monarch Quantum‘s total growth capital to $95 million, potentially reaching $115 million, and expands its strategic partnership with…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-15",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_18-25.png",
+   "coletadoEm": "2026-12-16T04:40:49Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 36,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "8648dbd6d594",
+   "titulo": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+   "url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead",
+   "resumo": "North Carolina has named quantum a priority technology through 2030, and its universities are building new machines and lab space. Research Triangle Park is being discussed as a possible home for a Southeast quantum campus, though no site has been announced. The state’s own assessment finds strong research but no…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-15",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_23-13.png",
+   "coletadoEm": "2026-12-16T04:40:49Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "ensino",
+    "internacional"
+   ],
+   "escopo": "Global",
+   "pontos": 35,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "dab5a48ec297",
+   "titulo": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+   "url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery",
+   "resumo": "Terra Quantum and Axiom Intelligence Acquisition Corp 1 have confidentially submitted regulatory paperwork for a proposed merger that would take the Swiss quantum technology company public at a valuation of approximately $3.5 billion. The companies amended their merger agreement to give certain Terra Quantum…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-15",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Terra-Quantum-in-Teal-Darkness.png",
+   "coletadoEm": "2026-12-16T04:40:49Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 35,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "3fb040895c1b",
+   "titulo": "Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station",
+   "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station",
+   "resumo": "Telia Finland, Nokia, and QMill demonstrated a hybrid quantum-powered IPsec encryption PoC on a commercial 5G base station using NIST-standardized ML-KEM paired with QMill's cloud-orchestrated quantum primitives. The architecture successfully secured 5G backhaul traffic over standard telecom hardware without dedicated…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:49Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "inclusao"
+   ],
+   "escopo": "Global",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "6633270c3547",
+   "titulo": "UFPB supera médias nacional e das universidades federais no Enade 2025",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN2pMenpPLW5LaUNCV1pDNnBQMFMxeFdEX0cyQ0hYRVZoTWZmdUo2V2o2SElBdjJSNU1LeVFzXy1ycWZYUTktNm4xT1BDLUJZa1FvLWJoSVVld1BjT193OWJhVGRXLTVnVlU1X1diUlcwVmVwWkJoMnFEOTdkWUJaS2ZTbFJSRTFQWGp3TTM4MlBqelpCejRxRVVkMDBUTW9ya0E?oc=5",
    "resumo": "",
-   "fonte": "MCTI",
-   "fonteId": "mcti",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:07Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "9f3e5d35e8c7",
+   "titulo": "QuamCore Raises $34 Million Series A-1 to Accelerate 128-Qubit Cryogenic Processor Roadmap to 2027",
+   "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027",
+   "resumo": "Superconducting quantum hardware developer QuamCore has raised $34 million in a Series A-1 funding round, bringing its total capital to $69 million. Led by Aleph, the funding will accelerate the company's roadmap to deploy a 128-qubit cryogenic processor by the end of 2027.",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-15T07:24:13Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "55c230651dd7",
+   "titulo": "UNIVERSIDADE FEDERAL DA PARAÍBA - UFPB GCET - Grupo de Cultura e Estudos em Turismo",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFhqQ1pNRXpraEZwM1VvNEpaUGpLRURWVTAycGlTX20tY3JXSFpCTWo1V0o2UmVpc3VJYTVwckgycjlpVE0zOHpDWjV0Q0xPbGg0OFk5ZDlYOUR3ODNXS1FhcTdJVzFEaXVhRno5T19hajRaMTE5RmtEMU5pa1BYRmFrNTUtRFRia25KRzB1bzZkMEkzQXpuTk1IVHdiYTl4Znc?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
    "dataPub": "2026-12-14",
    "imagem": "",
-   "coletadoEm": "2026-12-15T07:24:04Z",
+   "coletadoEm": "2026-12-16T04:40:07Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "aca945f31dce",
+   "titulo": "edital-no-39-2026_resultado-analise-documental_-cr-psct-2027-1_campus-pi.pdf",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWnFFUFpUMmhTcnZ5WW9zOHVzZG9Bb0RsVHRnNllFYThtRTZ4WWoxVHBxekNscmJBcmJKSE40OEhqN2dvWGZTV20zQ2VoY0VtX2hqc215ZlZ2N19uOGIyMzRlV0ZWWmY0X05zQmNDNkRzXy1uRzhQWFlrSzdzS2RYWGdLUHZnTnFaV08yb0Rfb3pYbEFWSVRMbHd3T2l1LUVOZGdEQm45c1A5azFzRjZUeldNaWhlVzZ2NElNTkxFMWhBNFBHbTc0MzRoaWZEczd5NHA0M3dwdVl2Y1FqVWtDSDJUeTRKakhVX0ZOVmstckN5WW1xYktj?oc=5",
+   "resumo": "",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:08Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "da9ec33171c3",
+   "titulo": "Paraíba divulga resultado final dos editais de bolsas de pós-graduação",
+   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/15/paraiba-divulga-resultado-final-dos-editais-de-bolsas-de-pos-graduacao",
+   "resumo": "O Governo da Paraíba já garantiu as bolsas para que os alunos de pós-graduação comecem 2027 com o benefício garantido. Os resultados finais dos editais nº 40/2026 (Mestrado e Doutorado Acadêmicos), nº 41/2026 (Mestrado e Doutorado Profissionais) e nº 42/2026 (Pós-Doutorado) foram divulgados nessa segunda-feira (14)…",
+   "fonte": "Paraíba Online",
+   "fonteId": "paraibaonline",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:09Z",
+   "tipo": "edital",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "82fdc0189ad4",
+   "titulo": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação em Fluxo Contínuo Finep Mais Inovação Brasil – Ro",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRHlOdWh4dXZKeE9wYTQxb2R1a0ZJSjA2SmsyRERTYjg5bHo5S2J5MU1MNjhfMFM5ek81bW1VYTZZUWUtMWU1WnA4VG1nbmNpZlFsU3R2QTk3QmZabWtPUmdrMi04dHlGdk1FYUNSLVNiWG9Hck9manU2dVZpZHZMN0FzQ2xSN2t0empRWkdSQVdQZ0ZGSl9xQmprUW8zcUEwc2xVZ1BfaHF5c1pTMU9UZDl5Z0t0NkVUR1N4WDQzNXVTWjMtbUoyUkZNdng?oc=5",
+   "resumo": "",
+   "fonte": "Finep",
+   "fonteId": "finep",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:16Z",
    "tipo": "inovacao",
    "programas": [
     "fomento",
     "inovacao"
    ],
    "escopo": "Nacional",
-   "pontos": 34,
+   "pontos": 32,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "6b9ee51dfe6a",
-   "titulo": "QuamCore Secures $34 Million in Series A-1 Funding",
-   "url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer",
-   "resumo": "Israeli quantum computing company QuamCore has raised $34 million in a Series A-1 round led by Aleph, bringing its total reported funding to $69 million. The company is developing a compact superconducting quantum computer, with a 128-qubit system targeted for demonstration by the end of 2027 and a longer-term goal of…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-14",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-14_21-01.png",
-   "coletadoEm": "2026-12-15T07:24:13Z",
-   "tipo": "quantica",
+   "id": "c577f5a92431",
+   "titulo": "CNPq investe R$ 4 milhões contra violência de gênero — Ministério da Ciência, Tecnologia e Inovação",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkUwelJ4VC1kMW9IY0dPSDBpX01DQ0toUTZkZktvYXd6YlVCVjQtaVNOempuLTZydnVjcEJRT0xyMTg4eUxmUFJUNFVaX1FTX0luTkFnX0JSbC1KSEI4RkF4aXAxLW5RTFdONWkxSURuRjk3d2xGVlMyZ3B3UVlLX2xCaF9IX1hqa2R5ZW9lUWp2TmNmcUFqa09Vd1Z1WW1DN1N1SmZpc0ZLYzF3b291WC1TdHJqZw?oc=5",
+   "resumo": "",
+   "fonte": "MCTI",
+   "fonteId": "mcti",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:23Z",
+   "tipo": "inovacao",
    "programas": [
-    "ciquanta",
-    "fomento"
+    "fomento",
+    "inovacao"
    ],
-   "escopo": "Global",
-   "pontos": 34,
+   "escopo": "Nacional",
+   "pontos": 30,
    "urgente": false,
-   "relevancia": "alta",
+   "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "8d15d8549cdd",
-   "titulo": "Sheffield Team Receives £500,000 Grant for Quantum Chip Security Research",
-   "url": "https://thequantuminsider.com/2026/12/14/university-sheffield-quantum-chip-authentication",
-   "resumo": "Researchers at the University of Sheffield have received a £500,000 ARIA grant to develop quantum Physical Unclonable Functions (qPUFs) for authenticating microchips and protecting hardware against counterfeiting. The proposed technology uses quantum dots and the scattering of light to generate unique quantum…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-14",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-14_20-36.png",
-   "coletadoEm": "2026-12-15T07:24:13Z",
-   "tipo": "quantica",
+   "id": "1224113c0b5e",
+   "titulo": "Presidente da Embrapii, Alvaro Prata, recebe título de Professor Emérito da UFSC",
+   "url": "https://embrapii.org.br/presidente-da-embrapii-alvaro-prata-recebe-titulo-de-professor-emerito-da-ufsc",
+   "resumo": "Em 44 anos de atuação na Universidade Federal de Santa Catarina, Prata foi professor, cofundador de laboratórios de referência, pró-reitor de Pesquisa e Pós-Graduação e reitor O presidente da Embrapii, Alvaro Prata, recebeu o título de Professor Emérito da Universidade Federal de Santa Catarina (UFSC), durante sessão…",
+   "fonte": "Embrapii",
+   "fonteId": "embrapii",
+   "dataPub": "2026-12-15",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T04:40:30Z",
+   "tipo": "inovacao",
    "programas": [
-    "ciquanta",
+    "inovacao",
     "ensino"
    ],
-   "escopo": "Global",
-   "pontos": 34,
+   "escopo": "Nacional",
+   "pontos": 30,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "2130c5a6bf68",
-   "titulo": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
-   "url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds",
-   "resumo": "Seven publicly traded quantum computing companies collectively hold about $7.8 billion in cash and investments, enough to finance roughly three years of operations at current spending rates, according to a new study. The researcher estimates that a funding gap could emerge between 2030 and 2033 as companies reach…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-14",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Luminous-wave-over-circuits-and-coins-1.png",
-   "coletadoEm": "2026-12-15T07:24:13Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 34,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "da31270e5c29",
-   "titulo": "Informativo sobre envio da documentação das indicações de bolsistas pela CAPES",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlZEbFlMWXFhOEpVelZOQ2lrRWVOMDNQd2VibG1xdW5yZmEtdnlYVFNJYTlaalNrQzlsZmpteWEyWTRjcVJYQTU3a05ROVlVYlREYmJsa3E5ME52YUx3QUVyeWI2b2JrelJxMnJoWldyTy1ONVJfbnhraVdVYVdrUVdIMFZGMDVQN1pMRDR1LUk0Z293Q3JZdjFWdmlvVGJ6RjVCNW9QTWd1R3VUQlRod1JXNDdNTlYteDhV?oc=5",
-   "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
-   "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T07:23:49Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "f506c1061b8c",
-   "titulo": "edital-no-90-2026_dde-campus-cabedelo-heteroidentificacao.pdf",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMjI0ajNINEVLWEx0R1ktNWJiTEhzSXlxbG5mbW82bVo0YW01YjRBYWV4cXRiSndhbXlEc0d2NEY1eUFnaGpuN0ZCM3FocG1sOUtma3lfZjZZODM3cU9wdzF2eHpTY2hCREY0SUs0Ui13RDJrdVdPWnZFYTA3WUd5TnNKYjRyOXFPX2J5VEhYQnVEZVg3RGJQTy1MTXZRSkdCcmt6UURTSmI3MTJFakZVeFR1MUdRcjd2VzBMdHNRaTVKNno3RmcxeE1IUUNMSGlhQzRreGY1emN4OEl1R2hzOHgybGNHWkI2WVI2djF1UHQ?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T08:43:13Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "00e5648e9491",
-   "titulo": "CAPES publica portaria com diretrizes para o uso da inteligência artificial na pós-graduação e em pesquisas",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEdCZkZ1bXVBS2lGSzhZQjdnVkN4TzdlQWZsaHlSUm5lVDlWcU1ZXzc1cGlza0p4VXlBUGlQMmxZMzVEdlJJbHhQT2JlT2FVMDdKc3Bsam5uZW5Wc2cyQVg0VzNvVElRZVhvNUtneUsxR3NRN1FPQVFQUnBQbnVjSU9BNXFIRTFkcjNwWkZRN1RYZnFBSWRrOWY4d0poX3dtR2ZCcWV6X05sN2dpTTRiRWJrbWlSNk1Cbm5DMDdXcUZLYmRGTmxCYVNJSGkxTkVjLTUwcFdsUHNBbjYyaGdIZVN6M3RaMFRfMEJ5WA?oc=5",
+   "id": "f9e94957769e",
+   "titulo": "Inscrições para o Programa Cátedra Jorge Amado, da CAPES, terminam em 30 de dezembro",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmdtd1JGaGs1Yk95QWFSeGo5YjBTbDc1UmNRaUV3eWttYWdmQ1JaOTBQSlNHM29EbWI2Q0hpRVp5QVczc1ROYS1IT1MzYjFoYmthTXJNY0E0QWJ3ckN0dEgtR2RuMm5Ocm1fZmx4amJjTGp6NndoeTJaZllWcURvOS02THpDZkxMRjNXeUczZjE5X1JyN0hrWHFQZDdZaXNjQ0lydHBMcldYZmNlXzVvN28xcTZCT3lQOVJTUDRVTjlsUmF1ZHdCcEhVaw?oc=5",
    "resumo": "",
    "fonte": "CAPES",
    "fonteId": "capes",
@@ -204,197 +350,28 @@
    "coletadoEm": "2026-12-15T07:23:55Z",
    "tipo": "ensino",
    "programas": [
-    "ensino",
-    "secretaria2030"
-   ],
-   "escopo": "Nacional",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "78f856798ed5",
-   "titulo": "Do ecocardiograma via 5G no Piauí ao data center com IA: o Funttel injeta R$ 1,43 bilhão e redesenha o mapa da inovação digital no Brasil",
-   "url": "https://startupi.com.br/funttel-inovacao-telecomunicacoes-5g-data-centers",
-   "resumo": "Startupi Do ecocardiograma via 5G no Piauí ao data center com IA: o Funttel injeta R$ 1,43 bilhão e redesenha o mapa da inovação digital no Brasil Fundo setorial financiou mais de 160 projetos entre 2023 e 2026 e abre nova frente de negócios para o setor privado O post Do ecocardiograma via 5G no Piauí ao data center…",
-   "fonte": "Startupi",
-   "fonteId": "startupi",
-   "dataPub": "2026-12-14",
-   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/telemedicina_1901220146.webp",
-   "coletadoEm": "2026-12-15T07:24:11Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "inclusao",
-    "secretaria2030"
-   ],
-   "escopo": "Nacional",
-   "pontos": 31,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "28c931f40bc2",
-   "titulo": "Tennessee Awards $43 Million Through QUBIT Program to Expand Statewide Quantum Networking and Computing Infrastructure",
-   "url": "https://quantumcomputingreport.com/tennessee-awards-43-million-through-qubit-program-to-expand-statewide-quantum-networking-and-computing-infrastructure",
-   "resumo": "Tennessee has launched a statewide quantum initiative funded through TNECD’s QUBIT framework, establishing regional testbeds and fiber networks led by UTC, Tennessee Tech, ORNL, and MTSU. These hubs—partnering with utilities like EPB and MTE—are expanding quantum computing, networking, and workforce training…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-11",
-   "imagem": "",
-   "coletadoEm": "2026-12-11T03:05:35Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 31,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "c7f1ec7ff6f2",
-   "titulo": "University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling",
-   "url": "https://quantumcomputingreport.com/university-of-southern-denmark-wins-dkk-15-million-2-16-million-usd-erc-consolidator-grant-for-quantum-information-based-metalloenzyme-modeling",
-   "resumo": "The University of Southern Denmark has received a DKK 15 million ERC Consolidator Grant for its Qinfo-WaVe project. The five-year research program will use quantum information theory to improve electronic structure calculations for metalloenzymes, aiming to advance reaction modeling for pharmaceuticals and biofuels.",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-12",
-   "imagem": "",
-   "coletadoEm": "2026-12-13T01:51:29Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 31,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "88381298bc68",
-   "titulo": "Prefeitura quer comprar gasolina suficiente para dar 80 voltas ao redor da Terra",
-   "url": "https://portalcorreio.com.br/prefeitura-quer-comprar-gasolina-suficiente-para-dar-80-voltas-ao-redor-da-terra",
-   "resumo": "A Prefeitura de Manaíra, município do Sertão paraibano, vai realizar um processo licitatório para compra de gasolina e diesel. Na compra, a Prefeitura estima gastar R$ 4.542.750,00. O possível gasto está disponibilizado em edital de licitação disponível no site do Tribunal de Contas do Estado da Paraíba (TCE-PB).…",
-   "fonte": "Portal Correio",
-   "fonteId": "portalcorreio",
-   "dataPub": "2026-12-13",
-   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2022/02/c205dd7f5cbcd95817813a548499b8b7.jpg",
-   "coletadoEm": "2026-12-14T01:36:43Z",
-   "tipo": "edital",
-   "programas": [
-    "transversal",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 31,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "319aff25ec07",
-   "titulo": "MCTI anuncia R$ 25 milhões para ampliar pesquisas e formação em inteligência artificial e robótica na UFPE",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTDFVdTFwVHpPZXhodmkwUDNKdkdkOHVONFM1T3ZtZ01hZUtDR0Q0azZhVF82LUpkRi1yU2hWZGx3VTNjd2FXWk4weDVBMDVOb2FfX2VzRDBTTHNSQktkdndwV0dGalVYZDAwYnVOVFRhVlViaFB6Ujh4Mkk0SnFGYlZsTGQxbmxReFhnU3BmZGc3R1JvWFNVc3o5bEZuTXpMWHU1WjlvWW01MlhKajdoUkFOU1ZxbHdsUUJiUmdXRW1JajhKbkpEVGxjcjhJQTF4ZHRtRm1ELWowT19uTEZnbW5MYVBKamZKS2QyMFF5alJveXNRdzI3anNjN1Y3dw?oc=5",
-   "resumo": "",
-   "fonte": "MCTI",
-   "fonteId": "mcti",
-   "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T07:24:04Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "fomento",
-    "secretaria2030"
-   ],
-   "escopo": "Nacional",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "ae8d20d37fac",
-   "titulo": "Governo do Estado lança Edital Prêmio Paraíba Folia 2027",
-   "url": "https://paraiba.pb.gov.br/diretas/secretaria-da-cultura/noticias/governo-do-estado-lanca-edital-premio-paraiba-folia-2027",
-   "resumo": "Ao todo, 100 coletividades carnavalescas vão ser beneficiadas com R$ 20 mil cada",
-   "fonte": "Portal do Governo da Paraíba",
-   "fonteId": "governo-pb",
-   "dataPub": "2026-12-11",
-   "imagem": "",
-   "coletadoEm": "2026-12-12T03:04:34Z",
-   "tipo": "edital",
-   "programas": [
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "d76f3221e2f2",
-   "titulo": "4ª Feira de Empreendedorismo reúne 150 estudantes da Rede Municipal de Educação em Campina Grande",
-   "url": "https://campinagrande.pb.gov.br/4a-feira-de-empreendedorismo-reune-150-estudantes-da-rede-municipal-de-educacao-em-campina-grande",
-   "resumo": "A Prefeitura de Campina Grande, por meio da Secretaria Municipal de Educação (Seduc), realizou neste sábado (12), a 4ª Feira de Empreendedorismo da Rede Municipal de Educação. O evento aconteceu das 15h às 18h, na Pirâmide do Parque do Povo, e reuniu aproximadamente 150 estudantes, de 20 escolas municipais, que…",
-   "fonte": "Prefeitura de Campina Grande",
-   "fonteId": "pmcg",
-   "dataPub": "2026-12-12",
-   "imagem": "https://campinagrande.pb.gov.br/wp-content/uploads/2026/12/1000332431-1-1024x683.jpg",
-   "coletadoEm": "2026-12-13T01:51:39Z",
-   "tipo": "evento",
-   "programas": [
-    "transversal",
-    "ensino",
-    "inovacao"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "dbd6bc15e03c",
-   "titulo": "Enade: termina hoje prazo para preencher questionário do coordenador",
-   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/14/enade-termina-hoje-prazo-para-preencher-questionario-do-coordenador",
-   "resumo": "Os coordenadores das graduações avaliadas no Exame Nacional de Desempenho dos Estudantes (Enade) de 2026 têm até as 23h59 desta segunda-feira (14), no horário de Brasília, para responder o Questionário do Coordenador de Curso. Os coordenadores foram indicados pela Instituição de Ensino Superior para responder pela…",
-   "fonte": "Paraíba Online",
-   "fonteId": "paraibaonline",
-   "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T07:23:49Z",
-   "tipo": "edital",
-   "programas": [
     "ensino"
    ],
-   "escopo": "Paraíba",
-   "pontos": 30,
+   "escopo": "Nacional",
+   "pontos": 29,
    "urgente": true,
    "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "d95d8cd40ade",
-   "titulo": "Abertas inscrições para a 5ª edição do Edital Vladimir Carvalho de Fomento a Mostras e Festivais de Cinema da Paraíba",
-   "url": "https://paraiba.pb.gov.br/diretas/secretaria-da-cultura/noticias/abertas-inscricoes-para-a-5a-edicao-do-edital-vladimir-carvalho-de-fomento-a-mostras-e-festivais-de-cinema-da-paraiba",
-   "resumo": "Inscrições são gratuitas e podem ser feitas até 15 de janeiro de 2027",
-   "fonte": "Portal do Governo da Paraíba",
-   "fonteId": "governo-pb",
-   "dataPub": "2026-12-11",
-   "imagem": "",
-   "coletadoEm": "2026-12-12T03:04:34Z",
-   "tipo": "edital",
+   "id": "af4ff5d16dac",
+   "titulo": "Polícia Federal lança novo formulário para solicitação de passaporte e passa a exigir conta no Gov.br",
+   "url": "https://www.polemicaparaiba.com.br/cidades/policia-federal-lanca-novo-formulario-para-solicitacao-de-passaporte-e-passa-a-exigir-conta-no-gov-br",
+   "resumo": "Foto: Reprodução/Agência Brasil A Polícia Federal (PF) lançou, nesta segunda-feira (14), um novo formulário eletrônico para a solicitação de passaportes. A ferramenta está integrada à plataforma Gov.br e busca simplificar o preenchimento dos dados, reduzir erros cadastrais e garantir mais segurança aos usuários. Com a…",
+   "fonte": "Polêmica Paraíba",
+   "fonteId": "polemicapb",
+   "dataPub": "2026-12-15",
+   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/pssporte.webp",
+   "coletadoEm": "2026-12-15T07:23:51Z",
+   "tipo": "ia-gov",
    "programas": [
-    "fomento"
+    "secretaria2030",
+    "transversal"
    ],
    "escopo": "Paraíba",
    "pontos": 29,
@@ -403,20 +380,43 @@
    "origem": "auto"
   },
   {
-   "id": "604a4ac9f939",
-   "titulo": "Universo das bonecas de pano é tema de exposição do Museu do Artesanato Paraibano a partir desta terça-feira",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT3gyOXdGSjI1RXRKUEdGbl9mYmtEUzF6Qk5BTUdkUzBVckpNVGg5S3M2TVFiZjRrT29xSjhCX2RINFNOWWZFZVVmTjJaVGotczM2V1FGdVVIS0FjelZDaEZzUVVzOFdWSDdkWWhVYndiZnlReGlOU3ZuSDVOVVVMODhlV29fZEhsS0xWcUtqLV9WekpaUmJKaXhPM205RzJGV3NkV0JHMVB4dmhKa0hiODNXS1kzWWk3clJjVjc3MGhjMFJuQWRjaVFoWHBIb2QtN2JHVU9vV29RUjg?oc=5",
-   "resumo": "",
-   "fonte": "Portal do Governo da Paraíba",
-   "fonteId": "governo-pb",
+   "id": "b2a569c91ede",
+   "titulo": "Funttel destina R$ 1,43 bilhão a projetos de tecnologia e inovação entre 2023 e 2026",
+   "url": "https://paraibatotal.com.br/2026/12/14/funttel-destina-r-143-bilhao-a-inovacao-em-telecomunicacoes",
+   "resumo": "Projetos de telemedicina, aportes em data centers (centros de dados) e investimento na comunicação direta entre objetos pela […]",
+   "fonte": "Paraíba Total",
+   "fonteId": "paraibatotal",
    "dataPub": "2026-12-14",
-   "imagem": "",
-   "coletadoEm": "2026-12-15T07:23:48Z",
-   "tipo": "patrimonio",
+   "imagem": "https://agenciabrasil.ebc.com.br/ebc.png?id=1711936&amp;o=node",
+   "coletadoEm": "2026-12-15T07:23:52Z",
+   "tipo": "inovacao",
    "programas": [
-    "patrimonio"
+    "inovacao",
+    "fomento",
+    "transversal"
    ],
    "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "610d185e78a1",
+   "titulo": "Prêmio Finep de Inovação 2026 revela finalistas em áreas estratégicas para o futuro do país",
+   "url": "https://consecti.org.br/premio-finep-de-inovacao-2026-revela-finalistas-em-areas-estrategicas-para-o-futuro-do-pais",
+   "resumo": "São dez categorias alinhadas às missões da Nova Indústria Brasil, à infraestrutura de pesquisa e a diferentes modalidades de fomento à inovação, além de destaque para projeto liderado por mulher A Finep já selecionou os projetos finalistas do Prêmio Finep de Inovação 2026, principal reconhecimento nacional voltado à…",
+   "fonte": "Consecti",
+   "fonteId": "consecti",
+   "dataPub": "2026-12-14",
+   "imagem": "",
+   "coletadoEm": "2026-12-15T07:24:08Z",
+   "tipo": "inovacao",
+   "programas": [
+    "fomento",
+    "inovacao"
+   ],
+   "escopo": "Nacional",
    "pontos": 29,
    "urgente": false,
    "relevancia": "radar",
@@ -424,16 +424,49 @@
   }
  ],
  "doe": {},
- "secom": [],
+ "secom": [
+  {
+   "titulo": "Secties apresenta Mapa Interativo Digital e reconhece 24 projetos apoiados pelo Governo da Paraíba",
+   "portal": "Polêmica Paraíba",
+   "url": "https://www.polemicaparaiba.com.br/cidades/secties-apresenta-mapa-interativo-digital-e-reconhece-24-projetos-apoiados-pelo-governo-da-paraiba",
+   "dataPub": "2026-12-15",
+   "programas": [
+    "ensino",
+    "inovacao"
+   ],
+   "resumo": ""
+  },
+  {
+   "titulo": "Abertas inscrições para o Web Summit Spotlight Paraíba 2027 que será realizado em março",
+   "portal": "Paraíba Total",
+   "url": "https://paraibatotal.com.br/2026/12/15/130689",
+   "dataPub": "2026-12-15",
+   "programas": [
+    "inovacao",
+    "ensino"
+   ],
+   "resumo": ""
+  },
+  {
+   "titulo": "PPGP é contemplado com uma bolsa FAPESQ-PB",
+   "portal": "UFPB",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUWFXcW9ZTkE3UnBPejYwQzFjdVEycWNrak9KNk5pdlpLeDEtdmlVU2hpUzZ4d1U0S1FtTXIyVUtJMy04YUFPTkt2R3dzeWNzbGQ2SFJUdV9UaVA0eVAydWxFZ3oxQklCSngtdFBBaGZqX2E3RlFyeTJfUjlLSktCNWc5MkJfVU0?oc=5",
+   "dataPub": "2026-12-16",
+   "programas": [
+    "fomento"
+   ],
+   "resumo": ""
+  }
+ ],
  "propostas": [],
  "doeAuto": {
-  "data": "2026-12-15",
+  "data": "2026-12-16",
   "lido": false,
   "obs": "Nenhuma edição do Diário Oficial publicada para esta data até o momento da coleta.",
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-15T05:46:59-03:00",
+ "geradoEm": "2026-12-16T01:42:18-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -448,7 +481,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 25,
+   "itens": 28,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -457,7 +490,7 @@
    "id": "agenciabori",
    "nome": "Agência Bori",
    "ok": true,
-   "itens": 6,
+   "itens": 5,
    "feed": "https://abori.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -475,16 +508,16 @@
    "id": "agenciacamara",
    "nome": "Agência Câmara",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 20,
+   "feed": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
+   "via": "feed",
    "obs": ""
   },
   {
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 36,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -493,7 +526,7 @@
    "id": "aeb",
    "nome": "Agência Espacial Brasileira",
    "ok": true,
-   "itens": 2,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -529,7 +562,16 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 8,
+   "itens": 7,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "anpd",
+   "nome": "ANPD",
+   "ok": true,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -547,7 +589,7 @@
    "id": "alpb",
    "nome": "Assembleia Legislativa da Paraíba",
    "ok": true,
-   "itens": 8,
+   "itens": 10,
    "feed": "https://www.al.pb.leg.br/feed/",
    "via": "feed",
    "obs": ""
@@ -574,10 +616,10 @@
    "id": "iadb",
    "nome": "BID",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "obs": ""
   },
   {
    "id": "bndes",
@@ -592,7 +634,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 9,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -628,7 +670,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 15,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -655,7 +697,7 @@
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 6,
+   "itens": 8,
    "feed": "https://confap.org.br/news/feed/",
    "via": "feed",
    "obs": ""
@@ -664,9 +706,9 @@
    "id": "consecti",
    "nome": "Consecti",
    "ok": true,
-   "itens": 10,
-   "feed": "https://www.consecti.org.br/feed/",
-   "via": "feed",
+   "itens": 18,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -682,7 +724,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 16,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -691,7 +733,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 29,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -700,7 +742,7 @@
    "id": "embrapii",
    "nome": "Embrapii",
    "ok": true,
-   "itens": 7,
+   "itens": 9,
    "feed": "https://embrapii.org.br/feed/",
    "via": "feed",
    "obs": ""
@@ -718,7 +760,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 3,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -727,7 +769,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 11,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -736,7 +778,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 18,
+   "itens": 20,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -754,7 +796,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 8,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -769,19 +811,10 @@
    "obs": ""
   },
   {
-   "id": "horizontes",
-   "nome": "Horizontes de Inovação",
-   "ok": true,
-   "itens": 4,
-   "feed": "https://horizontesdeinovacao.pb.gov.br/feed/",
-   "via": "feed",
-   "obs": ""
-  },
-  {
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 7,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -799,16 +832,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 38,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "insa",
-   "nome": "INSA",
-   "ok": true,
-   "itens": 1,
+   "itens": 37,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -835,7 +859,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -898,7 +922,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 22,
+   "itens": 27,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -952,7 +976,7 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 9,
+   "itens": 10,
    "feed": "https://nossaciencia.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -961,10 +985,10 @@
    "id": "oecd-education",
    "nome": "OECD Education",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "feed": "https://oecdedutoday.com/feed/",
    "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "obs": ""
   },
   {
    "id": "oecd-ai",
@@ -1033,7 +1057,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1042,7 +1066,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 18,
+   "itens": 19,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1051,7 +1075,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 24,
+   "itens": 27,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1087,7 +1111,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 32,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1105,7 +1129,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 13,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1141,7 +1165,7 @@
    "id": "rnp",
    "nome": "RNP",
    "ok": true,
-   "itens": 4,
+   "itens": 6,
    "feed": "https://www.rnp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1168,7 +1192,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 39,
+   "itens": 30,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1186,7 +1210,7 @@
    "id": "serpro",
    "nome": "Serpro",
    "ok": true,
-   "itens": 14,
+   "itens": 15,
    "feed": "https://www.serpro.gov.br/RSS",
    "via": "feed",
    "obs": ""
@@ -1231,7 +1255,7 @@
    "id": "theconversation-br",
    "nome": "The Conversation Brasil",
    "ok": true,
-   "itens": 30,
+   "itens": 35,
    "feed": "https://theconversation.com/br/articles.atom",
    "via": "feed",
    "obs": ""
@@ -1258,7 +1282,7 @@
    "id": "uepb",
    "nome": "UEPB",
    "ok": true,
-   "itens": 17,
+   "itens": 19,
    "feed": "https://uepb.edu.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1267,7 +1291,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 36,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1300,15 +1324,6 @@
    "obs": ""
   },
   {
-   "id": "xinhua",
-   "nome": "Xinhua Ciência",
-   "ok": true,
-   "itens": 1,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "auniao",
    "nome": "A União",
    "ok": false,
@@ -1319,14 +1334,6 @@
   {
    "id": "cas",
    "nome": "Academia Chinesa de Ciências",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "anpd",
-   "nome": "ANPD",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1381,6 +1388,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "horizontes",
+   "nome": "Horizontes de Inovação",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "hpcwire",
    "nome": "HPCwire",
    "ok": false,
@@ -1399,6 +1414,14 @@
   {
    "id": "ifsertaopb",
    "nome": "IF Sertão Paraibano",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "insa",
+   "nome": "INSA",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1467,17 +1490,25 @@
    "itens": 0,
    "feed": null,
    "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "xinhua",
+   "nome": "Xinhua Ciência",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
   }
  ],
  "curiosidade": {
-  "texto": "A cada segundo, dezenas de bilhões de neutrinos vindos do Sol atravessam a ponta do seu dedo. Sem pedir licença.",
-  "porque": "Neutrinos quase não interagem com a matéria: passam pela Terra inteira como se ela não existisse. Foram tema do Nobel de Física de 2026.",
-  "tema": "particulas",
-  "area": "Física de partículas",
-  "formula": "≈ 6,5 × 10¹⁰ neutrinos por cm² a cada segundo"
+  "texto": "O GPS do seu celular só acerta o caminho porque corrige a relatividade de Einstein. Sem isso, erraria uns 10 km por dia.",
+  "porque": "Os relógios dos satélites andam num ritmo um pouco diferente dos nossos, por causa da velocidade e da gravidade. O sistema compensa essa diferença.",
+  "tema": "relatividade",
+  "area": "Relatividade",
+  "formula": "Δt ≈ 38 microssegundos por dia"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-15-0546.png",
- "link": "https://radar.secties.pb.gov.br/edicao/57/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 57\n_Terça-feira, 15 de dezembro de 2026_\n\n*QUAMCORE SECURES $34 MILLION IN SERIES A-1 FUNDING*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Recife recebe instituto nacional de inteligência artificial com investimento de R$ 120 milhões _(Paraíba Business)_\n2. Universidade Estadual da Paraíba estabelece critérios para uso dos recursos do Programa Interno de Auxílio Financeiro à Pós-graduação _(UEPB)_\n3. Luciana Santos anuncia R$ 120 milhões para novos centros de pesquisa, amplia rede Embrapii e apresenta balanço de investimentos em ciência — Ministério da Ciência, Tecnologia e Inovação _(MCTI)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Informativo sobre envio da documentação das indicações de bolsistas pela CAPES\n*Brasil:* CAPES publica portaria com diretrizes para o uso da inteligência artificial na pós-graduação e em pesquisas\n*Mundo:* Sheffield Team Receives £500,000 Grant for Quantum Chip Security Research\n\n> *Você sabia?* A cada segundo, dezenas de bilhões de neutrinos vindos do Sol atravessam a ponta do seu dedo. Sem pedir licença.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/57/"
+ "capa": "capa-2026-12-16-0142.png",
+ "link": "https://radar.secties.pb.gov.br/edicao/58/",
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 58\n_Quarta-feira, 16 de dezembro de 2026_\n\n*ABERTAS INSCRIÇÕES PARA O WEB SUMMIT SPOTLIGHT PARAÍBA 2027 QUE SERÁ REALIZADO EM MARÇO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Secties apresenta Mapa Interativo Digital e reconhece 24 projetos apoiados pelo Governo da Paraíba _(Polêmica Paraíba)_\n2. Universidade Aberta à Maturidade promove seminário sobre segurança e proteção da pessoa idosa no ambiente digital _(UEPB)_\n3. Quantinuum Invests $40 Million in Monarch Quantum _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* PPGP é contemplado com uma bolsa FAPESQ-PB\n*Brasil:* SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação em Fluxo Contínuo Finep Mais Inovação Brasil – Ro\n*Mundo:* North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead\n\n> *Você sabia?* O GPS do seu celular só acerta o caminho porque corrige a relatividade de Einstein. Sem isso, erraria uns 10 km por dia.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/58/"
 }
