@@ -277,6 +277,28 @@
    "origem": "auto"
   },
   {
+   "id": "5196419393e3",
+   "titulo": "Polo de Inovação do IFPB inicia projeto com agentes de Inteligência Artificial e tecnologia 5G/6G",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb1ZSZDRjaVNDRUpFLTJ6NXJIUnM1cWhGN09ubGxWVmxfclhIMlVkYl9VbWJUVXYzNmpXc043aWNndjJvRlNCTnBVQVRIaFUtLWxCUGFMakRFN0Vkb2R4Y2ltRjRyLXo5NlVNR1pWRWtQMGxxNGxhZHlnYUZuQkZjZG1OZ1Uwa016RFh3bm1QRmpCVUFkQXZCZjVTX195U20tU1FmRERYUXZCVnlaLTh5SUJodEFxUkxjbFhlWjhjWHdZM3psMHZ6VEpMa0lEMXJPc2ktQg?oc=5",
+   "resumo": "",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
+   "dataPub": "2026-12-16",
+   "imagem": "",
+   "coletadoEm": "2026-12-16T20:19:19Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "secretaria2030",
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "9f3e5d35e8c7",
    "titulo": "QuamCore Raises $34 Million Series A-1 to Accelerate 128-Qubit Cryogenic Processor Roadmap to 2027",
    "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027",
@@ -292,26 +314,6 @@
     "fomento"
    ],
    "escopo": "Global",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "6633270c3547",
-   "titulo": "UFPB supera médias nacional e das universidades federais no Enade 2025",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN2pMenpPLW5LaUNCV1pDNnBQMFMxeFdEX0cyQ0hYRVZoTWZmdUo2V2o2SElBdjJSNU1LeVFzXy1ycWZYUTktNm4xT1BDLUJZa1FvLWJoSVVld1BjT193OWJhVGRXLTVnVlU1X1diUlcwVmVwWkJoMnFEOTdkWUJaS2ZTbFJSRTFQWGp3TTM4MlBqelpCejRxRVVkMDBUTW9ya0E?oc=5",
-   "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
-   "dataPub": "2026-12-15",
-   "imagem": "",
-   "coletadoEm": "2026-12-16T04:40:07Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
    "pontos": 33,
    "urgente": false,
    "relevancia": "radar",
@@ -467,7 +469,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-16T16:50:34-03:00",
+ "geradoEm": "2026-12-16T17:21:01-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -581,7 +583,7 @@
    "id": "anprotec",
    "nome": "Anprotec",
    "ok": true,
-   "itens": 10,
+   "itens": 13,
    "feed": "https://anprotec.org.br/site/feed/",
    "via": "feed",
    "obs": ""
@@ -635,7 +637,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 13,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -734,7 +736,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 19,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -779,7 +781,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 22,
+   "itens": 21,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -797,7 +799,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -941,7 +943,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 23,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1103,9 +1105,9 @@
    "id": "poderparaiba",
    "nome": "Poder Paraíba",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://poderparaiba.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1130,7 +1132,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 2,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1148,7 +1150,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 13,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1215,15 +1217,6 @@
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
-  },
-  {
-   "id": "sebrae-startups",
-   "nome": "Sebrae Startups",
-   "ok": true,
-   "itens": 0,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "semiengineering",
@@ -1328,7 +1321,7 @@
    "id": "unesco",
    "nome": "UNESCO",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1472,6 +1465,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "sebrae-startups",
+   "nome": "Sebrae Startups",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "ufcg",
    "nome": "UFCG",
    "ok": false,
@@ -1511,5 +1512,5 @@
   "area": "Relatividade",
   "formula": "Δt ≈ 38 microssegundos por dia"
  },
- "capa": "capa-2026-12-16-1650.png"
+ "capa": "capa-2026-12-16-1721.png"
 }
