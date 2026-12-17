@@ -318,6 +318,26 @@
    "origem": "auto"
   },
   {
+   "id": "9941caa34476",
+   "titulo": "Ações do CCTA recebem selo Aqui tem SECTIES",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHVtOEtWZTJrWENyeGs1Sm1sa2oyTm8xLTZMRlVSZGM2ZW9OQjVoNW9yVHlLVFNyTU5EUlBRTHdiWFRzTjltRGFJNnVGcVdvczZkOXo0eThVMGs1ZzZLQlIxM0xJODBLTGZfbV9fTDBlVzdwRVFEQm80Y1VJY2FYX3V2eEliamdGV09HdG5R?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-16",
+   "imagem": "",
+   "coletadoEm": "2026-12-17T17:14:34Z",
+   "tipo": "oficial",
+   "programas": [
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
    "id": "7c5c4901ce27",
    "titulo": "SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação em Fluxo Contínuo Finep Mais Inovação Brasil – Ro",
    "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNNWY5QVYxc1lVaThFNU5pNHNodEtFUU1XanY3RF9rM25seEpQbXdVTGpaUzFQSU1GSXdESEdLLUkxa1hENnJDR284LTFrRXhlaUNvc1U5T0l5U283b0Zaa21wOURrUTNpNzhwbnNxMFJNdWV6R1FTT2pkNE9OQkxTSXMtb0YxdFhJQ3RWMTR6UlJ3NlBlOVV1cWVYY0VadFBGMUdWcTIySkJyTUtJNDlwb2luMTA5c2o0dU5paXFiTHdsNngzRlk5WHpQdFFLdEJPemhYRnBUZWVaOU16bU00VndyRnNIQUxKQ3FrV3o4cnlIZnlBcEhSeXhwODZ3VDBfSVVhQUJmQmRFY3dtejI4NVUxWXRJMmlmTmxDcFRtQktqVUNxLWtwSFc5S1k5aURyU2hoZ2pXZWo1bnQtTzV2MU9GWkVpLWpmRDA0cm02bE1BaUxzcmc0SWpVcFJiOWUxNzlJc09OZVF0c1phU1NWWmkxaVAxelRaajRBVE1zWGhtc3dCUkh3WG9kdmJtQlpiMm9XT3pjMkpQQzBNOWFUY016dTdnUGdfWjF0c2d6RHVqVjdpSVpyc0FEMkJHb2VDd2ZjUXRQVUtHVkQ5akZPdFo4VlNjTDVUTUMxWDZPTzgzbm4t?oc=5",
@@ -401,27 +421,6 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "980aa7094d9d",
-   "titulo": "Parecer do PL de IA sugere ANPD regulando aplicações de Internet",
-   "url": "https://teletime.com.br/16/12/2026/pl-de-ia-anpd-aplicacoes-internet",
-   "resumo": "O substitutivo do PL 2.338/2023 (PL de Inteligência Artificial) apresentado pelo deputado Aguinaldo Ribeiro (PP/PB) inclui uma ampliação nas competências da Agência Nacional de Proteção de Dados (ANPD), para que o órgão regule e fiscalize deveres de provedores de aplicações de Internet.",
-   "fonte": "Teletime",
-   "fonteId": "teletime",
-   "dataPub": "2026-12-16",
-   "imagem": "https://teletime.com.br/wp-content/uploads/2020/04/15007669956_6ecca1dbb2_o-534x462.jpg",
-   "coletadoEm": "2026-12-17T16:19:19Z",
-   "tipo": "seguranca",
-   "programas": [
-    "secretaria2030",
-    "seguranca"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 31,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
@@ -446,6 +445,16 @@
     "transversal"
    ],
    "resumo": ""
+  },
+  {
+   "titulo": "Ações do CCTA recebem selo Aqui tem SECTIES",
+   "portal": "UFPB",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHVtOEtWZTJrWENyeGs1Sm1sa2oyTm8xLTZMRlVSZGM2ZW9OQjVoNW9yVHlLVFNyTU5EUlBRTHdiWFRzTjltRGFJNnVGcVdvczZkOXo0eThVMGs1ZzZLQlIxM0xJODBLTGZfbV9fTDBlVzdwRVFEQm80Y1VJY2FYX3V2eEliamdGV09HdG5R?oc=5",
+   "dataPub": "2026-12-16",
+   "programas": [
+    "transversal"
+   ],
+   "resumo": ""
   }
  ],
  "propostas": [],
@@ -456,7 +465,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-17T13:20:45-03:00",
+ "geradoEm": "2026-12-17T14:16:56-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -471,7 +480,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 24,
+   "itens": 26,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -549,15 +558,6 @@
    "obs": ""
   },
   {
-   "id": "anatel",
-   "nome": "Anatel",
-   "ok": true,
-   "itens": 8,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
@@ -612,6 +612,15 @@
    "obs": ""
   },
   {
+   "id": "bndes",
+   "nome": "BNDES",
+   "ok": true,
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
@@ -624,7 +633,7 @@
    "id": "cgee",
    "nome": "CGEE",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -675,6 +684,15 @@
    "obs": ""
   },
   {
+   "id": "ec-digital",
+   "nome": "Comissão Europeia Digital",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "confap",
    "nome": "Confap",
    "ok": true,
@@ -705,7 +723,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 17,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -714,7 +732,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 17,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -741,7 +759,7 @@
    "id": "eurekalert",
    "nome": "EurekAlert",
    "ok": true,
-   "itens": 4,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -771,6 +789,15 @@
    "itens": 10,
    "feed": "https://folhapatoense.com/feed/",
    "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "govdigital",
+   "nome": "Governo Digital",
+   "ok": true,
+   "itens": 13,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -837,19 +864,10 @@
    "obs": ""
   },
   {
-   "id": "ipea",
-   "nome": "Ipea",
-   "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 10,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -879,15 +897,6 @@
    "itens": 40,
    "feed": "https://jornaldaparaiba.com.br/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "unicamp",
-   "nome": "Jornal da Unicamp",
-   "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -948,9 +957,9 @@
    "id": "nasa",
    "nome": "NASA",
    "ok": true,
-   "itens": 10,
-   "feed": "https://www.nasa.gov/feed/",
-   "via": "feed",
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1101,7 +1110,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1119,7 +1128,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 13,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1182,19 +1191,10 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 34,
+   "itens": 32,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
-  },
-  {
-   "id": "sebrae-startups",
-   "nome": "Sebrae Startups",
-   "ok": true,
-   "itens": 0,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "semiengineering",
@@ -1269,6 +1269,15 @@
    "obs": ""
   },
   {
+   "id": "the",
+   "nome": "Times Higher Education",
+   "ok": true,
+   "itens": 0,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
    "id": "uepb",
    "nome": "UEPB",
    "ok": true,
@@ -1330,16 +1339,16 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "apolitical",
-   "nome": "Apolitical",
+   "id": "anatel",
+   "nome": "Anatel",
    "ok": false,
    "itens": 0,
    "feed": null,
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "bndes",
-   "nome": "BNDES",
+   "id": "apolitical",
+   "nome": "Apolitical",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1362,14 +1371,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "ec-digital",
-   "nome": "Comissão Europeia Digital",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "europeana",
    "nome": "Europeana",
    "ok": false,
@@ -1380,14 +1381,6 @@
   {
    "id": "fapesq",
    "nome": "FAPESQ",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "govdigital",
-   "nome": "Governo Digital",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1418,6 +1411,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "ipea",
+   "nome": "Ipea",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": false,
@@ -1428,6 +1429,14 @@
   {
    "id": "jampanews",
    "nome": "Jampa News",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "unicamp",
+   "nome": "Jornal da Unicamp",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1450,8 +1459,8 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "the",
-   "nome": "Times Higher Education",
+   "id": "sebrae-startups",
+   "nome": "Sebrae Startups",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1498,7 +1507,7 @@
   "formula": "2²⁰ = 1.048.576"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-17-1320.png",
+ "capa": "capa-2026-12-17-1416.png",
  "link": "https://radar.secties.pb.gov.br/edicao/59/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 59\n_Quinta-feira, 17 de dezembro de 2026_\n\n*QUANTUM LOGIC RAISES €1.1 MILLION TO DEVELOP CRYOGENIC QUANTUM ELECTRONICS*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Secties apresenta Mapa Interativo Digital e reconhece 24 projetos apoiados pelo Governo da Paraíba _(Folha Patoense)_\n2. Universidade Estadual da Paraíba oficializa cooperação internacional com a Universidade de Atacama, no Chile _(UEPB)_\n3. *Prazo:* MPF recomenda adoção de mecanismos para verificar cotas raciais do Prouni por faculdades da PB _(Jornal da Paraíba)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* PL de IA: Relator rebaixa ANPD e ria Conselho Brasileiro de Inteligência Artificial\n*Brasil:* ANPD: Com IA em expansão, comunicados de incidentes de segurança cresceram 150% em 12 meses\n*Mundo:* Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery\n\n> *Você sabia?* Um computador quântico de 20 qubits trabalha com mais de 1 milhão de combinações ao mesmo tempo. Com 100 qubits, o número tem 31 dígitos.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/59/"
 }
