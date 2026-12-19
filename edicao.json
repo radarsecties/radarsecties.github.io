@@ -438,7 +438,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-19T12:25:45-03:00",
+ "geradoEm": "2026-12-19T12:57:29-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -453,7 +453,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 22,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -612,10 +612,10 @@
    "obs": ""
   },
   {
-   "id": "capes",
-   "nome": "CAPES",
+   "id": "cgee",
+   "nome": "CGEE",
    "ok": true,
-   "itens": 21,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -705,7 +705,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 26,
+   "itens": 25,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -750,7 +750,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 23,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1170,6 +1170,15 @@
    "obs": ""
   },
   {
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://radiotabajara.pb.gov.br/RSS",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
    "id": "saudedigital",
    "nome": "Saúde Digital News",
    "ok": true,
@@ -1185,15 +1194,6 @@
    "itens": 10,
    "feed": "https://www.science.org/rss/news_current.xml",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "sebrae-pb",
-   "nome": "Sebrae Paraíba",
-   "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "cgee",
-   "nome": "CGEE",
+   "id": "capes",
+   "nome": "CAPES",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1419,16 +1419,16 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "radiotabajara",
-   "nome": "Rádio Tabajara",
+   "id": "scidev",
+   "nome": "SciDev.Net",
    "ok": false,
    "itens": 0,
    "feed": null,
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "scidev",
-   "nome": "SciDev.Net",
+   "id": "sebrae-pb",
+   "nome": "Sebrae Paraíba",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1483,7 +1483,7 @@
   "formula": "som no vácuo: 0 m/s"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-19-1225.png",
+ "capa": "capa-2026-12-19-1257.png",
  "link": "https://radar.secties.pb.gov.br/edicao/61/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 61\n_Sábado, 19 de dezembro de 2026_\n\n*ATOMIONICS AND DTU SPACE SIGN MOU TO ADVANCE DRONE-BASED QUANTUM GRAVIMETRY*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Neste sábado (19): Museu de Arte Popular da Paraíba recebe “Feirinha de Empreendedoras de Campina Grande” _(UEPB)_\n2. *Prazo:* Mais Médicos abre 800 vagas em 588 cidades do Brasil com bolsa de R$ 14,1 mil; veja como participar _(Portal Correio)_\n3. edital-no-39-2026_resultado-analise-documental_-cr-psct-2027-1_campus-pi.pdf _(IFPB)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Laboratório de Tecnologia da Cachaça fortalece pesquisa, qualidade do produto e cadeia de fabricação do setor\n*Brasil:* Instituto Nacional de IA começa a funcionar em janeiro no Recife\n*Mundo:* QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M\n\n> *Você sabia?* No espaço, ninguém ouve sua explosão. Os filmes de ficção científica deveriam ser bem mais silenciosos.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/61/"
 }

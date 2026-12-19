@@ -438,7 +438,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-19T12:25:45-03:00",
+ "geradoEm": "2026-12-19T12:57:29-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -453,7 +453,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 22,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -612,10 +612,10 @@
    "obs": ""
   },
   {
-   "id": "capes",
-   "nome": "CAPES",
+   "id": "cgee",
+   "nome": "CGEE",
    "ok": true,
-   "itens": 21,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -705,7 +705,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 26,
+   "itens": 25,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -750,7 +750,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 23,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1170,6 +1170,15 @@
    "obs": ""
   },
   {
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://radiotabajara.pb.gov.br/RSS",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
    "id": "saudedigital",
    "nome": "Saúde Digital News",
    "ok": true,
@@ -1185,15 +1194,6 @@
    "itens": 10,
    "feed": "https://www.science.org/rss/news_current.xml",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "sebrae-pb",
-   "nome": "Sebrae Paraíba",
-   "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "cgee",
-   "nome": "CGEE",
+   "id": "capes",
+   "nome": "CAPES",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1419,16 +1419,16 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "radiotabajara",
-   "nome": "Rádio Tabajara",
+   "id": "scidev",
+   "nome": "SciDev.Net",
    "ok": false,
    "itens": 0,
    "feed": null,
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "scidev",
-   "nome": "SciDev.Net",
+   "id": "sebrae-pb",
+   "nome": "Sebrae Paraíba",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1482,5 +1482,5 @@
   "area": "Acústica",
   "formula": "som no vácuo: 0 m/s"
  },
- "capa": "capa-2026-12-19-1225.png"
+ "capa": "capa-2026-12-19-1257.png"
 }
