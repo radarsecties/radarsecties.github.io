@@ -435,7 +435,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-20T12:36:01-03:00",
+ "geradoEm": "2026-12-20T13:13:20-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -504,7 +504,7 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 17,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -657,7 +657,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 22,
+   "itens": 23,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -819,7 +819,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 34,
+   "itens": 35,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -963,9 +963,9 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 8,
-   "feed": "https://nossaciencia.com.br/feed/",
-   "via": "feed",
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1481,7 +1481,7 @@
   "formula": "H → He → … → Fe"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-20-1236.png",
+ "capa": "capa-2026-12-20-1313.png",
  "link": "https://radar.secties.pb.gov.br/edicao/62/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 62\n_Domingo, 20 de dezembro de 2026_\n\n*ABERTAS AS INSCRIÇÕES PARA O SISU 2027; VEJA O CALENDÁRIO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. PPGE/UFPB divulga resultado preliminar do Recredenciamento e Descredenciamento Docente – Edital nº 10/2026 _(UFPB)_\n2. *Prazo:* Demoday encerra 6ª edição do HUB PB e reconhece startups com soluções inovadoras na Paraíba _(FIEP)_\n3. BAE Systems Wins $1.8 Million AFRL Contract for Quantum Sensing Testbed _(The Quantum Insider)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* UFPB e Universidade Politécnica de Bragança fortalecem parceria internacional!\n*Brasil:* Instituto Nacional de IA começa a funcionar em janeiro no Recife\n*Mundo:* Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control\n\n> *Você sabia?* Você é, literalmente, poeira de estrelas. O cálcio dos seus ossos e o ferro do seu sangue foram fabricados dentro de estrelas.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/62/"
 }

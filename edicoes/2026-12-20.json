@@ -435,7 +435,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-20T12:36:01-03:00",
+ "geradoEm": "2026-12-20T13:13:20-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -504,7 +504,7 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 17,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -657,7 +657,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 22,
+   "itens": 23,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -819,7 +819,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 34,
+   "itens": 35,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -963,9 +963,9 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 8,
-   "feed": "https://nossaciencia.com.br/feed/",
-   "via": "feed",
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1480,5 +1480,5 @@
   "area": "Astrofísica",
   "formula": "H → He → … → Fe"
  },
- "capa": "capa-2026-12-20-1236.png"
+ "capa": "capa-2026-12-20-1313.png"
 }
