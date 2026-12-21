@@ -191,21 +191,22 @@
    "origem": "auto"
   },
   {
-   "id": "a2364b500c0a",
-   "titulo": "CCA/UFPB sediará o 1º Seminário de Fiscalização de Campo do CREA-PB, de 25 a 27 de novembro — UNIVERSIDADE FEDERAL DA PARAÍBA - UFPB CCA - CENTRO DE CIÊNCIAS AGRÁRIAS",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYjRYUHVQTnJlUlctUkxKeXNBZDg0MWdBZmh3ZTNQRnZnem8xejNpcGxmeEd6WWo0eE42MEhmME9lT3ZVcUU5VklKVzZOTGRsRzc4eG5hYzNwT3VvM3RUVlMyaUNMVl9faGFMUWJCcjNFcnhTWXJqUGNRamRhZlB4TEh4bWpmQmdDLUJjX0hpek5PbkFuR0w4T1kxdXFqeFhEcUZnaU9vZ1hfOWpOWlNXYWxUcEhHajA0ZUxYNTVNaDZNOVREb3lxUWNBUTJuc3dCT1c5WGktU1ZfcDY1SmpyckNGTXh4dFFYeGhXd0NOY01DTmVkSzRLUEVsZHlpekh6VHo2WWNRYmVmOTZ6cmlV?oc=5",
+   "id": "fed1c1cd9d05",
+   "titulo": "Farmácia Clínica do HULW-UFPB implanta sistema de Inteligência Artificial para otimizar processos assistenciais",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3Y1akdhU0xWV1NmcDRHNXdEWXdUQVBRMzdWZmRyVmxfQU5ib09Ga2FzaS14Y1Z0anlxS0lFd2RjZnpwNURmYUE5aDBzVHRnYkQteUF6bG0xNDhUQWpyazBJYm0xZDVYNkMzMjRlR1plYTNmNXNlVHVGZy1IaVFGcGdYUDFETDM4NllHNGQ4bDFkR3dUZktoRlNUMWVvQWMwT3otUktpUFpuMmh3bEJIRHlFZVZ6ckl4TjJtcFVESDYyNEM1YmlfSy1KREt1VlAzQ2s0NnJwYTY?oc=5",
    "resumo": "",
    "fonte": "UFPB",
    "fonteId": "ufpb",
-   "dataPub": "2026-12-18",
+   "dataPub": "2026-12-21",
    "imagem": "",
-   "coletadoEm": "2026-12-19T15:23:27Z",
+   "coletadoEm": "2026-12-21T20:17:07Z",
    "tipo": "ensino",
    "programas": [
-    "ensino"
+    "ensino",
+    "secretaria2030"
    ],
    "escopo": "Paraíba",
-   "pontos": 33,
+   "pontos": 34,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
@@ -432,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-21T16:43:06-03:00",
+ "geradoEm": "2026-12-21T17:18:34-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -483,7 +484,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -708,7 +709,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 27,
+   "itens": 26,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -717,7 +718,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 17,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -906,7 +907,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 33,
+   "itens": 32,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1284,7 +1285,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1477,5 +1478,5 @@
   "area": "Gravitação",
   "formula": "+3,8 cm por ano"
  },
- "capa": "capa-2026-12-21-1643.png"
+ "capa": "capa-2026-12-21-1718.png"
 }
