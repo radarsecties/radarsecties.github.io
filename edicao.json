@@ -48,6 +48,27 @@
    "origem": "auto"
   },
   {
+   "id": "a27b229d8aca",
+   "titulo": "Coordenadoria de Inovação Tecnológica anuncia duas concessões e dois depósitos de registro de software junto ao INPI",
+   "url": "https://uepb.edu.br/coordenadoria-de-inovacao-tecnologica-anuncia-duas-concessoes-e-dois-depositos-de-registro-de-software-junto-ao-inpi",
+   "resumo": "A Coordenadoria de Inovação Tecnológica (Inovatec) da Universidade Estadual da Paraíba (UEPB) comemorou a concessão de dois registros de software junto ao Instituto Nacional da Propriedade Industrial (INPI), além de dois depósitos de registro neste mesmo instituto. As concessões de registro foram para os programas…",
+   "fonte": "UEPB",
+   "fonteId": "uepb",
+   "dataPub": "2026-12-22",
+   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/gestao-mei-135x300.jpeg",
+   "coletadoEm": "2026-12-22T18:00:00Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 38,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
    "id": "b40154869215",
    "titulo": "Universidade Estadual da Paraíba lamenta falecimento de estudante do curso de Administração, do Câmpus VII",
    "url": "https://uepb.edu.br/universidade-estadual-da-paraiba-lamenta-falecimento-de-estudante-do-curso-de-administracao-do-campus-vii",
@@ -148,27 +169,6 @@
    ],
    "escopo": "Global",
    "pontos": 36,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "1cae6ec876da",
-   "titulo": "NeuroComp utiliza inteligência artificial em pesquisas para melhorar triagens e tratamentos de doenças neurológicas",
-   "url": "https://uepb.edu.br/neurocomp-utiliza-inteligencia-artificial-em-pesquisas-para-melhorar-triagens-e-tratamentos-de-doencas-neurologicas",
-   "resumo": "Transformar conhecimentos científicos e novidades tecnológicas em soluções que possam melhorar a vida das pessoas têm sido os principais propósitos do Grupo de Pesquisa em Neurociência Computacional (NeuroComp), vinculado ao Núcleo de Tecnologias Estratégicas em Saúde (NUTES) da Universidade Estadual da Paraíba…",
-   "fonte": "UEPB",
-   "fonteId": "uepb",
-   "dataPub": "2026-12-22",
-   "imagem": "https://uepb.edu.br/wp-content/uploads/2026/12/Pesquisa-diagnosticos-e-tratamentos-de-problemas-neurologicos-3-300x169.jpeg",
-   "coletadoEm": "2026-12-22T17:25:25Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "secretaria2030"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 35,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
@@ -436,7 +436,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-22T14:26:58-03:00",
+ "geradoEm": "2026-12-22T15:02:27-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -451,10 +451,10 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 12,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
+   "itens": 0,
+   "feed": "https://www.abc.org.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "agenciabori",
@@ -523,9 +523,9 @@
    "id": "agenciasenado",
    "nome": "Agência Senado",
    "ok": true,
-   "itens": 15,
-   "feed": "https://www12.senado.leg.br/noticias/RSS",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -541,25 +541,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 14,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "anprotec",
-   "nome": "Anprotec",
-   "ok": true,
-   "itens": 11,
-   "feed": "https://anprotec.org.br/site/feed/",
-   "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "apolitical",
-   "nome": "Apolitical",
-   "ok": true,
-   "itens": 3,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -649,7 +631,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 14,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -667,10 +649,10 @@
    "id": "ec-digital",
    "nome": "Comissão Europeia Digital",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "obs": ""
   },
   {
    "id": "confap",
@@ -703,7 +685,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 26,
+   "itens": 28,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -733,15 +715,6 @@
    "itens": 1,
    "feed": "https://www.eso.org/public/news/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "eurekalert",
-   "nome": "EurekAlert",
-   "ok": true,
-   "itens": 5,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -793,7 +766,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -856,9 +829,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 32,
+   "feed": "https://itforum.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -910,7 +883,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 28,
+   "itens": 27,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1099,7 +1072,7 @@
    "id": "governo-pb",
    "nome": "Portal do Governo da Paraíba",
    "ok": true,
-   "itens": 4,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1117,7 +1090,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 17,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1157,15 +1130,6 @@
    "feed": "https://www.rnp.br/feed/",
    "via": "feed",
    "obs": ""
-  },
-  {
-   "id": "radiotabajara",
-   "nome": "Rádio Tabajara",
-   "ok": true,
-   "itens": 0,
-   "feed": "https://radiotabajara.pb.gov.br/RSS",
-   "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "saudedigital",
@@ -1297,7 +1261,7 @@
    "id": "unesco",
    "nome": "UNESCO",
    "ok": true,
-   "itens": 8,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1315,9 +1279,9 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.wscom.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1346,6 +1310,22 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "anprotec",
+   "nome": "Anprotec",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "apolitical",
+   "nome": "Apolitical",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "brasilcg",
    "nome": "Brasil CG",
    "ok": false,
@@ -1364,6 +1344,14 @@
   {
    "id": "chinadaily-tech",
    "nome": "China Daily Tech",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "eurekalert",
+   "nome": "EurekAlert",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1434,6 +1422,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1482,7 +1478,7 @@
   "formula": "dT/dt = −k (T − Tₐ)"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-22-1426.png",
+ "capa": "capa-2026-12-22-1502.png",
  "link": "https://radar.secties.pb.gov.br/edicao/64/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 64\n_Terça-feira, 22 de dezembro de 2026_\n\n*OAB CONTESTA NA JUSTIÇA A ENTER, STARTUP DE IA JURÍDICA DE US$ 1,2 BILHÃO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 8 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. *Prazo:* Comissão Própria amplia prazo e período de Avaliação Institucional para comunidade universitária vai até o dia 30 de janeiro _(UEPB)_\n2. From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions _(The Quantum Insider)_\n3. Google Quantum AI and Google.org Select Seven Projects and Add $1M for Fellowships Under REPLIQA _(Quantum Computing Report)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Universidade Estadual da Paraíba lamenta falecimento de estudante do curso de Administração, do Câmpus VII\n*Brasil:* COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR PROGRAMA CAPES/COFECUB EDITAL N° 7/2026 - RESULTADO FINAL\n*Mundo:* Aalto University Secures €16.5 Million for Quantum and Space Research\n\n> *Você sabia?* Vai demorar para tomar o café? Ponha o leite logo. Ele fica mais quente no fim do que se o leite entrar depois.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/64/"
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 64\n_Terça-feira, 22 de dezembro de 2026_\n\n*OAB CONTESTA NA JUSTIÇA A ENTER, STARTUP DE IA JURÍDICA DE US$ 1,2 BILHÃO*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 8 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. *Prazo:* Comissão Própria amplia prazo e período de Avaliação Institucional para comunidade universitária vai até o dia 30 de janeiro _(UEPB)_\n2. From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions _(The Quantum Insider)_\n3. Google Quantum AI and Google.org Select Seven Projects and Add $1M for Fellowships Under REPLIQA _(Quantum Computing Report)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Coordenadoria de Inovação Tecnológica anuncia duas concessões e dois depósitos de registro de software junto ao INPI\n*Brasil:* COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR PROGRAMA CAPES/COFECUB EDITAL N° 7/2026 - RESULTADO FINAL\n*Mundo:* Aalto University Secures €16.5 Million for Quantum and Space Research\n\n> *Você sabia?* Vai demorar para tomar o café? Ponha o leite logo. Ele fica mais quente no fim do que se o leite entrar depois.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/64/"
 }
