@@ -1,20 +1,20 @@
-*RADAR SECTIES*  |  Edição nº 64
-_Terça-feira, 22 de dezembro de 2026_
+*RADAR SECTIES*  |  Edição nº 65
+_Quarta-feira, 23 de dezembro de 2026_
 
-*OAB CONTESTA NA JUSTIÇA A ENTER, STARTUP DE IA JURÍDICA DE US$ 1,2 BILHÃO*
-> 20 notícias de ciência, tecnologia, inovação e ensino superior, 8 delas da Paraíba.
+*TQI’S TOP QUANTUM INDUSTRY, POLICY AND FUNDING STORIES OF 2026*
+> 20 notícias de ciência, tecnologia, inovação e ensino superior, 13 delas da Paraíba.
 
 *O QUE PEDE ATENÇÃO HOJE*
-1. *Prazo:* Comissão Própria amplia prazo e período de Avaliação Institucional para comunidade universitária vai até o dia 30 de janeiro _(UEPB)_
-2. From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions _(The Quantum Insider)_
-3. Google Quantum AI and Google.org Select Seven Projects and Add $1M for Fellowships Under REPLIQA _(Quantum Computing Report)_
+1. *Prazo:* Exposição “Vozes, Vetos, Votos – Por Democracia na Paraíba” fica aberta à visitação até fevereiro no CAC _(UEPB)_
+2. IFPB - Repositório Digital: Grandes modelos de linguagem aplicados à Gestão da Inovação: sistematização de produtos tecnológicos a partir do Currículo Lattes à produção de vitrine tecnológica do… _(IFPB)_
+3. *Prazo:* Pré-matrícula online para estudantes novatos da Rede Municipal de Campina Grande termina nesta quarta-feira _(Prefeitura de Campina Grande)_
 
 *NA PARAÍBA, NO BRASIL E NO MUNDO*
-*Paraíba:* Coordenadoria de Inovação Tecnológica anuncia duas concessões e dois depósitos de registro de software junto ao INPI
-*Brasil:* COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR PROGRAMA CAPES/COFECUB EDITAL N° 7/2026 - RESULTADO FINAL
-*Mundo:* Aalto University Secures €16.5 Million for Quantum and Space Research
+*Paraíba:* Reitoras transmitem mensagem de final de ano para a comunidade da Universidade Estadual da Paraíba
+*Brasil:* GoHacking e Venturus firmam parceria para preparar empresas contra riscos da computação quântica
+*Mundo:* Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks
 
-> *Você sabia?* Vai demorar para tomar o café? Ponha o leite logo. Ele fica mais quente no fim do que se o leite entrar depois.
+> *Você sabia?* Um raio é cerca de cinco vezes mais quente que a superfície do Sol.
 
 *Leia a edição completa*, com 20 notícias:
-https://radar.secties.pb.gov.br/edicao/64/
+https://radar.secties.pb.gov.br/edicao/65/
