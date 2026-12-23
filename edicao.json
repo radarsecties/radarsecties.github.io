@@ -432,7 +432,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-23T14:05:50-03:00",
+ "geradoEm": "2026-12-23T14:57:09-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -501,7 +501,7 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -528,7 +528,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 15,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -573,7 +573,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 34,
+   "itens": 35,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -699,7 +699,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 25,
+   "itens": 27,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -807,7 +807,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 37,
+   "itens": 36,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -843,7 +843,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 12,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -906,7 +906,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 32,
+   "itens": 33,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1153,6 +1153,15 @@
    "feed": "https://www.rnp.br/feed/",
    "via": "feed",
    "obs": ""
+  },
+  {
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://radiotabajara.pb.gov.br/RSS",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "saudedigital",
@@ -1421,14 +1430,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "radiotabajara",
-   "nome": "Rádio Tabajara",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1477,7 +1478,7 @@
   "formula": "≈ 30.000 °C"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-23-1405.png",
+ "capa": "capa-2026-12-23-1457.png",
  "link": "https://radar.secties.pb.gov.br/edicao/65/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 65\n_Quarta-feira, 23 de dezembro de 2026_\n\n*TQI’S TOP QUANTUM INDUSTRY, POLICY AND FUNDING STORIES OF 2026*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 13 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. *Prazo:* Exposição “Vozes, Vetos, Votos – Por Democracia na Paraíba” fica aberta à visitação até fevereiro no CAC _(UEPB)_\n2. IFPB - Repositório Digital: Grandes modelos de linguagem aplicados à Gestão da Inovação: sistematização de produtos tecnológicos a partir do Currículo Lattes à produção de vitrine tecnológica do… _(IFPB)_\n3. *Prazo:* Pré-matrícula online para estudantes novatos da Rede Municipal de Campina Grande termina nesta quarta-feira _(Prefeitura de Campina Grande)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Reitoras transmitem mensagem de final de ano para a comunidade da Universidade Estadual da Paraíba\n*Brasil:* GoHacking e Venturus firmam parceria para preparar empresas contra riscos da computação quântica\n*Mundo:* Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks\n\n> *Você sabia?* Um raio é cerca de cinco vezes mais quente que a superfície do Sol.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/65/"
 }
