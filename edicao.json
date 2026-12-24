@@ -442,7 +442,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-24T14:06:17-03:00",
+ "geradoEm": "2026-12-24T14:50:05-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -457,10 +457,10 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 0,
-   "feed": "https://www.abc.org.br/feed/",
-   "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "itens": 8,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
   },
   {
    "id": "agenciabori",
@@ -502,7 +502,7 @@
    "id": "aeb",
    "nome": "Agência Espacial Brasileira",
    "ok": true,
-   "itens": 3,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -538,7 +538,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 16,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -550,6 +550,15 @@
    "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "anprotec",
+   "nome": "Anprotec",
+   "ok": true,
+   "itens": 11,
+   "feed": "https://anprotec.org.br/site/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -628,10 +637,10 @@
    "id": "cienciahoje",
    "nome": "Ciência Hoje",
    "ok": true,
-   "itens": 4,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
+   "itens": 0,
+   "feed": "https://cienciahoje.org.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "clickpb",
@@ -709,7 +718,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 10,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -841,6 +850,15 @@
    "obs": ""
   },
   {
+   "id": "iphaep",
+   "nome": "IPHAEP",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
@@ -853,9 +871,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 32,
-   "feed": "https://itforum.com.br/feed/",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -961,9 +979,9 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 4,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 9,
+   "feed": "https://nossaciencia.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1051,7 +1069,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 17,
+   "itens": 18,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1177,7 +1195,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 31,
+   "itens": 33,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1303,9 +1321,9 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 10,
-   "feed": "https://www.wscom.com.br/feed/",
-   "via": "feed",
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1328,14 +1346,6 @@
   {
    "id": "cas",
    "nome": "Academia Chinesa de Ciências",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "anprotec",
-   "nome": "Anprotec",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1414,14 +1424,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "iphaep",
-   "nome": "IPHAEP",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "jampanews",
    "nome": "Jampa News",
    "ok": false,
@@ -1486,7 +1488,7 @@
   "formula": "g na Lua ≈ 1,62 m/s²"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-24-1406.png",
+ "capa": "capa-2026-12-24-1450.png",
  "link": "https://radar.secties.pb.gov.br/edicao/66/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 66\n_Quinta-feira, 24 de dezembro de 2026_\n\n*FAPESQ DIVULGA RESULTADO FINAL DE 15 EVENTOS CIENTÍFICOS*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. RESULTADO FINAL DO RECREDENCIAMENTO E DESCREDENCIAMENTO DOCENTE Edital nº 10/2026 – PPGE/UFPB – Biênio avaliativo 2025–2026 _(UFPB)_\n2. *Prazo:* Reta final para a pré-matrícula online de estudantes novatos da Rede Municipal de Campina Grande _(Paraíba Online)_\n3. IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation _(Quantum Computing Report)_\n\n> *Você sabia?* Em 1971, um astronauta soltou um martelo e uma pena na Lua. Chegaram ao chão juntos. Galileu teria adorado.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/66/"
 }
