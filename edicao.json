@@ -428,7 +428,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-25T14:08:25-03:00",
+ "geradoEm": "2026-12-25T14:51:30-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -524,7 +524,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 15,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -641,10 +641,10 @@
    "id": "codata",
    "nome": "CODATA",
    "ok": true,
-   "itens": 1,
+   "itens": 0,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "ec-digital",
@@ -686,7 +686,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 24,
+   "itens": 25,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -695,7 +695,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 11,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -776,7 +776,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1094,6 +1094,15 @@
    "itens": 10,
    "feed": "https://campinagrande.pb.gov.br/feed/",
    "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": true,
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1416,14 +1425,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "pmjp",
-   "nome": "Prefeitura de João Pessoa",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1472,7 +1473,7 @@
   "formula": "E = h · f"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-25-1408.png",
+ "capa": "capa-2026-12-25-1451.png",
  "link": "https://radar.secties.pb.gov.br/edicao/67/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 67\n_Sexta-feira, 25 de dezembro de 2026_\n\n*MENSAGEM DE FINAL DE ANO DA COORDENAÇÃO DO PPGE/UFPB — UNIVERSIDADE FEDERAL DA PARAÍBA*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Paraibano de 18 anos é aprovado em sete instituições de ensino superior _(Paraíba Online)_\n2. AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins _(The Quantum Insider)_\n3. Finland’s SQLab Receives €9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin _(Quantum Computing Report)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Pretifica UFPB reúne histórias de pessoas negras que contribuíram para a universidade e a sociedade\n*Brasil:* ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados\n*Mundo:* TQI’s Top Quantum Research Stories of 2026\n\n> *Você sabia?* Einstein ganhou o Nobel não pela relatividade, mas por explicar o efeito fotoelétrico, a base das placas solares.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/67/"
 }

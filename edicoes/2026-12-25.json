@@ -428,7 +428,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-25T14:08:25-03:00",
+ "geradoEm": "2026-12-25T14:51:30-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -524,7 +524,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 15,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -641,10 +641,10 @@
    "id": "codata",
    "nome": "CODATA",
    "ok": true,
-   "itens": 1,
+   "itens": 0,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "ec-digital",
@@ -686,7 +686,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 24,
+   "itens": 25,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -695,7 +695,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 11,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -776,7 +776,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1094,6 +1094,15 @@
    "itens": 10,
    "feed": "https://campinagrande.pb.gov.br/feed/",
    "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": true,
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1416,14 +1425,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "pmjp",
-   "nome": "Prefeitura de João Pessoa",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1471,5 +1472,5 @@
   "area": "Física quântica",
   "formula": "E = h · f"
  },
- "capa": "capa-2026-12-25-1408.png"
+ "capa": "capa-2026-12-25-1451.png"
 }
