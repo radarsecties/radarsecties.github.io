@@ -1,15 +1,20 @@
-*RADAR SECTIES*  |  Edição nº 66
-_Quinta-feira, 24 de dezembro de 2026_
+*RADAR SECTIES*  |  Edição nº 67
+_Sexta-feira, 25 de dezembro de 2026_
 
-*FAPESQ DIVULGA RESULTADO FINAL DE 15 EVENTOS CIENTÍFICOS*
-> 20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba.
+*MENSAGEM DE FINAL DE ANO DA COORDENAÇÃO DO PPGE/UFPB — UNIVERSIDADE FEDERAL DA PARAÍBA*
+> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.
 
 *O QUE PEDE ATENÇÃO HOJE*
-1. RESULTADO FINAL DO RECREDENCIAMENTO E DESCREDENCIAMENTO DOCENTE Edital nº 10/2026 – PPGE/UFPB – Biênio avaliativo 2025–2026 _(UFPB)_
-2. *Prazo:* Reta final para a pré-matrícula online de estudantes novatos da Rede Municipal de Campina Grande _(Paraíba Online)_
-3. IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation _(Quantum Computing Report)_
+1. Paraibano de 18 anos é aprovado em sete instituições de ensino superior _(Paraíba Online)_
+2. AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins _(The Quantum Insider)_
+3. Finland’s SQLab Receives €9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin _(Quantum Computing Report)_
 
-> *Você sabia?* Em 1971, um astronauta soltou um martelo e uma pena na Lua. Chegaram ao chão juntos. Galileu teria adorado.
+*NA PARAÍBA, NO BRASIL E NO MUNDO*
+*Paraíba:* Pretifica UFPB reúne histórias de pessoas negras que contribuíram para a universidade e a sociedade
+*Brasil:* ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados
+*Mundo:* TQI’s Top Quantum Research Stories of 2026
 
-*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:
-https://radar.secties.pb.gov.br/edicao/66/
+> *Você sabia?* Einstein ganhou o Nobel não pela relatividade, mas por explicar o efeito fotoelétrico, a base das placas solares.
+
+*Leia a edição completa*, com 20 notícias:
+https://radar.secties.pb.gov.br/edicao/67/

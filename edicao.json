@@ -1,107 +1,43 @@
 {
- "data": "2026-12-24",
- "numero": 66,
+ "data": "2026-12-25",
+ "numero": 67,
  "modo": "automatico",
- "destaque": "Fapesq divulga resultado final de 15 eventos científicos",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba. Também em destaque: RESULTADO FINAL DO RECREDENCIAMENTO E DESCREDENCIAMENTO DOCENTE Edital nº 10/2026 – PPGE/UFPB – Biênio avaliativo 2025–2026; e Reta final para a pré-matrícula online de estudantes novatos da Rede Municipal de Campina Grande.",
+ "destaque": "Mensagem de final de ano da Coordenação do PPGE/UFPB — UNIVERSIDADE FEDERAL DA PARAÍBA",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Paraibano de 18 anos é aprovado em sete instituições de ensino superior; e ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados.",
  "itens": [
   {
-   "id": "913f3ce05440",
-   "titulo": "Fapesq divulga resultado final de 15 eventos científicos",
-   "url": "https://paraibaja.com.br/eventos-cientificos-paraiba-fapesq",
-   "resumo": "Fapesq e Secties selecionaram 15 propostas para eventos científicos, tecnológicos e de inovação, previstos entre fevereiro e junho de 2027. O post Fapesq divulga resultado final de 15 eventos científicos apareceu primeiro em Paraíba Já .",
-   "fonte": "Paraíba Já",
-   "fonteId": "paraibaja",
-   "dataPub": "2026-12-24",
-   "imagem": "",
-   "coletadoEm": "2026-12-24T17:04:55Z",
-   "tipo": "oficial",
-   "programas": [
-    "fomento",
-    "inovacao"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 42,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "c5ad3830b5a7",
-   "titulo": "RESULTADO FINAL DO RECREDENCIAMENTO E DESCREDENCIAMENTO DOCENTE Edital nº 10/2026 – PPGE/UFPB – Biênio avaliativo 2025–2026",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQM2ZXLWdnTlVzX0NWNW5hMTlaYUpra21jM3I3NzdpXzZBNmd4VXJYUnZWZkdRdmlTZFNvVkpVS09mUWE0NzNZZG9HemgwcnVrTU1leDE0YUdhdjJ0OWJIanhsWEdCLWprZS00N0dfZzJ3djktTGxjYjgzMVZ4R0pUdlVudEJtQjVISmhCOTRaS0VCRks3ZG9PODdOQXRjTXMzVDR4VnNnQ3VVeEJzWFdFcVhGV1VIbDU3T0NvUmlNYkgwZVdwNTh5Z3M5YmJHVW15R0k2dHc3ajUwZlpDYnU5LU9NNzl3WHE1UDlpMmpfM1BNeVl0NDUwaEdJcEEyYW9FQ014aHVPM1NqZw?oc=5",
+   "id": "30e06d44ad88",
+   "titulo": "Mensagem de final de ano da Coordenação do PPGE/UFPB — UNIVERSIDADE FEDERAL DA PARAÍBA",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1NYR0UyV09RNGxsOUtvbmxuZnRjcUZYV1JqaEFZLXJYV2IybE9oaHFWdEFnc2t1UHJMQ3VOT01naHhTUVZ3bS1DQkxMNGlZWlBabmJneTIzWmh1TXp1WlhYMjJSSzUzc3RsYkhLb1hJWlhmQUJ2eDZKTVZMdHJLMjIzSm1SQmRiY2pvMDBZTUxMVGJOa2FVMUlkNy14X2c?oc=5",
    "resumo": "",
    "fonte": "UFPB",
    "fonteId": "ufpb",
-   "dataPub": "2026-12-21",
-   "imagem": "",
-   "coletadoEm": "2026-12-22T17:25:27Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "742328274fb1",
-   "titulo": "IFPB - Repositório Digital: SIGMA-IPC V2: sistema web para a gestão de materiais do almoxarifado do Instituto de Polícia Científica da Paraíba - IPC",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDLWtBaFZDeE9xRlFEaXBHLW53c21QVjU1VkdjUTlkMHVvSTB5QWY1Rk1Sb1ByOTh2Um44d0hNN29KOW8xQU1LUG81czRrVnY3V2FXZU9YLTFyaGdSUzRv?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
    "dataPub": "2026-12-22",
-   "imagem": "",
-   "coletadoEm": "2026-12-22T17:25:29Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "6f193ca40794",
-   "titulo": "IFPB - Repositório Digital: Noise Radar : uma plataforma IoT para monitoramento de ruído e sua aplicação na análise de ambientes do IFPB Campus Campina Grande",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LSl9obHg3SGQ1WDNuLTY4bTJIM21nbi1ac3VIbDBnZ2pUZGhkb3VCMzR2d3pEQ09mblRsQm9VakJCVjdhUlBtc2swMi1VWjc4VnRTOUlNLTc4VXNMTG9J?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-22",
-   "imagem": "",
-   "coletadoEm": "2026-12-22T17:25:29Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "97dfba34fb31",
-   "titulo": "Doutorando da UFPB recebe bolsa para programa de Direito Internacional na Colômbia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa1R6UTY3aklmbXBKTUFSN3p5VXFBMlQ4eVlGamF1TG9BMG9TRTUwS1ZjNThSd0hackFTVXJ4S09TRXA3VkZqeTRORDdrMHRaam9ZVlhxbXlUa1duWWY5MHpoaE52bUp5clRIOV9YZWRYcUluLTU0TF9YdTJhNWVBQ2RGSTd1QklfTGtTSjMzN0dXcTlmUzhxOGlPQXh1ZU9sdllnV2YtSk9ZTEZNYnl1UlJB?oc=5",
-   "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
-   "dataPub": "2026-12-23",
    "imagem": "",
    "coletadoEm": "2026-12-23T17:03:27Z",
    "tipo": "ensino",
    "programas": [
-    "ensino",
-    "fomento"
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "926e54f86c8d",
+   "titulo": "Pretifica UFPB reúne histórias de pessoas negras que contribuíram para a universidade e a sociedade",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTTl0OC1NaUo4WEQxMUE3WHlvWkFPNmE3VV9NNGdiNmVxNlZzb0g4bzR2QjV4MVlkeWVLbzluVkJYSnlGZ05jR2N0azRsX2lBSERJLXFPazlwblhJN1UtZHNLTUs0YzVhRUFiZk9NSWxiUEttN2ZfTS1MOHpTbTMzVTdrRER4VFV5bG5HYnNLa2lRZWhkMmxDZFJxUm50aFBXSC1DSGpMeXpaY1NfZGJEUmRLUlRDMkpPWHdwSUNxbkJVY2FpUkRScQ?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-22",
+   "imagem": "",
+   "coletadoEm": "2026-12-24T17:04:24Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
    ],
    "escopo": "Paraíba",
    "pontos": 33,
@@ -110,113 +46,133 @@
    "origem": "auto"
   },
   {
-   "id": "254ec6646d3c",
-   "titulo": "Reta final para a pré-matrícula online de estudantes novatos da Rede Municipal de Campina Grande",
-   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/23/reta-final-para-a-pre-matricula-online-de-estudantes-novatos-da-rede-municipal-de-campina-grande",
-   "resumo": "Termina nesta quarta-feira (23) o prazo para realizar a pré-matrícula online de novos estudantes na Rede Municipal de Educação de Campina Grande para o ano letivo de 2027. O procedimento é realizado pela Secretaria Municipal de Educação (Seduc) e permite que pais e responsáveis solicitem vagas em escolas e creches sem…",
+   "id": "27aa9f900f6b",
+   "titulo": "Paraibano de 18 anos é aprovado em sete instituições de ensino superior",
+   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/21/paraibano-de-18-anos-e-aprovado-em-sete-instituicoes-de-ensino-superior",
+   "resumo": "Um estudante de Campina Grande, no Agreste da Paraíba, foi aprovado em sete instituições de ensino superior aos 18 anos. Gabriel William Ferreira conquistou o 43º lugar na ampla concorrência do Instituto Tecnológico de Aeronáutica (ITA). Além do ITA, ele também passou no Instituto Militar de Engenharia (IME), Escola…",
    "fonte": "Paraíba Online",
    "fonteId": "paraibaonline",
-   "dataPub": "2026-12-23",
+   "dataPub": "2026-12-21",
    "imagem": "",
-   "coletadoEm": "2026-12-24T17:04:26Z",
-   "tipo": "edital",
+   "coletadoEm": "2026-12-21T19:41:20Z",
+   "tipo": "ensino",
    "programas": [
     "ensino",
     "transversal"
    ],
    "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": true,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "2fe98446c248",
-   "titulo": "IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation",
-   "url": "https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation",
-   "resumo": "A multi-institutional team simulated a million-atom drug-target system using a hybrid quantum-classical workflow combining classical HPC with IQM’s 54-qubit quantum processor. Orchestrated via NVIDIA CUDA-Q, the pipeline utilized iterative QSCI and advanced error mitigation to achieve high-order configurations…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-22",
-   "imagem": "",
-   "coletadoEm": "2026-12-23T17:04:25Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 32,
+   "pontos": 31,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "3446b2be627c",
-   "titulo": "QTREX Advances Compact Microwave-Optical Transducers Following 1.1 GHz Coupling Result with Northeastern University",
-   "url": "https://quantumcomputingreport.com/qtrex-advances-compact-microwave-optical-transducers-following-1-1-ghz-coupling-result-with-northeastern-university",
-   "resumo": "QTREX Quantum is advancing compact microwave-optical transducer modules for quantum computers, building on a Northeastern University study that achieved 1.1 GHz microwave-to-magnon coupling. Using QTREX's Quantum Monolith Platform, the design reduces device size and magnetic volume while concentrating the microwave…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-22",
-   "imagem": "",
+   "id": "9835b6f8e6e6",
+   "titulo": "Fortuna bilionária: 20 famílias mais ricas do mundo reúnem R$ 14,3 trilhões; confira o ranking",
+   "url": "https://www.polemicaparaiba.com.br/internacional/fortuna-bilionaria-20-familias-mais-ricas-do-mundo-reunem-r-143-trilhoes-confira-o-ranking",
+   "resumo": "As 20 famílias mais ricas do mundo têm um patrimônio conjunto de US$ 2,6 trilhões (R$ 14,3 trilhões), segundo levantamento da Bloomberg divulgado nesta segunda-feira (21). O ranking é liderado pela família Walton, dona do Walmart, com fortuna estimada em US$ 576,1 bilhões (cerca de R$ 3,17 trilhões). Em seguida…",
+   "fonte": "Polêmica Paraíba",
+   "fonteId": "polemicapb",
+   "dataPub": "2026-12-21",
+   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/Walart.avif",
+   "coletadoEm": "2026-12-21T19:41:23Z",
+   "tipo": "ensino",
+   "programas": [
+    "fomento",
+    "patrimonio"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "9e18f7b6226e",
+   "titulo": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
+   "url": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure",
+   "resumo": "AUDC and Quantum Chain have signed an MoU to explore post-quantum cryptography-based stablecoin infrastructure across Australia and New Zealand. The proposed initiative will assess native issuance of AUDD and NZDSC on Quantum Chain‘s blockchain, including security, transaction performance and institutional…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-23",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-22_19-16.png",
    "coletadoEm": "2026-12-23T17:04:25Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta"
+   ],
+   "escopo": "Global",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "99583092f27e",
+   "titulo": "TQI’s Top Quantum Research Stories of 2026",
+   "url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026",
+   "resumo": "Research is centered at the heart of the quantum industry. It’s not a complete exaggeration to suggest that the success of quantum companies is based — and will be based — on advances in science. But, this goes beyond that. Over the years, research stories have been among the most popular stories on The Quantum […]",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-24",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Quantum-optics-lab-in-teal-and-gold-1.png",
+   "coletadoEm": "2026-12-24T17:04:50Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta"
+   ],
+   "escopo": "Global",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "6c89e3949bf6",
+   "titulo": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+   "url": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it",
+   "resumo": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to connect with friends, family and work contacts wherever they…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-24",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/qy-xlcf9zs4.jpg",
+   "coletadoEm": "2026-12-24T17:04:50Z",
    "tipo": "quantica",
    "programas": [
     "ciquanta",
     "ensino"
    ],
    "escopo": "Global",
-   "pontos": 31,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "174e855fdb71",
-   "titulo": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
-   "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam",
-   "resumo": "Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be Vietnam’s first quantum computer with more than 100 qubits and Pasqal’s first…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-21",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Vietnam-1.png",
-   "coletadoEm": "2026-12-21T19:41:47Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta"
-   ],
-   "escopo": "Global",
    "pontos": 30,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "0055201b1470",
-   "titulo": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
-   "url": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography",
-   "resumo": "Guest Post By Hassan Faizan, X-Labs Senior Security Researcher. For the past few years, there has been growing concern about the impact of quantum computing on modern cryptography. Governments, security researchers and technology companies are already working toward adopting post-quantum cryptography (PQC) to protect…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-21",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-21_14-14.png",
-   "coletadoEm": "2026-12-21T19:41:47Z",
-   "tipo": "quantica",
+   "id": "37787e4c99e8",
+   "titulo": "Pesquisadores da UFPB desenvolvem iogurte grego com leite caprino e extrato de inhame",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRjFnN0toanQ0X3BqMVJyZ29ZM3o3QklQYk9rdGYwWTFrblFqOGpWYzNvWEYyN1JzX2xhdTZpWDlSS0ZzOTc4NlVLYWg3NkdZaGFienFRaHU4NmdoWUhQenVKNVNXbVlKSkFwWUhjR3RxbHA5dk5NZkU1Qy05bDhGVExNRXNWMEdPNGFqZ0RxcjkzUjVqSGhqYV8tTnhfXzdjWGRNTVE1dExjazFlREZ6WXRaYm9DUjVaTFYwazQtNTNLV2ZiUUE0LTh3?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-22",
+   "imagem": "",
+   "coletadoEm": "2026-12-22T17:25:27Z",
+   "tipo": "ensino",
    "programas": [
-    "ciquanta"
+    "ensino"
    ],
-   "escopo": "Global",
-   "pontos": 30,
+   "escopo": "Paraíba",
+   "pontos": 29,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "c6bd52b79b66",
-   "titulo": "Canada Announces Proposed $200M CAD ($139.2M USD) Phase 2 of the Canadian Quantum Champions Program",
-   "url": "https://quantumcomputingreport.com/canada-announces-proposed-200m-cad-139-2m-usd-phase-2-of-the-canadian-quantum-champions-program",
-   "resumo": "Canada has proposed a $200 million CAD Phase 2 for the Canadian Quantum Champions Program to scale domestic quantum computing hardware companies toward fault-tolerant systems. Operating under the Defence Industrial Strategy, eligibility is restricted to Phase 1 recipients who meet independent technical milestones. The…",
+   "id": "5885bbb3825b",
+   "titulo": "Finland’s SQLab Receives €9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin",
+   "url": "https://quantumcomputingreport.com/finlands-sqlab-receives-e9-million-9-6-million-usd-to-develop-3d-packaged-autonomous-qpu-operating-at-10-millikelvin",
+   "resumo": "Finland’s SQLab has received €9 million to develop a 3D-packaged autonomous quantum processing unit operating at 10 millikelvin. Led by Aalto University, VTT, and the University of Oulu, the project aims to eliminate cryogenic bottlenecks and scale superconducting quantum computers. Source",
    "fonte": "Quantum Computing Report",
    "fonteId": "qcreport",
    "dataPub": "2026-12-21",
@@ -225,224 +181,254 @@
    "tipo": "quantica",
    "programas": [
     "ciquanta",
-    "fomento"
-   ],
-   "escopo": "Global",
-   "pontos": 30,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "1ce3539a7382",
-   "titulo": "Ofício Circular nº 54/2026-DAV/CAPES Brasília, 22 de dezembro de 2026. Aos(Às) Senhores(as) PRÓ-REITORES(AS) DE PÓS-GRADUA",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeDZmamhsOHk0Y2xYWXYtUjRUTHo5Y3lLcjI0OXotbHpTNlF5Rm56VEo5bVFOcU51d09kTmx0N2xqRnBINnJNSG1hdDQyTEhXcVBaOGdINWw1NUR0RGJlNVZBYnZWbXZRSUNuU1RqNlZ1ejB3WGI0SnM1enFnYTFqQVNScEZsMEk4a3VwSUpHam9FTWJUbVZkV1o4TEVlTi1fVE1hTXNGeWJfS2tlekZZdmNwQlpibEJDalljQUFxQ0lqX2hmYkg2cmRZN0JDZ3BrSDFIb1FmcS1EbS1fa09nYg?oc=5",
-   "resumo": "",
-   "fonte": "CAPES",
-   "fonteId": "capes",
-   "dataPub": "2026-12-22",
-   "imagem": "",
-   "coletadoEm": "2026-12-24T17:04:30Z",
-   "tipo": "ensino",
-   "programas": [
+    "fomento",
     "ensino"
    ],
-   "escopo": "Nacional",
-   "pontos": 28,
+   "escopo": "Global",
+   "pontos": 29,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "5e5f9aa54959",
-   "titulo": "Befit fecha parceria global com o Wellhub e leva treino de força com IA a 19 países",
-   "url": "https://startupi.com.br/befit-chega-ao-wellhub-treino-de-forca-com-ia",
-   "resumo": "Startupi Befit fecha parceria global com o Wellhub e leva treino de força com IA a 19 países Com mais de 4 milhões de downloads e 130 mil assinantes ativos em menos de dois anos, aplicativo brasileiro integra rede de bem-estar corporativo que reúne mais de 6 milhões de usuários antes do pico de treinos de janeiro O…",
-   "fonte": "Startupi",
-   "fonteId": "startupi",
-   "dataPub": "2026-12-22",
-   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/unnamed.png",
-   "coletadoEm": "2026-12-22T17:25:49Z",
-   "tipo": "inovacao",
+   "id": "69abf95f689e",
+   "titulo": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
+   "url": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
+   "resumo": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012.",
+   "fonte": "Phys.org Quantum",
+   "fonteId": "physorg-quantum",
+   "dataPub": "2026-12-23",
+   "imagem": "https://scx1.b-cdn.net/csz/news/tmb/2026/detector-that-misses-a.jpg",
+   "coletadoEm": "2026-12-23T17:04:48Z",
+   "tipo": "quantica",
    "programas": [
-    "secretaria2030",
-    "inovacao",
-    "fomento"
+    "ciquanta",
+    "ensino"
+   ],
+   "escopo": "Global",
+   "pontos": 28,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "9af6e9e73aa4",
+   "titulo": "ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ0MyeVY1ZEU5eUtPS3RaTG9PTm8xbHFvVDJxQklKVzdyc1FOWHJZN1hodWNIWlllM2F3Y196T2l3SGo0WlFMQU40eVAybGp4MEZhOE8xNUpVdVhNQUEtWEpzUnd0UE5BOUVtc045SkhPZnVBeUMybFppUUU4NHdWTjk2ajd5eW1za3hoZUhENlIwVndwLXJMald4bEZhb045Q1dnbURQRTViMi00Y3JBVHd4amx4cEZYTW51SmJyX2Y0d1pBUThxNVAtdEZiOGpzbFRQNlpRd0tNUHNCU3JheXk4U1h3VTZuOWJyQXg2WQ?oc=5",
+   "resumo": "",
+   "fonte": "ANPD",
+   "fonteId": "anpd",
+   "dataPub": "2026-12-23",
+   "imagem": "",
+   "coletadoEm": "2026-12-25T17:06:26Z",
+   "tipo": "seguranca",
+   "programas": [
+    "seguranca",
+    "secretaria2030"
    ],
    "escopo": "Nacional",
+   "pontos": 27,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "2eef12a7e082",
+   "titulo": "Curiosidades do Natal: da origem da data aos R$ 103,7 bilhões do varejo",
+   "url": "https://paraibabusiness.com.br/curiosidades-do-natal-da-origem-da-data-aos-r-1037-bilhoes-do-varejo",
+   "resumo": "O Natal desta sexta-feira (25) carrega séculos de história e movimenta uma das maiores temporadas do comércio brasileiro: a CNC (Confederação Nacional do Comércio de Bens, Serviços e Turismo) projeta R$ 103,7 bilhões em vendas relacionadas à data em 2026, alta real de 0,4% sobre o ano anterior. Entre a origem do 25 de…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-25",
+   "imagem": "",
+   "coletadoEm": "2026-12-25T17:06:17Z",
+   "tipo": "evento",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
    "pontos": 27,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "2b158df42b44",
-   "titulo": "Renner testa espelho com IA que simula roupas e mira filas de Natal",
-   "url": "https://paraibabusiness.com.br/renner-testa-espelho-com-ia-que-simula-roupas-e-mira-filas-de-natal",
-   "resumo": "A Lojas Renner testa, de segunda-feira (21) a quarta-feira (23) de dezembro, o Espelho Digital, equipamento com inteligência artificial que simula o caimento das roupas no corpo do cliente sem que ele entre no provador. O aparelho, instalado na loja do Shopping Eldorado, em São Paulo, tem 1,95 metro de altura e tela…",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-23",
+   "id": "1f841c4c0f75",
+   "titulo": "5G chega a 29 municípios na Paraíba e 4G amplia conexão em 142 localidades do interior do estado",
+   "url": "https://folhapatoense.com/2026/12/25/5g-chega-a-29-municipios-na-paraiba-e-4g-amplia-conexao-em-142-localidades-do-interior-do-estado",
+   "resumo": "Tecnologia de quinta geração já está presente em 13,0% das cidades paraibanas e beneficia 2.617.446 pessoas; expansão do 4G amplia o acesso à internet em regiões afastadas dos grandes centros",
+   "fonte": "Folha Patoense",
+   "fonteId": "folhapatoense",
+   "dataPub": "2026-12-25",
    "imagem": "",
-   "coletadoEm": "2026-12-23T17:55:39Z",
-   "tipo": "ia-gov",
+   "coletadoEm": "2026-12-25T17:06:18Z",
+   "tipo": "inclusao",
+   "programas": [
+    "inclusao",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 27,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "401cdd1954de",
+   "titulo": "Museu da Memória e Diversidade Sexual do Cariri",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb1Y5eXpVMXlPTWtUYlRNVGNMd0tFaExjSU0xRUhSTkdfcThJSC1GeWtyLVh1dXNha2hVaW0xdWR5dHRGbmgwWlFyNnJJMHhReGlpMkVuZ1ZKa2NHYmkzRDdZdEkyRUd3bHVNMHFTOFhxYzlNNk9HUVhMUGpLNi1lVXgyTF9lQUdvSU5qc0ZCTQ?oc=5",
+   "resumo": "",
+   "fonte": "Ibram",
+   "fonteId": "ibram",
+   "dataPub": "2026-12-21",
+   "imagem": "",
+   "coletadoEm": "2026-12-25T17:06:35Z",
+   "tipo": "patrimonio",
+   "programas": [
+    "patrimonio"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 27,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "63e477a9b6d4",
+   "titulo": "Granto Seguros conquista 1º lugar na categoria Insurtech do Ranking 100 Open Startups 2026",
+   "url": "https://startupi.com.br/granto-seguros-1-lugar-ranking-100-open-startups-insurtech",
+   "resumo": "Startupi Granto Seguros conquista 1º lugar na categoria Insurtech do Ranking 100 Open Startups 2026 Insurtech de Uberaba (MG) reduz tempo de emissão de Seguro Garantia de 73 para 19 minutos com agente de IA e integra operação diretamente à plataforma de licitações Effecti O post Granto Seguros conquista 1º lugar na…",
+   "fonte": "Startupi",
+   "fonteId": "startupi",
+   "dataPub": "2026-12-22",
+   "imagem": "https://startupi.com.br/wp-content/uploads/2022/12/4C634190-B0EC-406D-8CC8-D2DA54A7C2CA.png",
+   "coletadoEm": "2026-12-22T17:25:49Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "secretaria2030"
+   ],
+   "escopo": "Nacional",
+   "pontos": 26,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "0d5ea2dd1d60",
+   "titulo": "Conectividade industrial: quando usar fibra, Wi-Fi, 5G ou satélites LEO?",
+   "url": "https://startupi.com.br/conectividade-industrial-quando-usar-fibra-wi-fi-5g-ou-satelites-leo",
+   "resumo": "Startupi Conectividade industrial: quando usar fibra, Wi-Fi, 5G ou satélites LEO? Por Andreia Rosa, Especialista de Produtos e Vendas da Deutsche Telekom Global Business Solutions Brasil O post Conectividade industrial: quando usar fibra, Wi-Fi, 5G ou satélites LEO? aparece primeiro em Startupi e foi escrito por…",
+   "fonte": "Startupi",
+   "fonteId": "startupi",
+   "dataPub": "2026-12-22",
+   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/Andreia-Rosa-Deutsche-Telekom-horizontal-4-.jpg",
+   "coletadoEm": "2026-12-22T17:25:49Z",
+   "tipo": "inclusao",
+   "programas": [
+    "inovacao",
+    "astronomia",
+    "inclusao"
+   ],
+   "escopo": "Nacional",
+   "pontos": 26,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "3245d23fd6fb",
+   "titulo": "Museu Goeldi altera horários de visitação no fim do ano — Ministério da Ciência, Tecnologia e Inovação",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1BJSzRSM28ybmUxaTJFd2J3bUFkZDNiT0g5cWJiWEwxTjgwNlgxS1pYZy1iVE5id242NkRSNExISlZjUlp5SFl3aW5yWE9BVU9sbFA4bkU2VV9nWGFZeTJTWnQtNU1UektvamhwVDhwTWp4X3U3UDlBNExGV05naG1nV3FMTXAySFFfSmRUc1pINDRqdzZqVXhoZ2hzTjNyR2RQd01nR0tyQS1BM1dDUENiVVNDaEFGUmdv?oc=5",
+   "resumo": "",
+   "fonte": "MCTI",
+   "fonteId": "mcti",
+   "dataPub": "2026-12-22",
+   "imagem": "",
+   "coletadoEm": "2026-12-23T17:03:53Z",
+   "tipo": "patrimonio",
+   "programas": [
+    "inovacao",
+    "patrimonio"
+   ],
+   "escopo": "Nacional",
+   "pontos": 26,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "b553451101ff",
+   "titulo": "MERCADO-FINANCEIRO: Dólar abre em alta nesta segunda (21), a R$ 5,68",
+   "url": "https://portalcorreio.com.br/mercado-financeiro-dolar-abre-em-alta-nesta-segunda-21-a-r-568",
+   "resumo": "O dólar abriu em alta no pregão desta segunda-feira (21). Às 9h23, a moeda americana subia 0,33% ante o real, cotada a R$ 5,6767, segundo a plataforma CMA. Por conta da proximidade do Natal, a liquidez da sessão é reduzida. Agentes operam com expectativas pela divulgação de novos dados de inflação nos Estados Unidos…",
+   "fonte": "Portal Correio",
+   "fonteId": "portalcorreio",
+   "dataPub": "2026-12-21",
+   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2026/08/63e3238c8a182ef30108c2d843451d67.jpg",
+   "coletadoEm": "2026-12-21T19:41:24Z",
+   "tipo": "evento",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 26,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "107115cf4af9",
+   "titulo": "Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro",
+   "url": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro",
+   "resumo": "Bruno Spada / Câmara dos Deputados Hugo Motta preside a sessão do Plenário desta segunda-feira (21) O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), informou na abertura da sessão do Plenário desta segunda-feira (21) que a votação do projeto de Lei Geral da Inteligência Artificial, que estava…",
+   "fonte": "Agência Câmara",
+   "fonteId": "agenciacamara",
+   "dataPub": "2026-12-21",
+   "imagem": "https://www.camara.leg.br/midias/image/2026/12/img20261221134727200-2-768x473.jpg",
+   "coletadoEm": "2026-12-21T19:42:03Z",
+   "tipo": "norma",
    "programas": [
     "secretaria2030"
    ],
    "escopo": "Paraíba",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "b65fbf2bb1de",
-   "titulo": "Renewing momentum for World Heritage conservation in Papua New Guinea",
-   "url": "https://whc.unesco.org/en/news/2949",
-   "resumo": "With more than 800 languages, rich biodiversity and living cultural traditions closely connected to its landscapes, Papua New Guinea is home to a diverse cultural and natural heritage. Since joining the World Heritage Convention in 1997, Papua New Guinea has reached several important milestones: the national World…",
-   "fonte": "UNESCO Patrimônio Mundial",
-   "fonteId": "unesco-whc",
-   "dataPub": "2026-12-23",
-   "imagem": "",
-   "coletadoEm": "2026-12-24T17:05:22Z",
-   "tipo": "patrimonio",
-   "programas": [
-    "patrimonio",
-    "ensino"
-   ],
-   "escopo": "Global",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "ad80ddbd4252",
-   "titulo": "ANPD publica edital do 1º concurso público de sua história, com 50 vagas para especialistas",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGlKSDFGdzNHaG9CWnRFUXBIUVBIcTJqc0dwVEVBNXFwcmFsb3hibG9XZ2hPYTFTR2tlYlRmQjVYV2Nja2QyT09lZ2pVRkE0MVU3VGN3eFVfWVNMaGI2WlVmQjdieklRTEE0TWVWUnZRZVVFdEhzNk52VldxRWdJbEsyNFdOOW5aTENjOGJ0MFFYTEhWYWpZcXRZa2tPY1RHazV2Qk9QRG1GOGpjcVpqX1diSzlZMkt4RTBVS2luTkJ0by1yOG1tekphcnlQVnNINEVnSA?oc=5",
-   "resumo": "",
-   "fonte": "ANPD",
-   "fonteId": "anpd",
-   "dataPub": "2026-12-21",
-   "imagem": "",
-   "coletadoEm": "2026-12-21T19:41:30Z",
-   "tipo": "seguranca",
-   "programas": [
-    "seguranca",
-    "fomento"
-   ],
-   "escopo": "Nacional",
    "pontos": 26,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "89c7eaf1aedf",
-   "titulo": "FNDCT: o investimento que volta como emprego, renda e tecnologia — Ministério da Ciência, Tecnologia e Inovação",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTThGazZGVFQyQlVGQ3VLd3Z1WWtNbUVRUHZZazNBci1XU3VVVkhTVkFsZkxfbFNPQWtLYVEyeDNxNWdlanh5a2ZHdWRzLU52V1JpWVJrdWo4VGNnU2puamJNUUFxV191OWpnSmpGSjhwazJyZUJCUkc5Qkhyb3JmVml6dnp5Ry03ZWFhNjkxMER4dHViVTczWU16SC1Lcy1ralBDVVczRHhDWUk3eHVZMUFDeWF5NTc4c3J2T3MxeTFQc2ht?oc=5",
-   "resumo": "",
-   "fonte": "MCTI",
-   "fonteId": "mcti",
-   "dataPub": "2026-12-21",
-   "imagem": "",
-   "coletadoEm": "2026-12-21T19:41:34Z",
-   "tipo": "inovacao",
+   "id": "1b43d0667e64",
+   "titulo": "Polícia Federal cumpre mandados em endereços ligados a Flávio Bolsonaro e advogado Willer Tomaz",
+   "url": "https://poderparaiba.com.br/policia-federal-cumpre-mandados-em-enderecos-ligados-a-flavio-bolsonaro-e-advogado-willer-tomaz",
+   "resumo": "Em operação deflagrada na manhã desta terça-feira (22), a Polícia Federal (PF) cumpriu mandados de busca e apreensão em endereços vinculados ao senador Flávio Bolsonaro (PL-RJ) e ao advogado Willer Tomaz. As medidas cautelares foram determinadas pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF).…",
+   "fonte": "Poder Paraíba",
+   "fonteId": "poderparaiba",
+   "dataPub": "2026-12-22",
+   "imagem": "https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png",
+   "coletadoEm": "2026-12-22T17:25:57Z",
+   "tipo": "evento",
    "programas": [
-    "fomento",
-    "inovacao"
-   ],
-   "escopo": "Nacional",
-   "pontos": 26,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "0f1edb60db49",
-   "titulo": "Inovação e possibilidades de crescimento",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmxPbjdHbTIwUUx5Y21nVDlrekt6MGt6b1F2M3EzTGQzUDhXVmdwU0hfS3hiZDNUenRKeVJBSHZlZU5vTmZqR1Y2aDEzeHZXS0R2Q01JSlpJeG4zdlZINTFMM25WZXQ2cm04VDc1WENUdkJSSzJvdUJfNWlNUGE5ZFBpVGFxUWo2UzZnR3g5RQ?oc=5",
-   "resumo": "",
-   "fonte": "Sebrae Paraíba",
-   "fonteId": "sebrae-pb",
-   "dataPub": "2026-12-20",
-   "imagem": "",
-   "coletadoEm": "2026-12-21T19:41:21Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao"
+    "transversal"
    ],
    "escopo": "Paraíba",
    "pontos": 26,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "7b4b5fcdece2",
-   "titulo": "Turistas estrangeiros gastam R$ 55,5 bilhões no Brasil até novembro, recorde da série",
-   "url": "https://paraibabusiness.com.br/turistas-estrangeiros-gastam-r-555-bilhoes-no-brasil-ate-novembro-recorde-da-serie",
-   "resumo": "Turistas estrangeiros deixaram R$ 55,5 bilhões (US$ 10,1 bilhões) no Brasil de janeiro a novembro de 2026, o maior valor da série histórica para o período, segundo o Ministério do Turismo, com base em dados do Banco Central. O resultado representa alta de 7,8% sobre os R$ 51,7 bilhões (US$ 9,4 bilhões) dos 11…",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-21",
-   "imagem": "",
-   "coletadoEm": "2026-12-21T19:41:22Z",
-   "tipo": "norma",
-   "programas": [
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 26,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "7dc29031e430",
-   "titulo": "Mísseis, drones e armas nucleares: como a Coreia do Norte expandiu arsenal em 2026",
-   "url": "https://portalcorreio.com.br/misseis-drones-e-armas-nucleares-como-a-coreia-do-norte-expandiu-arsenal-em-2026",
-   "resumo": "A Coreia do Norte intensificou, ao longo de 2026, os esforços para ampliar seu poderio militar. O regime de Kim Jong-un anunciou planos para aumentar a capacidade nuclear, realizou testes com novos sistemas de mísseis, apresentou drones de ataque e investiu em tecnologias de inteligência artificial. As iniciativas…",
-   "fonte": "Portal Correio",
-   "fonteId": "portalcorreio",
-   "dataPub": "2026-12-21",
-   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2026/12/fb1eaf2bd9f2a7013602be235c305e7a.avif",
-   "coletadoEm": "2026-12-21T19:41:24Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030",
-    "internacional"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 26,
-   "urgente": false,
+   "urgente": true,
    "relevancia": "radar",
    "origem": "auto"
   }
  ],
  "doe": {},
- "secom": [
-  {
-   "titulo": "Fapesq divulga resultado final de 15 eventos científicos",
-   "portal": "Paraíba Já",
-   "url": "https://paraibaja.com.br/eventos-cientificos-paraiba-fapesq",
-   "dataPub": "2026-12-24",
-   "programas": [
-    "fomento",
-    "inovacao"
-   ],
-   "resumo": ""
-  }
- ],
+ "secom": [],
  "propostas": [],
  "doeAuto": {
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "lido": false,
   "obs": "Nenhuma edição do Diário Oficial publicada para esta data até o momento da coleta.",
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-24T14:50:05-03:00",
+ "geradoEm": "2026-12-25T14:08:25-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -457,7 +443,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 8,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -466,7 +452,7 @@
    "id": "agenciabori",
    "nome": "Agência Bori",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "https://abori.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -502,7 +488,7 @@
    "id": "aeb",
    "nome": "Agência Espacial Brasileira",
    "ok": true,
-   "itens": 2,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -511,7 +497,7 @@
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": true,
-   "itens": 6,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -538,7 +524,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 17,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -547,7 +533,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 10,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -583,16 +569,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 29,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "worldbank-digital",
-   "nome": "Banco Mundial Digital",
-   "ok": true,
-   "itens": 1,
+   "itens": 23,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -619,7 +596,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 23,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -655,7 +632,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 11,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -673,16 +650,16 @@
    "id": "ec-digital",
    "nome": "Comissão Europeia Digital",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "obs": ""
   },
   {
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "https://confap.org.br/news/feed/",
    "via": "feed",
    "obs": ""
@@ -754,7 +731,7 @@
    "id": "fiepb",
    "nome": "FIEP",
    "ok": true,
-   "itens": 9,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -763,7 +740,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 22,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -781,7 +758,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 12,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -799,7 +776,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 12,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -808,7 +785,7 @@
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
-   "itens": 13,
+   "itens": 12,
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "via": "feed",
    "obs": ""
@@ -817,7 +794,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 37,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -862,7 +839,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 10,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -871,7 +848,7 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 40,
+   "itens": 35,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -925,7 +902,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 27,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -970,9 +947,9 @@
    "id": "nature",
    "nome": "Nature",
    "ok": true,
-   "itens": 40,
-   "feed": "https://www.nature.com/nature.rss",
-   "via": "feed",
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -1060,7 +1037,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 7,
+   "itens": 6,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1069,7 +1046,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 18,
+   "itens": 17,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1078,7 +1055,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 28,
+   "itens": 23,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1120,19 +1097,10 @@
    "obs": ""
   },
   {
-   "id": "pmjp",
-   "nome": "Prefeitura de João Pessoa",
-   "ok": true,
-   "itens": 6,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "quanta",
    "nome": "Quanta Magazine",
    "ok": true,
-   "itens": 5,
+   "itens": 4,
    "feed": "https://api.quantamagazine.org/feed/",
    "via": "feed",
    "obs": ""
@@ -1150,7 +1118,7 @@
    "id": "restofworld",
    "nome": "Rest of World",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "https://restofworld.org/feed/latest/",
    "via": "feed",
    "obs": ""
@@ -1195,7 +1163,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 33,
+   "itens": 20,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1258,7 +1226,7 @@
    "id": "theconversation-br",
    "nome": "The Conversation Brasil",
    "ok": true,
-   "itens": 38,
+   "itens": 34,
    "feed": "https://theconversation.com/br/articles.atom",
    "via": "feed",
    "obs": ""
@@ -1303,7 +1271,7 @@
    "id": "unesco",
    "nome": "UNESCO",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1346,6 +1314,14 @@
   {
    "id": "cas",
    "nome": "Academia Chinesa de Ciências",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "worldbank-digital",
+   "nome": "Banco Mundial Digital",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1440,6 +1416,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1481,14 +1465,14 @@
   }
  ],
  "curiosidade": {
-  "texto": "Em 1971, um astronauta soltou um martelo e uma pena na Lua. Chegaram ao chão juntos. Galileu teria adorado.",
-  "porque": "Sem ar para frear, todos os objetos caem com a mesma aceleração, não importa o peso.",
-  "tema": "gravidade",
-  "area": "Mecânica",
-  "formula": "g na Lua ≈ 1,62 m/s²"
+  "texto": "Einstein ganhou o Nobel não pela relatividade, mas por explicar o efeito fotoelétrico, a base das placas solares.",
+  "porque": "A luz chega em pacotinhos de energia, os fótons, capazes de arrancar elétrons de um material. É assim que a placa solar gera eletricidade.",
+  "tema": "luz",
+  "area": "Física quântica",
+  "formula": "E = h · f"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-24-1450.png",
- "link": "https://radar.secties.pb.gov.br/edicao/66/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 66\n_Quinta-feira, 24 de dezembro de 2026_\n\n*FAPESQ DIVULGA RESULTADO FINAL DE 15 EVENTOS CIENTÍFICOS*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. RESULTADO FINAL DO RECREDENCIAMENTO E DESCREDENCIAMENTO DOCENTE Edital nº 10/2026 – PPGE/UFPB – Biênio avaliativo 2025–2026 _(UFPB)_\n2. *Prazo:* Reta final para a pré-matrícula online de estudantes novatos da Rede Municipal de Campina Grande _(Paraíba Online)_\n3. IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation _(Quantum Computing Report)_\n\n> *Você sabia?* Em 1971, um astronauta soltou um martelo e uma pena na Lua. Chegaram ao chão juntos. Galileu teria adorado.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/66/"
+ "capa": "capa-2026-12-25-1408.png",
+ "link": "https://radar.secties.pb.gov.br/edicao/67/",
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 67\n_Sexta-feira, 25 de dezembro de 2026_\n\n*MENSAGEM DE FINAL DE ANO DA COORDENAÇÃO DO PPGE/UFPB — UNIVERSIDADE FEDERAL DA PARAÍBA*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Paraibano de 18 anos é aprovado em sete instituições de ensino superior _(Paraíba Online)_\n2. AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins _(The Quantum Insider)_\n3. Finland’s SQLab Receives €9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin _(Quantum Computing Report)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Pretifica UFPB reúne histórias de pessoas negras que contribuíram para a universidade e a sociedade\n*Brasil:* ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados\n*Mundo:* TQI’s Top Quantum Research Stories of 2026\n\n> *Você sabia?* Einstein ganhou o Nobel não pela relatividade, mas por explicar o efeito fotoelétrico, a base das placas solares.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/67/"
 }
