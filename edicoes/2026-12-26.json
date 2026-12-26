@@ -3,7 +3,7 @@
  "numero": 68,
  "modo": "automatico",
  "destaque": "Alunos da UFCG criam bengala inteligente para cegos e se destacam em prêmio nacional",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba. Também em destaque: EDITAL DE CHAMAMENTO PÚBLICO Nº 016/2025 PARA SELEÇÃO DE PROJETOS DE INTERVENÇÃO EM PATRIMÔNIO EDIFICADO E EDIFICAÇÕES; e Alunos da UFCG criam bengala inteligente para cegos e se destacam em prêmio nacional.",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 8 delas da Paraíba. Também em destaque: EDITAL DE CHAMAMENTO PÚBLICO Nº 016/2025 PARA SELEÇÃO DE PROJETOS DE INTERVENÇÃO EM PATRIMÔNIO EDIFICADO E EDIFICAÇÕES; e Alunos da UFCG criam bengala inteligente para cegos e se destacam em prêmio nacional.",
  "itens": [
   {
    "id": "ccf4b4034f70",
@@ -377,41 +377,43 @@
    "origem": "auto"
   },
   {
-   "id": "3ba788ded346",
-   "titulo": "Polícia Civil prende quatro suspeitos de integrar grupo criminoso que praticava roubos, na PB",
-   "url": "https://jornaldaparaiba.com.br/cotidiano/policia-civil-prende-quatro-suspeitos-de-integrar-grupo-criminoso-que-praticava-roubos-na-pb",
-   "resumo": "Foram cumpridos quatro mandados de prisão temporária. Divulgação/Polícia Civil Quatro pessoas foram presas na manhã desta terça-feira (22) durante uma operação da Polícia Civil da Paraíba contra um grupo criminoso suspeito de praticar roubos nos municípios de Ingá, Itatuba, Riachão do Bacamarte e em outras localidades…",
-   "fonte": "Jornal da Paraíba",
-   "fonteId": "jornaldaparaiba",
-   "dataPub": "2026-12-22",
-   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/policia-civil-prende-quatro-suspeitos-de-integrar-0022351300202612221114-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fpolicia-civil-prende-quatro-suspeitos-de-integrar-0022351300202612221114.jpg%3Fxid%3D1247275&amp;xid=1247275",
-   "coletadoEm": "2026-12-22T17:25:29Z",
-   "tipo": "evento",
+   "id": "5dc32ab89dfc",
+   "titulo": "Operadora de saúde economiza R$ 4 milhões após adotar plataforma com IA da Bio",
+   "url": "https://itforum.com.br/noticias/healthtech-bio-gera-economia-gestao-de-saude",
+   "resumo": "Uma operadora de saúde do interior de São Paulo registrou economia de R$ 4,07 milhões após adotar a plataforma de coordenação do cuidado da healthtech brasileira Bio, segundo estudo realizado pela própria empresa. A solução reúne informações clínicas dos pacientes e usa inteligência artificial (IA) para apoiar o…",
+   "fonte": "IT Forum",
+   "fonteId": "cio",
+   "dataPub": "2026-12-25",
+   "imagem": "https://db00ytxhy7e1q.cloudfront.net/2026/12/Retrato-sorridente-com-camiseta-Bio.png",
+   "coletadoEm": "2026-12-26T16:56:17Z",
+   "tipo": "ia-gov",
    "programas": [
-    "transversal"
+    "secretaria2030",
+    "fomento"
    ],
-   "escopo": "Paraíba",
-   "pontos": 25,
+   "escopo": "Nacional",
+   "pontos": 26,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "9bef5d355fa2",
-   "titulo": "Vendas de Natal devem crescer 0,4% acima da inflação, projeta a CNC",
-   "url": "https://paraibabusiness.com.br/vendas-de-natal-devem-crescer-04-acima-da-inflacao-projeta-a-cnc",
-   "resumo": "O comércio brasileiro deve movimentar R$ 103,7 bilhões nas vendas de Natal de 2026, alta real de 0,4% sobre o ano anterior, segundo projeção da Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) divulgada na quinta-feira (3). O avanço é o menor para a principal data do varejo em anos recentes e vem […]",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-22",
-   "imagem": "",
-   "coletadoEm": "2026-12-22T17:25:30Z",
-   "tipo": "evento",
+   "id": "40aeb8221bbe",
+   "titulo": "Cinco riscos de cibersegurança que devem entrar na agenda dos CISOs em 2027",
+   "url": "https://itforum.com.br/noticias/cinco-riscos-de-ciberseguranca-cisos",
+   "resumo": "A expansão da inteligência artificial (IA) nas organizações deve ampliar as responsabilidades dos líderes de segurança da informação (CISOs) em 2027. A capacidade de supervisionar sistemas autônomos, preservar a confiabilidade dos dados corporativos e garantir a continuidade das operações está entre os principais…",
+   "fonte": "IT Forum",
+   "fonteId": "cio",
+   "dataPub": "2026-12-24",
+   "imagem": "https://db00ytxhy7e1q.cloudfront.net/2026/08/inteligencia-preditiva-B2B.jpg",
+   "coletadoEm": "2026-12-26T16:56:17Z",
+   "tipo": "seguranca",
    "programas": [
-    "fomento"
+    "seguranca",
+    "secretaria2030"
    ],
-   "escopo": "Paraíba",
-   "pontos": 25,
+   "escopo": "Nacional",
+   "pontos": 26,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
@@ -427,7 +429,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-26T13:08:42-03:00",
+ "geradoEm": "2026-12-26T13:58:41-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -442,10 +444,10 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 3,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
+   "itens": 0,
+   "feed": "https://www.abc.org.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "agenciabori",
@@ -478,7 +480,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 29,
+   "itens": 31,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -535,15 +537,6 @@
    "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "anprotec",
-   "nome": "Anprotec",
-   "ok": true,
-   "itens": 11,
-   "feed": "https://anprotec.org.br/site/feed/",
-   "via": "feed",
    "obs": ""
   },
   {
@@ -784,7 +777,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 36,
+   "itens": 37,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -820,7 +813,7 @@
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": true,
-   "itens": 16,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -838,9 +831,9 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 33,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 32,
+   "feed": "https://itforum.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1090,7 +1083,7 @@
    "id": "pmjp",
    "nome": "Prefeitura de João Pessoa",
    "ok": true,
-   "itens": 6,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1153,7 +1146,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 23,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1252,7 +1245,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 29,
+   "itens": 31,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1279,9 +1272,9 @@
    "id": "wscom",
    "nome": "WSCOM",
    "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 10,
+   "feed": "https://www.wscom.com.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -1295,6 +1288,14 @@
   {
    "id": "cas",
    "nome": "Academia Chinesa de Ciências",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "anprotec",
+   "nome": "Anprotec",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1468,5 +1469,5 @@
   "area": "Física da matéria",
   "formula": "≈ 8 × 10²⁴ moléculas por copo"
  },
- "capa": "capa-2026-12-26-1308.png"
+ "capa": "capa-2026-12-26-1358.png"
 }
