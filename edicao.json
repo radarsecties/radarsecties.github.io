@@ -172,6 +172,27 @@
    "origem": "auto"
   },
   {
+   "id": "c7b7a2425f96",
+   "titulo": "ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPanQzZkR0bzNHZkpFMTFIUzFJZ05QcmpNcHdrbW04R1YwdFFSdHRFZG9UOTZEM191eDNOWHllcWpEaWxzeDFOdjlGWmN4M3VzcG9kaTg3LTAzQnl4MkJvdXVQd0MtNFNYSzJpcjExWUl0eGNhRW9vVF9GZWtmNFlHQ0tJWG5LRkx5aUJIMGNSa2lkNXNCVS1BUlFOU2t5SWctZGNILVkySTFQV1hMWGlHRU9sZmRxRWQzZGlTY1FPTkloaGtEVjFobm1WcVY0dUpKdW9kbA?oc=5",
+   "resumo": "",
+   "fonte": "ANPD",
+   "fonteId": "anpd",
+   "dataPub": "2026-12-23",
+   "imagem": "",
+   "coletadoEm": "2026-12-27T17:25:01Z",
+   "tipo": "seguranca",
+   "programas": [
+    "seguranca",
+    "secretaria2030"
+   ],
+   "escopo": "Nacional",
+   "pontos": 27,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
    "id": "f76733f06d71",
    "titulo": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027",
    "url": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027",
@@ -209,7 +230,7 @@
    "escopo": "Nacional",
    "pontos": 26,
    "urgente": false,
-   "relevancia": "alta",
+   "relevancia": "media",
    "origem": "auto"
   },
   {
@@ -315,7 +336,7 @@
    "escopo": "Nacional",
    "pontos": 25,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -400,27 +421,6 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "ca75fd928dfa",
-   "titulo": "IA identifica teste nuclear da China em foto de 1968 da missão Apollo 8",
-   "url": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/ia-identifica-teste-nuclear-da-china-em-foto-de-1968-da-missao-apollo-8",
-   "resumo": "Pesquisador usou o modelo de IA Opus 5.6, da Anthropic, para identificar um teste nuclear chinês em fotografias feitas pela missão Apollo 8 em 1968 O post IA identifica teste nuclear da China em foto de 1968 da missão Apollo 8 apareceu primeiro em Olhar Digital .",
-   "fonte": "Olhar Digital",
-   "fonteId": "olhardigital",
-   "dataPub": "2026-12-24",
-   "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/nasa-apollo-8-terra-1024x640.jpg",
-   "coletadoEm": "2026-12-24T17:05:09Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030",
-    "internacional"
-   ],
-   "escopo": "Nacional",
-   "pontos": 24,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
@@ -433,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-27T13:52:38-03:00",
+ "geradoEm": "2026-12-27T14:26:59-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -484,7 +484,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 24,
+   "itens": 30,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -538,7 +538,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 7,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -556,7 +556,7 @@
    "id": "apolitical",
    "nome": "Apolitical",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -574,7 +574,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 20,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -637,10 +637,19 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 8,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
+  },
+  {
+   "id": "codata",
+   "nome": "CODATA",
+   "ok": true,
+   "itens": 0,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "ec-digital",
@@ -682,7 +691,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 21,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -691,7 +700,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 5,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -727,7 +736,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -745,10 +754,10 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 0,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
-   "obs": "Respondeu, mas sem notícias recentes"
+   "obs": ""
   },
   {
    "id": "govtech",
@@ -763,7 +772,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 6,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -782,6 +791,15 @@
    "nome": "IFPB",
    "ok": true,
    "itens": 31,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "insa",
+   "nome": "INSA",
+   "ok": true,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -826,7 +844,7 @@
    "id": "cio",
    "nome": "IT Forum",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -925,7 +943,7 @@
    "id": "nature",
    "nome": "Nature",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1249,7 +1267,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 24,
+   "itens": 30,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1330,14 +1348,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "codata",
-   "nome": "CODATA",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "europeana",
    "nome": "Europeana",
    "ok": false,
@@ -1388,14 +1398,6 @@
   {
    "id": "ifsertaopb",
    "nome": "IF Sertão Paraibano",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "insa",
-   "nome": "INSA",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1474,7 +1476,7 @@
   "formula": "384.000 km ÷ c ≈ 1,3 s"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-27-1352.png",
+ "capa": "capa-2026-12-27-1426.png",
  "link": "https://radar.secties.pb.gov.br/edicao/69/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 69\n_Domingo, 27 de dezembro de 2026_\n\n*EDITAL-NO-60-2026-CONFIRMACAO-DE-MATRICULA-RESULTADO-FINAL-CAMPUS-MONTEIRO-RETIFICADO.PDF*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 7 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. 🌏OPORTUNIDADE DE BOLSAS DE ESTUDO NA CHINA | PROGRAMA UNESCO/CHINA 2027–2028 _(UFPB)_\n2. Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure _(Quantum Computing Report)_\n3. Alunos da UFCG criam bengala inteligente para cegos e conquistam destaque em prêmio nacional _(Poder Paraíba)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* UEPB abre inscrições nesta quarta (23) para seleção com 20 vagas para técnicos-administrativos\n*Brasil:* MINISTÉRIO DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO FINANCIADORA DE ESTUDOS E PROJETOS - FINEP ATO EXTRATO DE TERMO ADITIVO Espéci\n*Mundo:* USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration\n\n> *Você sabia?* A luz leva 1,3 segundo para ir da Terra à Lua. Uma chamada de vídeo com a Lua teria quase 3 segundos de atraso na resposta.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/69/"
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 69\n_Domingo, 27 de dezembro de 2026_\n\n*EDITAL-NO-60-2026-CONFIRMACAO-DE-MATRICULA-RESULTADO-FINAL-CAMPUS-MONTEIRO-RETIFICADO.PDF*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 7 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. 🌏OPORTUNIDADE DE BOLSAS DE ESTUDO NA CHINA | PROGRAMA UNESCO/CHINA 2027–2028 _(UFPB)_\n2. Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure _(Quantum Computing Report)_\n3. Alunos da UFCG criam bengala inteligente para cegos e conquistam destaque em prêmio nacional _(Poder Paraíba)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* UEPB abre inscrições nesta quarta (23) para seleção com 20 vagas para técnicos-administrativos\n*Brasil:* ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados\n*Mundo:* USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration\n\n> *Você sabia?* A luz leva 1,3 segundo para ir da Terra à Lua. Uma chamada de vídeo com a Lua teria quase 3 segundos de atraso na resposta.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/69/"
 }
