@@ -3,7 +3,7 @@
  "numero": 70,
  "modo": "automatico",
  "destaque": "Brasal usa IA e recupera quase R$ 2 milhões em vendas em um mês",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 13 delas da Paraíba. Também em destaque: EDITAL DE CHAMAMENTO PÚBLICO Nº 016/2025 PARA SELEÇÃO DE PROJETOS DE INTERVENÇÃO EM PATRIMÔNIO EDIFICADO E EDIFICAÇÕES; e UFPB abre seleção para mestrado em Neurociência Cognitiva e Comportamento com 26 vagas.",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba. Também em destaque: EDITAL DE CHAMAMENTO PÚBLICO Nº 016/2025 PARA SELEÇÃO DE PROJETOS DE INTERVENÇÃO EM PATRIMÔNIO EDIFICADO E EDIFICAÇÕES; e UFPB abre seleção para mestrado em Neurociência Cognitiva e Comportamento com 26 vagas.",
  "itens": [
   {
    "id": "85943707cad4",
@@ -128,6 +128,47 @@
    "pontos": 31,
    "urgente": false,
    "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "81096efc8956",
+   "titulo": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
+   "url": "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem",
+   "resumo": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the objective of providing commercial-grade infrastructure to close existing deployment…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-28",
+   "imagem": "",
+   "coletadoEm": "2026-12-28T21:36:15Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 31,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "d090c1a6c78e",
+   "titulo": "SECTIES lança nova Temporada 2027 da plataforma AruandaPlay com cinco novos filmes paraibanos",
+   "url": "https://www.polemicaparaiba.com.br/entretenimento/secties-lanca-nova-temporada-2027-da-plataforma-aruandaplay-com-cinco-novos-filmes-paraibanos",
+   "resumo": "Plataforma de streaming estreia dois longas e três curtas-metragens paraibanos com acesso gratuito ao cinema produzido na Paraíba O post SECTIES lança nova Temporada 2027 da plataforma AruandaPlay com cinco novos filmes paraibanos apareceu primeiro em Polêmica Paraíba .",
+   "fonte": "Polêmica Paraíba",
+   "fonteId": "polemicapb",
+   "dataPub": "2026-12-28",
+   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/WhatsApp-Image-2026-12-28-at-17.40.38.jpeg",
+   "coletadoEm": "2026-12-28T21:35:41Z",
+   "tipo": "oficial",
+   "programas": [
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 31,
+   "urgente": false,
+   "relevancia": "media",
    "origem": "auto"
   },
   {
@@ -293,7 +334,7 @@
    "escopo": "Nacional",
    "pontos": 25,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -313,7 +354,7 @@
    "escopo": "Paraíba",
    "pontos": 25,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -375,50 +416,21 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "b32b11c6861e",
-   "titulo": "edital-107-2026-dde-cc.pdf",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWW1ZSE5ibUZPZlZXQU1yd0Q3VXpPRTJna3dhV1duRVE2TUhZWGJrblI5bWlyMEFXUHg2Q2dnbkRtbERsQTN4WE5hVWdBSXBvbzZsTXo2UDFJNERLa2ZJRW81bXZfQ1pzc0U1OUFrel9VMEoyU2NZdWJYVmFJc28wTmR6djg5UUZVMXNBN2VSa2tnUGZZZ1B1ekNKT3BLbExvbmpnX1AtWFpsMEJWLXdiQ3NWaGlpY3BHakE?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-24",
-   "imagem": "",
-   "coletadoEm": "2026-12-24T17:04:26Z",
-   "tipo": "edital",
-   "programas": [
-    "fomento"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 24,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "b5f5d0aebee7",
-   "titulo": "Natal na Paraíba: veja lista de programações gratuitas no feriadão",
-   "url": "https://jornaldaparaiba.com.br/qualaboa/natal-na-paraiba-veja-lista-de-programacoes-gratuitas-no-feriadao",
-   "resumo": "Foto: Igor do Ó/Divulgação. Foto: Igor do Ó/Divulgação A Paraíba terá uma programação especial e gratuita de Natal em vários municípios durante o feriadão, entre quinta-feira (24) e domingo (27). As atividades incluem shows e celebrações religiosas em homenagem à data.Entre os destaques da programação estão a…",
-   "fonte": "Jornal da Paraíba",
-   "fonteId": "jornaldaparaiba",
-   "dataPub": "2026-12-24",
-   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/170000/500x0/Boemio-Raiz-Samya-Maia-e-Fogo-na-Roupa-em-Galante0017300000202405240913-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F170000%2FBoemio-Raiz-Samya-Maia-e-Fogo-na-Roupa-em-Galante0017300000202405240913.jpg%3Fxid%3D1247554&amp;xid=1247554",
-   "coletadoEm": "2026-12-24T17:04:26Z",
-   "tipo": "evento",
-   "programas": [
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 24,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
- "secom": [],
+ "secom": [
+  {
+   "titulo": "SECTIES lança nova Temporada 2027 da plataforma AruandaPlay com cinco novos filmes paraibanos",
+   "portal": "Polêmica Paraíba",
+   "url": "https://www.polemicaparaiba.com.br/entretenimento/secties-lanca-nova-temporada-2027-da-plataforma-aruandaplay-com-cinco-novos-filmes-paraibanos",
+   "dataPub": "2026-12-28",
+   "programas": [
+    "transversal"
+   ],
+   "resumo": ""
+  }
+ ],
  "propostas": [],
  "doeAuto": {
   "data": "2026-12-28",
@@ -427,7 +439,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-28T17:40:33-03:00",
+ "geradoEm": "2026-12-28T18:37:57-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -478,7 +490,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 20,
+   "itens": 19,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -523,7 +535,7 @@
    "id": "anatel",
    "nome": "Anatel",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -547,21 +559,21 @@
    "obs": ""
   },
   {
+   "id": "apolitical",
+   "nome": "Apolitical",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "alpb",
    "nome": "Assembleia Legislativa da Paraíba",
    "ok": true,
    "itens": 1,
    "feed": "https://www.al.pb.leg.br/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "baguete",
-   "nome": "Baguete",
-   "ok": true,
-   "itens": 16,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -586,7 +598,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 12,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -622,7 +634,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -667,7 +679,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 23,
+   "itens": 24,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -676,7 +688,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -766,7 +778,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 30,
+   "itens": 32,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -991,7 +1003,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1048,15 +1060,6 @@
    "itens": 10,
    "feed": "https://campinagrande.pb.gov.br/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "pmjp",
-   "nome": "Prefeitura de João Pessoa",
-   "ok": true,
-   "itens": 3,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -1225,7 +1228,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 20,
+   "itens": 19,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1265,8 +1268,8 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "apolitical",
-   "nome": "Apolitical",
+   "id": "baguete",
+   "nome": "Baguete",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1401,6 +1404,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1465,7 +1476,7 @@
   "formula": "ρ ≈ 10¹⁷ kg/m³"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-28-1740.png",
+ "capa": "capa-2026-12-28-1837.png",
  "link": "https://radar.secties.pb.gov.br/edicao/70/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 70\n_Segunda-feira, 28 de dezembro de 2026_\n\n*BRASAL USA IA E RECUPERA QUASE R$ 2 MILHÕES EM VENDAS EM UM MÊS*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 13 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments _(The Quantum Insider)_\n2. EDITAL DE CHAMAMENTO PÚBLICO Nº 016/2025 PARA SELEÇÃO DE PROJETOS DE INTERVENÇÃO EM PATRIMÔNIO EDIFICADO E EDIFICAÇÕES _(IPHAEP)_\n3. UFPB abre seleção para mestrado em Neurociência Cognitiva e Comportamento com 26 vagas _(UFPB)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Fundos de IA rendem até 28% em 2026; cripto perde até 47%\n*Brasil:* CNPq recebe até 03/03 inscrições para o 47º Prêmio José Reis de Divulgação Científica e Tecnológica\n*Mundo:* Where Is Quantum Headed in 2027? We Asked the Experts\n\n> *Você sabia?* Uma colher de chá de estrela de nêutrons pesaria bilhões de toneladas.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/70/"
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 70\n_Segunda-feira, 28 de dezembro de 2026_\n\n*BRASAL USA IA E RECUPERA QUASE R$ 2 MILHÕES EM VENDAS EM UM MÊS*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments _(The Quantum Insider)_\n2. EDITAL DE CHAMAMENTO PÚBLICO Nº 016/2025 PARA SELEÇÃO DE PROJETOS DE INTERVENÇÃO EM PATRIMÔNIO EDIFICADO E EDIFICAÇÕES _(IPHAEP)_\n3. UFPB abre seleção para mestrado em Neurociência Cognitiva e Comportamento com 26 vagas _(UFPB)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Fundos de IA rendem até 28% em 2026; cripto perde até 47%\n*Brasil:* CNPq recebe até 03/03 inscrições para o 47º Prêmio José Reis de Divulgação Científica e Tecnológica\n*Mundo:* Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem\n\n> *Você sabia?* Uma colher de chá de estrela de nêutrons pesaria bilhões de toneladas.\n\n*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:\nhttps://radar.secties.pb.gov.br/edicao/70/"
 }
