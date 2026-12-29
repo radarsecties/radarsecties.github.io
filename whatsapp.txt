@@ -1,20 +1,20 @@
-*RADAR SECTIES*  |  Edição nº 70
-_Segunda-feira, 28 de dezembro de 2026_
+*RADAR SECTIES*  |  Edição nº 71
+_Terça-feira, 29 de dezembro de 2026_
 
-*BRASAL USA IA E RECUPERA QUASE R$ 2 MILHÕES EM VENDAS EM UM MÊS*
+*ISRAEL LAUNCHES REGULATORY SANDBOX FOR QUANTUM TECHNOLOGIES IN FINANCE*
 > 20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba.
 
 *O QUE PEDE ATENÇÃO HOJE*
-1. SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments _(The Quantum Insider)_
-2. EDITAL DE CHAMAMENTO PÚBLICO Nº 016/2025 PARA SELEÇÃO DE PROJETOS DE INTERVENÇÃO EM PATRIMÔNIO EDIFICADO E EDIFICAÇÕES _(IPHAEP)_
-3. UFPB abre seleção para mestrado em Neurociência Cognitiva e Comportamento com 26 vagas _(UFPB)_
+1. SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativa _(Finep)_
+2. UFCG estabelece diretrizes para uso de Inteligência Artificial Generativa na pós-graduação _(Folha Patoense)_
+3. Caso Thays: irmã desmente fake de IA que diz que estudante apareceu _(Paraíba Já)_
 
 *NA PARAÍBA, NO BRASIL E NO MUNDO*
-*Paraíba:* Fundos de IA rendem até 28% em 2026; cripto perde até 47%
-*Brasil:* CNPq recebe até 03/03 inscrições para o 47º Prêmio José Reis de Divulgação Científica e Tecnológica
-*Mundo:* Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem
+*Paraíba:* Ferramenta desenvolvida na UFPB facilita acesso a dados de chuva de diferentes redes de monitoramento do Brasil
+*Brasil:* CAPES vai apoiar 78 eventos voltados à educação básica em 2027
+*Mundo:* Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations
 
-> *Você sabia?* Uma colher de chá de estrela de nêutrons pesaria bilhões de toneladas.
+> *Você sabia?* A água pode ferver e congelar ao mesmo tempo. Basta acertar a pressão e a temperatura no chamado ponto triplo.
 
-*Leia a edição completa*, com 20 notícias e pautas da SECTIES e da FAPESQ:
-https://radar.secties.pb.gov.br/edicao/70/
+*Leia a edição completa*, com 20 notícias:
+https://radar.secties.pb.gov.br/edicao/71/
