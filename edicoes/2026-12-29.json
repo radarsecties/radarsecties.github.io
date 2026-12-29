@@ -2,9 +2,73 @@
  "data": "2026-12-29",
  "numero": 71,
  "modo": "automatico",
- "destaque": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba. Também em destaque: SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativa; e UFCG estabelece diretrizes para uso de Inteligência Artificial Generativa na pós-graduação.",
+ "destaque": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba. Também em destaque: IFPB e IFSertão-PB selecionam professores de inglês para formação internacional sobre inteligência artificial e inovação educacional; e SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativa.",
  "itens": [
+  {
+   "id": "992a1b4e35c2",
+   "titulo": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+   "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero",
+   "resumo": "In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes. Better error correction also changes when…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-29",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/quantum-computer-errors-olivia-lanes-ibm.jpg",
+   "coletadoEm": "2026-12-29T18:55:35Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 35,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "15701d6bece2",
+   "titulo": "IFPB e IFSertão-PB selecionam professores de inglês para formação internacional sobre inteligência artificial e inovação educacional",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTFhvV2FNbGpLX1B2b0hha09kVkpjaUN5ZlBkN2Vnd1BXUmZoZnU0R0RJNEJsblJDRVBBUndwUjNGTjJnekFYS1V2ZHdPR2xhcTlCTkJURDlnMW9aM1dFdXpVeGVNYU1GZ0UzVlhCSGgyUzdZMjFKMXU5RU1wQlpvUHNCYS1iU0tWYzBkdlFHU3JJMXl1UHhOZGw2dW5pejJmeGtmQUlVUVh2a3FxM3lrX3hVYkYxUVRrUE9tU3pnYzYtTkFWYnV3RURtRUtVSGtGbGsxckw4RklNeHFfMFhWSkdkeXJDb2hGSFE0Qkh4VVBDN3JoYXhRM21ZQzB4bnZKRkE?oc=5",
+   "resumo": "",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-29T18:55:18Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "secretaria2030",
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "8e8e2bcfd4d9",
+   "titulo": "\"questões étnico-raciais\" | Integra IFPB - Portal da Inovação",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTNxY0prcjlXS1Izcm5mcnJMR2xmYTJEV0FEeHVvTjM1M1hrbXVMR0Zqb2U4VGhjWFlMTW9tOG1tOEE0cWRuam5FMHduQTZib3N1aWl1UWo0Rks1dFNJblhsQWFaaU1PeUI2dkt4Tl93WGNrNTk3MjVrQk5HZjB2YkJhSFEyUkxpeWVfQkN1S0pGRUpRTTROR2pOenFKWWNuQzhWYTZwR01fUGpNeGhCT3E2ZXdmRnJZQ01KbGd0SQ?oc=5",
+   "resumo": "",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
+   "dataPub": "2026-12-25",
+   "imagem": "",
+   "coletadoEm": "2026-12-29T18:55:18Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "inovacao"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
   {
    "id": "2f43d7239c49",
    "titulo": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
@@ -23,7 +87,7 @@
    "escopo": "Global",
    "pontos": 34,
    "urgente": false,
-   "relevancia": "alta",
+   "relevancia": "media",
    "origem": "auto"
   },
   {
@@ -139,26 +203,6 @@
    "dataPub": "2026-12-29",
    "imagem": "",
    "coletadoEm": "2026-12-29T17:45:16Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "e0b22647c047",
-   "titulo": "Gabaritos da reaplicação do Enem já estão disponíveis; veja como acessar",
-   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/29/gabaritos-da-reaplicacao-do-enem-ja-estao-disponiveis-veja-como-acessar",
-   "resumo": "Os gabaritos oficiais e os cadernos de questões da reaplicação do Exame Nacional do Ensino Médio (Enem) 2026 e da edição destinada às pessoas privadas de liberdade e aos jovens sob medida socioeducativa que inclua privação de liberdade (Enem PPL) já estão disponíveis aos participantes. O material está disponível desde…",
-   "fonte": "Paraíba Online",
-   "fonteId": "paraibaonline",
-   "dataPub": "2026-12-29",
-   "imagem": "",
-   "coletadoEm": "2026-12-29T17:45:17Z",
    "tipo": "ensino",
    "programas": [
     "ensino"
@@ -290,7 +334,7 @@
    "escopo": "Paraíba",
    "pontos": 26,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -311,7 +355,7 @@
    "escopo": "Paraíba",
    "pontos": 26,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -336,26 +380,6 @@
    "origem": "auto"
   },
   {
-   "id": "70ab5e016f69",
-   "titulo": "Portal da Inovação",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiSjFCeDk5aUZfeElTLXNQQXNOeEFzUGNoMWd1Ty1YNG94LU1SVDBCZTY1eGpseE04Wl92UUExZ09CNmk4VmI4NS1LMkNMM1d6WndUODdPb1JoWko5RG9fS2NuRHpONGpOc19B?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-25",
-   "imagem": "",
-   "coletadoEm": "2026-12-28T20:39:27Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 25,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
    "id": "d3ff5a1fb72a",
    "titulo": "Criminosos exploram falso “Pix MEI” de R$ 5 mil e colocam milhões de pequenos negócios na mira",
    "url": "https://startupi.com.br/golpe-falso-pix-mei-sebrae-alerta",
@@ -372,26 +396,6 @@
    ],
    "escopo": "Nacional",
    "pontos": 25,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "97d3194b5f9d",
-   "titulo": "Researchers propose a new method for detecting quantum coherence",
-   "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
-   "resumo": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation…",
-   "fonte": "Phys.org Quantum",
-   "fonteId": "physorg-quantum",
-   "dataPub": "2026-12-28",
-   "imagem": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-a-4.jpg",
-   "coletadoEm": "2026-12-28T20:39:27Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta"
-   ],
-   "escopo": "Global",
-   "pontos": 24,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
@@ -427,7 +431,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-29T14:47:34-03:00",
+ "geradoEm": "2026-12-29T15:57:05-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -442,7 +446,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -472,6 +476,15 @@
    "itens": 20,
    "feed": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
    "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "ufpb-agencia",
+   "nome": "Agência de Notícias da UFPB",
+   "ok": true,
+   "itens": 11,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -514,7 +527,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 9,
+   "itens": 10,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -541,7 +554,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -658,16 +671,7 @@
    "id": "dataprev",
    "nome": "Dataprev",
    "ok": true,
-   "itens": 17,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "embrapa-algodao",
-   "nome": "Embrapa Algodão",
-   "ok": true,
-   "itens": 22,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -718,15 +722,6 @@
    "obs": ""
   },
   {
-   "id": "govdigital",
-   "nome": "Governo Digital",
-   "ok": true,
-   "itens": 2,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "govtech",
    "nome": "GovTech",
    "ok": true,
@@ -757,7 +752,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -784,16 +779,7 @@
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": true,
-   "itens": 19,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "iphan",
-   "nome": "Iphan",
-   "ok": true,
-   "itens": 3,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -856,7 +842,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 16,
+   "itens": 18,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1042,6 +1028,15 @@
    "obs": ""
   },
   {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": true,
+   "itens": 19,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "quanta",
    "nome": "Quanta Magazine",
    "ok": true,
@@ -1074,15 +1069,6 @@
    "ok": true,
    "itens": 0,
    "feed": "https://www.rnp.br/feed/",
-   "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
-  },
-  {
-   "id": "radiotabajara",
-   "nome": "Rádio Tabajara",
-   "ok": true,
-   "itens": 0,
-   "feed": "https://radiotabajara.pb.gov.br/RSS",
    "via": "feed",
    "obs": "Respondeu, mas sem notícias recentes"
   },
@@ -1207,7 +1193,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 14,
+   "itens": 11,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1250,14 +1236,6 @@
   {
    "id": "cas",
    "nome": "Academia Chinesa de Ciências",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "ufpb-agencia",
-   "nome": "Agência de Notícias da UFPB",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1312,6 +1290,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "embrapa-algodao",
+   "nome": "Embrapa Algodão",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "europeana",
    "nome": "Europeana",
    "ok": false,
@@ -1330,6 +1316,14 @@
   {
    "id": "fiepb",
    "nome": "FIEP",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "govdigital",
+   "nome": "Governo Digital",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1376,6 +1370,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "iphan",
+   "nome": "Iphan",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "jampanews",
    "nome": "Jampa News",
    "ok": false,
@@ -1400,8 +1402,8 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "pmjp",
-   "nome": "Prefeitura de João Pessoa",
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1463,5 +1465,5 @@
   "area": "Termodinâmica",
   "formula": "ponto triplo: 0,01 °C"
  },
- "capa": "capa-2026-12-29-1447.png"
+ "capa": "capa-2026-12-29-1557.png"
 }

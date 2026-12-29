@@ -1,18 +1,18 @@
 *RADAR SECTIES*  |  Edição nº 71
 _Terça-feira, 29 de dezembro de 2026_
 
-*ISRAEL LAUNCHES REGULATORY SANDBOX FOR QUANTUM TECHNOLOGIES IN FINANCE*
+*QUANTUM COMPUTER ERRORS ARE DOWN TO FIVE IN A MILLION. WILL THEY EVER REACH ZERO?*
 > 20 notícias de ciência, tecnologia, inovação e ensino superior, 12 delas da Paraíba.
 
 *O QUE PEDE ATENÇÃO HOJE*
-1. SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativa _(Finep)_
-2. UFCG estabelece diretrizes para uso de Inteligência Artificial Generativa na pós-graduação _(Folha Patoense)_
-3. Caso Thays: irmã desmente fake de IA que diz que estudante apareceu _(Paraíba Já)_
+1. IFPB e IFSertão-PB selecionam professores de inglês para formação internacional sobre inteligência artificial e inovação educacional _(IFPB)_
+2. SELEÇÃO PÚBLICA MCTI/FINEP/FNDCT Subvenção Econômica à Inovação Mais Inovação Brasil – Tecnologias para Cooperativa _(Finep)_
+3. UFCG estabelece diretrizes para uso de Inteligência Artificial Generativa na pós-graduação _(Folha Patoense)_
 
 *NA PARAÍBA, NO BRASIL E NO MUNDO*
-*Paraíba:* Ferramenta desenvolvida na UFPB facilita acesso a dados de chuva de diferentes redes de monitoramento do Brasil
+*Paraíba:* Caso Thays: irmã desmente fake de IA que diz que estudante apareceu
 *Brasil:* CAPES vai apoiar 78 eventos voltados à educação básica em 2027
-*Mundo:* Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations
+*Mundo:* Israel Launches Regulatory Sandbox for Quantum Technologies in Finance
 
 > *Você sabia?* A água pode ferver e congelar ao mesmo tempo. Basta acertar a pressão e a temperatura no chamado ponto triplo.
 
