@@ -433,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-30T14:30:55-03:00",
+ "geradoEm": "2026-12-30T15:32:41-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -481,19 +481,10 @@
    "obs": ""
   },
   {
-   "id": "ufpb-agencia",
-   "nome": "Agência de Notícias da UFPB",
-   "ok": true,
-   "itens": 18,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "aeb",
    "nome": "Agência Espacial Brasileira",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -547,7 +538,7 @@
    "id": "alpb",
    "nome": "Assembleia Legislativa da Paraíba",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "https://www.al.pb.leg.br/feed/",
    "via": "feed",
    "obs": ""
@@ -557,24 +548,6 @@
    "nome": "Baguete",
    "ok": true,
    "itens": 7,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "worldbank-digital",
-   "nome": "Banco Mundial Digital",
-   "ok": true,
-   "itens": 2,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "iadb",
-   "nome": "BID",
-   "ok": true,
-   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -592,7 +565,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 8,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -691,7 +664,7 @@
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 32,
+   "itens": 31,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -727,7 +700,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 19,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -757,6 +730,15 @@
    "itens": 10,
    "feed": "https://www.govtech.com/artificial-intelligence.rss",
    "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "ibram",
+   "nome": "Ibram",
+   "ok": true,
+   "itens": 3,
+   "feed": "busca de notícias",
+   "via": "busca",
    "obs": ""
   },
   {
@@ -791,15 +773,6 @@
    "nome": "Ipea",
    "ok": true,
    "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "iphaep",
-   "nome": "IPHAEP",
-   "ok": true,
-   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -841,15 +814,6 @@
    "obs": ""
   },
   {
-   "id": "unicamp",
-   "nome": "Jornal da Unicamp",
-   "ok": true,
-   "itens": 40,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
    "id": "jornalusp",
    "nome": "Jornal da USP",
    "ok": true,
@@ -871,7 +835,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 13,
+   "itens": 14,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1280,6 +1244,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "ufpb-agencia",
+   "nome": "Agência de Notícias da UFPB",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": false,
@@ -1290,6 +1262,22 @@
   {
    "id": "apolitical",
    "nome": "Apolitical",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "worldbank-digital",
+   "nome": "Banco Mundial Digital",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "iadb",
+   "nome": "BID",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1360,14 +1348,6 @@
    "obs": "Sem feed acessível hoje"
   },
   {
-   "id": "ibram",
-   "nome": "Ibram",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
    "id": "icom",
    "nome": "ICOM",
    "ok": false,
@@ -1392,8 +1372,24 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "iphaep",
+   "nome": "IPHAEP",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "jampanews",
    "nome": "Jampa News",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "unicamp",
+   "nome": "Jornal da Unicamp",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1471,5 +1467,5 @@
   "area": "Eletromagnetismo",
   "formula": "f ≈ 2,45 GHz"
  },
- "capa": "capa-2026-12-30-1430.png"
+ "capa": "capa-2026-12-30-1532.png"
 }
