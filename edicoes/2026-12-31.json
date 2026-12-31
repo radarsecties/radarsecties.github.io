@@ -1,0 +1,1479 @@
+{
+ "data": "2026-12-31",
+ "numero": 73,
+ "modo": "automatico",
+ "destaque": "French National Quantum Update: December 2026",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba. Também em destaque: Mais de 5 mil paraibanos deixaram R$ 6,4 milhões em abono sem saque; e UFPB abre seleção para mestrado em Ciência do Solo com 20 vagas.",
+ "itens": [
+  {
+   "id": "1e425d16f5d0",
+   "titulo": "Aleve LegalTech Ventures encerra 2026 avaliada em mais de R$ 25 milhões e projeta expansão educacional para 2027",
+   "url": "https://startupi.com.br/aleve-legaltech-ventures-encerra-2026-avaliada-25-milhoes",
+   "resumo": "Startupi Aleve LegalTech Ventures encerra 2026 avaliada em mais de R$ 25 milhões e projeta expansão educacional para 2027 Com portfólio de 13 startups jurídicas avaliado em cerca de R$ 300 milhões, venture builder consolida primeiro ciclo de cinco anos, transfere sede para o P7 Criativo e prepara lançamento da Aleve…",
+   "fonte": "Startupi",
+   "fonteId": "startupi",
+   "dataPub": "2026-12-31",
+   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/Priscila-8.jpg",
+   "coletadoEm": "2026-12-31T17:44:33Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 35,
+   "urgente": true,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "5e1ecd933e47",
+   "titulo": "French National Quantum Update: December 2026",
+   "url": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026",
+   "resumo": "Executive Summary France’s quantum sector closed 2026 on a strong note, with French companies announcing €163 million in new financing in December and the government committing another €108 million to the development of quantum computers. The month also saw France raise its ambitions for domestic quantum computing…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-31",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/December-2026.png",
+   "coletadoEm": "2026-12-31T17:44:38Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "3b9c82f848b1",
+   "titulo": "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
+   "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network",
+   "resumo": "Hong Kong Polytechnic University (PolyU) established a 150-kilometer quantum chip-based encryption network spanning eastern and western Hong Kong in collaboration with China Mobile Hong Kong and Hong Kong Broadband Network. Powered by 6.7 GHz quantum chips, the network integrates quantum key distribution (QKD)…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
+   "dataPub": "2026-12-31",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-4.43.29-AM-1.png",
+   "coletadoEm": "2026-12-31T17:44:38Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "ensino",
+    "inclusao"
+   ],
+   "escopo": "Global",
+   "pontos": 34,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "3d7edc5e7f7c",
+   "titulo": "California Announces $30 Million Quantum Infrastructure Package Under Quantum California",
+   "url": "https://quantumcomputingreport.com/california-announces-30-million-quantum-infrastructure-package-under-quantum-california",
+   "resumo": "California announced a $30 million quantum infrastructure package to mark the first anniversary of the Quantum California initiative, allocating $23.5 million across all 10 UC campuses and $6.5 million to GO-Biz for ecosystem expansion. This funding brings the state's cumulative quantum investment to nearly $250…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-31",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:44:38Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "fomento",
+    "ensino"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "601ef0ed5cbb",
+   "titulo": "IBM Collaborates with California on $5 Million Quantum FAST Challenge Awards Across 28 Campuses",
+   "url": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses",
+   "resumo": "California has awarded $5 million across 28 campuses through its Quantum FAST Challenge to fund 17 quantum education and workforce projects beginning in February 2027. IBM is participating as a partner in projects led by UCLA and CSU Long Beach to expand cloud-based quantum software and fault-tolerant compilation…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-31",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:44:38Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta",
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Global",
+   "pontos": 33,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "4d87ad2a4935",
+   "titulo": "Mais de 5 mil paraibanos deixaram R$ 6,4 milhões em abono sem saque",
+   "url": "https://paraibabusiness.com.br/mais-de-5-mil-paraibanos-deixaram-r-64-milhoes-em-abono-sem-saque",
+   "resumo": "Mais de 5,3 mil trabalhadores da Paraíba não retiraram o abono salarial 2026, referente ao ano-base 2024, dentro do calendário regular de pagamentos. Os valores pendentes somavam R$ 6,44 milhões, segundo levantamento do Ministério do Trabalho e Emprego (MTE), com dados atualizados até 21 de dezembro. O prazo para…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-31",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:43:43Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 32,
+   "urgente": true,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "f01d9ffa4655",
+   "titulo": "UFPB abre seleção para mestrado em Ciência do Solo com 20 vagas",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlpJY3BLWHVCVnlkWWZzOWl0Z3E3YS1YektzaWN1ZzlITnJiSG1HQlcycGFibktPWDgyTzM5MGlBa2EyeC1hRzd2UEJlZGJPQ21zdjlocWowVjFpXzBtQnRJcW1nekJON0xrLTJjR1BXckM1eE5XS0hDOHMxM0R0My1fQk1aUHRqbmI0V0JGVFBBbF9DNElkSFBXMWVBWUU?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-31",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:43:40Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 31,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "1227f6e7fd5b",
+   "titulo": "COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR PROGRAMA CAPES/COFECUB EDITAL Nº 08/2024 - RESULTADO DA RENOVA",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFBSODNYTHFfVGU1YnNVNDlqbS16TnBZZ1liZFVoNFZqZDNUY1YzNDlHV29SR3M1ME4wazZ3Y2hfMVhQZUpGSGJSZnkxZGwxcXZnYXJJLS1GUThraGdEeWtNNVk1ZXNFNHViODVreTM0SFQxS0x6YTNYU2JKSER1MFUxc0V1Q3FrTjQzZ0dGbVczUzB4NDkyOVRTWHdob0hiUzF0akpoeW5YZWs5blN6MnFiSzBvOVc0Tms4YnREWm5qSzZGM2ZCa1ZNdUdaTExOSkVsSkNrMGVrdw?oc=5",
+   "resumo": "",
+   "fonte": "CAPES",
+   "fonteId": "capes",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-30T17:28:56Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "75baa5f51ae8",
+   "titulo": "AEB fortalece o empreendedorismo espacial e encerra 2026 com avanços tecnológicos de startups do Programa Incuba Espaço",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU2luZjhBd2VJVGVhUURLMFJFeXZBTDI5SjAwT2VuWVphQlY2RmFPZFdERm9jRmFoX2JRVGQtOUlYamxCRnZLeHF5RHZONTZSMW5iZTljRE56aWRNaDFaQkVCTnpKU281enY3eDRzN1l5NFQ4LW9Kam1xUzlSc01QWUc1djBRZXBkUWxEcjE0cDdpQWVfVERkUWk4dUVjM0FoeXhiTFJlUVJUZ25XaTZ3RVdkYS11cDlfYnVtcU9EU2tsNlFULVBLeHV4T0Fydzh5WGNtT19hM2hlUGRkUUc5SzJELS1RLUhfak5LQlNLOE9iZ3hrTTE4bUdB?oc=5",
+   "resumo": "",
+   "fonte": "Agência Espacial Brasileira",
+   "fonteId": "aeb",
+   "dataPub": "2026-12-31",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:44:07Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "astronomia"
+   ],
+   "escopo": "Nacional",
+   "pontos": 30,
+   "urgente": true,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "b9b7073aec75",
+   "titulo": "Governo revê política e dá novas funções aos gestores de segurança da informação e aos encarregados de dados pessoais",
+   "url": "https://convergenciadigital.com.br/governo/governo-reve-politica-e-da-novas-funcoes-aos-gestores-de-seguranca-da-informacao-e-aos-encarregados-de-dados-pessoais",
+   "resumo": "A partir de 1º de janeiro de 2027, entram em vigor mudanças no Programa de Privacidade e Segurança da Informação (PPSI) do governo federal. Elas acontecem por meio da Portaria 10.195, do Ministério da Gestão e Inovação. A iniciativa abrange mais de 250 órgãos e entidades integrantes do Sistema de Administração dos…",
+   "fonte": "Convergência Digital",
+   "fonteId": "convergencia",
+   "dataPub": "2026-12-30",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:44:31Z",
+   "tipo": "seguranca",
+   "programas": [
+    "seguranca",
+    "inovacao"
+   ],
+   "escopo": "Nacional",
+   "pontos": 30,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "e0b22647c047",
+   "titulo": "Gabaritos da reaplicação do Enem já estão disponíveis; veja como acessar",
+   "url": "https://paraibaonline.com.br/educacao-e-ciencia/2026/12/29/gabaritos-da-reaplicacao-do-enem-ja-estao-disponiveis-veja-como-acessar",
+   "resumo": "Os gabaritos oficiais e os cadernos de questões da reaplicação do Exame Nacional do Ensino Médio (Enem) 2026 e da edição destinada às pessoas privadas de liberdade e aos jovens sob medida socioeducativa que inclua privação de liberdade (Enem PPL) já estão disponíveis aos participantes. O material está disponível desde…",
+   "fonte": "Paraíba Online",
+   "fonteId": "paraibaonline",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-29T17:45:17Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "42017f69bc87",
+   "titulo": "Vivo quer que projetos de IA paguem os salários de 100 funcionários",
+   "url": "https://paraibabusiness.com.br/vivo-quer-que-projetos-de-ia-paguem-os-salarios-de-100-funcionarios",
+   "resumo": "Antes de comprar mais uma ferramenta, a Vivo decidiu fazer uma conta simples: a inteligência artificial (IA) precisa render, no mínimo, o que custam as pessoas que trabalham nela. A operadora escalou 100 profissionais, de 100 diretorias, para criar projetos com a tecnologia. A meta é que os ganhos cubram o custo anual…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-29T17:45:18Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "secretaria2030"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "b78eaa4a78e6",
+   "titulo": "Receita usará IA para cruzar dados bancários, mas não vigia cada Pix",
+   "url": "https://paraibabusiness.com.br/receita-usara-ia-para-cruzar-dados-bancarios-mas-nao-vigia-cada-pix",
+   "resumo": "Emprestar o cartão ao irmão, receber a devolução por Pix e ver a conta engordar no mês: situações comuns como essa viraram motivo de medo nas redes sociais. A Receita Federal vai mesmo ampliar o uso de inteligência artificial (IA) para comparar movimentações bancárias com o que foi declarado, mas a regra não prevê…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-29T17:45:18Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "secretaria2030"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "621b407e44b3",
+   "titulo": "Capes aprova três novas licenciaturas para a UFCG",
+   "url": "https://folhapatoense.com/2026/12/30/capes-aprova-tres-novas-licenciaturas-para-a-ufcg",
+   "resumo": "Cursos de História e Letras-Inglês, no campus Campina Grande, e Educação do Campo, no campus Cajazeiras, vão disponibilizar, ao todo, 80 vagas destinadas a professores da Educação Básica",
+   "fonte": "Folha Patoense",
+   "fonteId": "folhapatoense",
+   "dataPub": "2026-12-30",
+   "imagem": "",
+   "coletadoEm": "2026-12-30T17:28:52Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "6a7e2a8de9e7",
+   "titulo": "Campina Grande pleiteia investimentos para combater efeitos climáticos",
+   "url": "https://campinagrande.pb.gov.br/campina-grande-pleiteia-investimentos-para-combater-efeitos-climaticos",
+   "resumo": "A Prefeitura Municipal de Campina Grande e a Universidade Estadual da Paraíba oficializaram uma cooperação técnica para disputar recursos federais voltados à prevenção de desastres ambientais. A parceria busca garantir entre R$ 2 milhões e R$ 5 milhões junto ao CNPq. O alinhamento ocorreu nesta quarta-feira (30), no…",
+   "fonte": "Prefeitura de Campina Grande",
+   "fonteId": "pmcg",
+   "dataPub": "2026-12-31",
+   "imagem": "https://campinagrande.pb.gov.br/wp-content/uploads/2026/12/1000338659-1024x768.jpg",
+   "coletadoEm": "2026-12-31T17:44:44Z",
+   "tipo": "evento",
+   "programas": [
+    "fomento",
+    "transversal",
+    "ensino"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 29,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "2de016c26089",
+   "titulo": "Paraíba faz operação para buscar bolsas de sangue no Ceará por baixo estoque no estado",
+   "url": "https://jornaldaparaiba.com.br/saude/paraiba-faz-operacao-para-buscar-bolsas-de-sangue-no-ceara-por-baixo-estoque-no-estado",
+   "resumo": "Paraíba faz operação para buscar bolsas de sangue no Ceará por baixo estoque no estado - Foto: SES. A Paraíba fez uma operação integrada entre Secretaria de Estado de Saúde (SES) e Corpo de Bombeiros para buscar 160 bolsas de sangue disponibilizadas pelo Hemocentro do Ceará, nesta terça-feira (29). Esta é a segunda…",
+   "fonte": "Jornal da Paraíba",
+   "fonteId": "jornaldaparaiba",
+   "dataPub": "2026-12-29",
+   "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/220000/500x0/paraiba-faz-operacao-para-buscar-bolsas-de-sangue-0022369200202612291841-8.webp?fallback=https%3A%2F%2Fcdn.jornaldaparaiba.com.br%2Fimg%2Finline%2F220000%2Fparaiba-faz-operacao-para-buscar-bolsas-de-sangue-0022369200202612291841.jpg%3Fxid%3D1248079&amp;xid=1248079",
+   "coletadoEm": "2026-12-30T17:28:51Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 28,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "8c46c31677af",
+   "titulo": "CAPES consolida normas e atualiza regras do Sistema Universidade Aberta do Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlVIRjByNFVfcUFiZ19xOU1hdl9NM2ZOWEh1dHBPMm1HNXpYUTNEZDl4ZnN5VG5sUzZ1MVdfdjlBb1Ytb1RJNHZ6UGsyWVE5MVNrWFZyMzhsYm90SDR4WWI3bTU0LTNEb3F2MzJXTVh2OGZDZnBQZHFyYUc0SEp3NEh1QXVqYkRfMC1MVVNHWTUzX1AyQzRyQzh0bl9EMmd0eF94bGtHMUZlN1pkZ3NLcGJMUkhfRWI0S2MyWW94ZnY0SWV3bGNmYlFR?oc=5",
+   "resumo": "",
+   "fonte": "CAPES",
+   "fonteId": "capes",
+   "dataPub": "2026-12-30",
+   "imagem": "",
+   "coletadoEm": "2026-12-30T17:28:56Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino"
+   ],
+   "escopo": "Nacional",
+   "pontos": 28,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "dc4fd75e283d",
+   "titulo": "Governo federal amplia acesso a direitos, serviços e oportunidades na Paraíba entre 2023 e 2026",
+   "url": "https://www.polemicaparaiba.com.br/brasil/governo-federal-amplia-acesso-a-direitos-servicos-e-oportunidades-na-paraiba-entre-2023-e-2026",
+   "resumo": "O Governo Federal, por meio do Ministério da Gestão e da Inovação em Serviços Públicos (MGI), ampliou a Rede Nacional de Governo Digital (Rede GOV.BR) na Paraíba, que chegou a 152 dos 223 municípios do estado. As cidades que aderiram reúnem 3,1 milhões de habitantes, o equivalente a 78,5% da população paraibana…",
+   "fonte": "Polêmica Paraíba",
+   "fonteId": "polemicapb",
+   "dataPub": "2026-12-30",
+   "imagem": "https://uploads.polemicaparaiba.com.br/2026/12/Gov.b.jpeg",
+   "coletadoEm": "2026-12-30T18:30:23Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "secretaria2030",
+    "inovacao",
+    "transversal"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 28,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "09601b8f663d",
+   "titulo": "CHAMADA PÚBLICA MCTI/FINEP/CT-AQUAVIÁRIO - Cooperação IPCTs-Empresas - NAVIPEÇAS- 01/2013 PRORROGAÇÃO DE PRAZO Por decis",
+   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNc1A4NjZaMzBTVG9uVXRLQ1JHN1llTTZrSl8zNVppYk4yVkF6QjhPRHFoRl9rVmFCUjQ0RnI4bXRkLXpKUUFuZ1IwV29wOFlwbmhFYVNDT0hwX0FMYktnbFNHbXBkNFhxc094OGVDQzY4YTdtb291OTZOMjdlNFEyaWFsemxVTVdSWlNsRVV4VjRhLTYyeUxXdFIwLWR6dWJmZ1RjaWNIeUx2U2QteG94ekRyNXU5cGs0UUVtdzNJMGxCSm1QYzN4cDR5S21waDJDRkx1djVMSUc5a2ZTYVdVOFVCU3ZianM1UHdjV0x2dHh0SzFITWNHdl9jR1RNVnl2MC1tR1VOQXo1Z0Y2akwyc2oyRlhsTllzam16UUlMRmprMF91dWlKWF96SVZuRVc1dElObUt4b2FrRHZWdXVFUkEySlQ5bE5qaEhVcjF1bVdEb2Vnb0wxT2QzdzB3ZENQQ2k4WGxySnpBbkVYVnpOM1FxQUFIYTdDNVlBS2cybXJvV1BhMjVYaFlQZ1lkNzlFZ1RCdmdXZlpCS3g4ckt0TllnVks3ak1vSXZNZnJrR2VjTE4tVENUTTRfTVZFdmxI?oc=5",
+   "resumo": "",
+   "fonte": "Finep",
+   "fonteId": "finep",
+   "dataPub": "2026-12-30",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:43:50Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 28,
+   "urgente": true,
+   "relevancia": "radar",
+   "origem": "auto"
+  },
+  {
+   "id": "2b2702f3a90d",
+   "titulo": "Bossa Invest amplia capital em R$ 218 milhões em 2026 e atinge R$ 760 milhões sob gestão",
+   "url": "https://startupi.com.br/bossa-invest-amplia-capital-218-milhoes-2026",
+   "resumo": "Startupi Bossa Invest amplia capital em R$ 218 milhões em 2026 e atinge R$ 760 milhões sob gestão Em ano de Selic a 13,75% e maior seletividade dos investidores, gestora de venture capital cresce 40,2% impulsionada pela seleção para gerir o FIP Conexões Startups, do BNDES e da Finep O post Bossa Invest amplia capital…",
+   "fonte": "Startupi",
+   "fonteId": "startupi",
+   "dataPub": "2026-12-31",
+   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/Joao-Kepler-e-Antonio-Patrus-1-.jpg",
+   "coletadoEm": "2026-12-31T17:44:33Z",
+   "tipo": "inovacao",
+   "programas": [
+    "inovacao",
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 28,
+   "urgente": false,
+   "relevancia": "radar",
+   "origem": "auto"
+  }
+ ],
+ "doe": {},
+ "secom": [],
+ "propostas": [],
+ "doeAuto": {
+  "data": "2026-12-31",
+  "lido": false,
+  "obs": "Nenhuma edição do Diário Oficial publicada para esta data até o momento da coleta.",
+  "arquivos": [],
+  "mencoes": []
+ },
+ "geradoEm": "2026-12-31T14:46:10-03:00",
+ "saude": [
+  {
+   "id": "abdi",
+   "nome": "ABDI",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://www.abdi.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "abc",
+   "nome": "Academia Brasileira de Ciências",
+   "ok": true,
+   "itens": 5,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "agenciabori",
+   "nome": "Agência Bori",
+   "ok": true,
+   "itens": 1,
+   "feed": "https://abori.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "agenciabrasil",
+   "nome": "Agência Brasil",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "agenciacamara",
+   "nome": "Agência Câmara",
+   "ok": true,
+   "itens": 20,
+   "feed": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "ufpb-agencia",
+   "nome": "Agência de Notícias da UFPB",
+   "ok": true,
+   "itens": 20,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "aeb",
+   "nome": "Agência Espacial Brasileira",
+   "ok": true,
+   "itens": 3,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "agenciagov",
+   "nome": "Agência Gov",
+   "ok": true,
+   "itens": 15,
+   "feed": "https://agenciagov.ebc.com.br/RSS",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "agenciasenado",
+   "nome": "Agência Senado",
+   "ok": true,
+   "itens": 15,
+   "feed": "https://www12.senado.leg.br/noticias/RSS",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "anatel",
+   "nome": "Anatel",
+   "ok": true,
+   "itens": 3,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "anpd",
+   "nome": "ANPD",
+   "ok": true,
+   "itens": 6,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "anprotec",
+   "nome": "Anprotec",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://anprotec.org.br/site/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "alpb",
+   "nome": "Assembleia Legislativa da Paraíba",
+   "ok": true,
+   "itens": 7,
+   "feed": "https://www.al.pb.leg.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "baguete",
+   "nome": "Baguete",
+   "ok": true,
+   "itens": 10,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "worldbank-digital",
+   "nome": "Banco Mundial Digital",
+   "ok": true,
+   "itens": 2,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "iadb",
+   "nome": "BID",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "bndes",
+   "nome": "BNDES",
+   "ok": true,
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "capes",
+   "nome": "CAPES",
+   "ok": true,
+   "itens": 9,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "cgibr",
+   "nome": "CGI.br",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://cgi.br/noticias/feed.rss",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "cienciahoje",
+   "nome": "Ciência Hoje",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://cienciahoje.org.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "clickpb",
+   "nome": "ClickPB",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://www.clickpb.com.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "cnpq",
+   "nome": "CNPq",
+   "ok": true,
+   "itens": 5,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "codata",
+   "nome": "CODATA",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "ec-digital",
+   "nome": "Comissão Europeia Digital",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "confap",
+   "nome": "Confap",
+   "ok": true,
+   "itens": 8,
+   "feed": "https://confap.org.br/news/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "consecti",
+   "nome": "Consecti",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://www.consecti.org.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "convergencia",
+   "nome": "Convergência Digital",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://convergenciadigital.com.br/category/governo/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "dataprev",
+   "nome": "Dataprev",
+   "ok": true,
+   "itens": 20,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "embrapa-algodao",
+   "nome": "Embrapa Algodão",
+   "ok": true,
+   "itens": 34,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "embrapii",
+   "nome": "Embrapii",
+   "ok": true,
+   "itens": 1,
+   "feed": "https://embrapii.org.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "eso",
+   "nome": "ESO",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://www.eso.org/public/news/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "eurekalert",
+   "nome": "EurekAlert",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "finep",
+   "nome": "Finep",
+   "ok": true,
+   "itens": 21,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "folhapatoense",
+   "nome": "Folha Patoense",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://folhapatoense.com/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "govdigital",
+   "nome": "Governo Digital",
+   "ok": true,
+   "itens": 12,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "govtech",
+   "nome": "GovTech",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://www.govtech.com/artificial-intelligence.rss",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "ibram",
+   "nome": "Ibram",
+   "ok": true,
+   "itens": 3,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "ieee",
+   "nome": "IEEE Spectrum",
+   "ok": true,
+   "itens": 17,
+   "feed": "https://spectrum.ieee.org/feeds/feed.rss",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "ifpb",
+   "nome": "IFPB",
+   "ok": true,
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "insidehighered",
+   "nome": "Inside Higher Ed",
+   "ok": true,
+   "itens": 5,
+   "feed": "https://www.insidehighered.com/rss.xml",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "ipea",
+   "nome": "Ipea",
+   "ok": true,
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "iphaep",
+   "nome": "IPHAEP",
+   "ok": true,
+   "itens": 15,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "iphan",
+   "nome": "Iphan",
+   "ok": true,
+   "itens": 2,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "cio",
+   "nome": "IT Forum",
+   "ok": true,
+   "itens": 29,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "sbpc",
+   "nome": "Jornal da Ciência",
+   "ok": true,
+   "itens": 23,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "jornaldaparaiba",
+   "nome": "Jornal da Paraíba",
+   "ok": true,
+   "itens": 40,
+   "feed": "https://jornaldaparaiba.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "unicamp",
+   "nome": "Jornal da Unicamp",
+   "ok": true,
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "jornalusp",
+   "nome": "Jornal da USP",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://jornal.usp.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "maispb",
+   "nome": "MaisPB",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://www.maispb.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "mcti",
+   "nome": "MCTI",
+   "ok": true,
+   "itens": 18,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "mec",
+   "nome": "MEC",
+   "ok": true,
+   "itens": 39,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "mittr",
+   "nome": "MIT Technology Review",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://www.technologyreview.com/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "mobiletime",
+   "nome": "Mobile Time",
+   "ok": true,
+   "itens": 3,
+   "feed": "https://www.mobiletime.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "nasa",
+   "nome": "NASA",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://www.nasa.gov/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "nature",
+   "nome": "Nature",
+   "ok": true,
+   "itens": 40,
+   "feed": "https://www.nature.com/nature.rss",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "nossaciencia",
+   "nome": "Nossa Ciência",
+   "ok": true,
+   "itens": 9,
+   "feed": "https://nossaciencia.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "oecd-education",
+   "nome": "OECD Education",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://oecdedutoday.com/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "oecd-ai",
+   "nome": "OECD.AI",
+   "ok": true,
+   "itens": 2,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "olhardigital",
+   "nome": "Olhar Digital",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://olhardigital.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "paraibabusiness",
+   "nome": "Paraíba Business",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://paraibabusiness.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "paraibaja",
+   "nome": "Paraíba Já",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://paraibaja.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "paraibaonline",
+   "nome": "Paraíba Online",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://paraibaonline.com.br/educacao-e-ciencia/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "paraibatotal",
+   "nome": "Paraíba Total",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://paraibatotal.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "pbagora",
+   "nome": "PB Agora",
+   "ok": true,
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "pesquisafapesp",
+   "nome": "Pesquisa FAPESP",
+   "ok": true,
+   "itens": 6,
+   "feed": "https://revistapesquisa.fapesp.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "physorg-quantum",
+   "nome": "Phys.org Quantum",
+   "ok": true,
+   "itens": 9,
+   "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "physicsworld",
+   "nome": "Physics World",
+   "ok": true,
+   "itens": 12,
+   "feed": "https://physicsworld.com/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "poderparaiba",
+   "nome": "Poder Paraíba",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://poderparaiba.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "polemicapb",
+   "nome": "Polêmica Paraíba",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://www.polemicaparaiba.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "portalcorreio",
+   "nome": "Portal Correio",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://portalcorreio.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "governo-pb",
+   "nome": "Portal do Governo da Paraíba",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "pmcg",
+   "nome": "Prefeitura de Campina Grande",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://campinagrande.pb.gov.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "pmjp",
+   "nome": "Prefeitura de João Pessoa",
+   "ok": true,
+   "itens": 38,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "quanta",
+   "nome": "Quanta Magazine",
+   "ok": true,
+   "itens": 2,
+   "feed": "https://api.quantamagazine.org/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "qcreport",
+   "nome": "Quantum Computing Report",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://quantumcomputingreport.com/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "restofworld",
+   "nome": "Rest of World",
+   "ok": true,
+   "itens": 4,
+   "feed": "https://restofworld.org/feed/latest/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "rnp",
+   "nome": "RNP",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://www.rnp.br/feed/",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
+   "ok": true,
+   "itens": 0,
+   "feed": "https://radiotabajara.pb.gov.br/RSS",
+   "via": "feed",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "saudedigital",
+   "nome": "Saúde Digital News",
+   "ok": true,
+   "itens": 20,
+   "feed": "https://saudedigitalnews.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "science",
+   "nome": "Science",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://www.science.org/rss/news_current.xml",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "sebrae-pb",
+   "nome": "Sebrae Paraíba",
+   "ok": true,
+   "itens": 39,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "sebrae-startups",
+   "nome": "Sebrae Startups",
+   "ok": true,
+   "itens": 0,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "semiengineering",
+   "nome": "Semiconductor Engineering",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://semiengineering.com/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "serpro",
+   "nome": "Serpro",
+   "ok": true,
+   "itens": 6,
+   "feed": "https://www.serpro.gov.br/RSS",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "spacenews",
+   "nome": "SpaceNews",
+   "ok": true,
+   "itens": 2,
+   "feed": "https://spacenews.com/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "startupi",
+   "nome": "Startupi",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://startupi.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "telesintese",
+   "nome": "Tele.Síntese",
+   "ok": true,
+   "itens": 25,
+   "feed": "https://telesintese.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "teletime",
+   "nome": "Teletime",
+   "ok": true,
+   "itens": 7,
+   "feed": "https://teletime.com.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "theconversation-br",
+   "nome": "The Conversation Brasil",
+   "ok": true,
+   "itens": 25,
+   "feed": "https://theconversation.com/br/articles.atom",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "quantuminsider",
+   "nome": "The Quantum Insider",
+   "ok": true,
+   "itens": 10,
+   "feed": "https://thequantuminsider.com/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "the",
+   "nome": "Times Higher Education",
+   "ok": true,
+   "itens": 0,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": "Respondeu, mas sem notícias recentes"
+  },
+  {
+   "id": "uepb",
+   "nome": "UEPB",
+   "ok": true,
+   "itens": 11,
+   "feed": "https://uepb.edu.br/feed/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "ufpb",
+   "nome": "UFPB",
+   "ok": true,
+   "itens": 20,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "unesco",
+   "nome": "UNESCO",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "unesco-whc",
+   "nome": "UNESCO Patrimônio Mundial",
+   "ok": true,
+   "itens": 1,
+   "feed": "https://whc.unesco.org/en/news/rss/",
+   "via": "feed",
+   "obs": ""
+  },
+  {
+   "id": "wscom",
+   "nome": "WSCOM",
+   "ok": true,
+   "itens": 40,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "auniao",
+   "nome": "A União",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "cas",
+   "nome": "Academia Chinesa de Ciências",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "agenciafapesp",
+   "nome": "Agência FAPESP",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "apolitical",
+   "nome": "Apolitical",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "brasilcg",
+   "nome": "Brasil CG",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "cgee",
+   "nome": "CGEE",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "chinadaily-tech",
+   "nome": "China Daily Tech",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "europeana",
+   "nome": "Europeana",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "fapesq",
+   "nome": "FAPESQ",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "fiepb",
+   "nome": "FIEP",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "horizontes",
+   "nome": "Horizontes de Inovação",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "hpcwire",
+   "nome": "HPCwire",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "icom",
+   "nome": "ICOM",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "ifsertaopb",
+   "nome": "IF Sertão Paraibano",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "insa",
+   "nome": "INSA",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "jampanews",
+   "nome": "Jampa News",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "scidev",
+   "nome": "SciDev.Net",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "ufcg",
+   "nome": "UFCG",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "iesalc",
+   "nome": "UNESCO IESALC",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "uwn",
+   "nome": "University World News",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "xinhua",
+   "nome": "Xinhua Ciência",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  }
+ ],
+ "curiosidade": {
+  "texto": "O laser do caixa do supermercado e o LED do seu celular existem graças à mecânica quântica.",
+  "porque": "Os dois dependem de como os elétrons pulam entre níveis de energia e emitem luz, algo que só a física quântica explica.",
+  "tema": "quantica",
+  "area": "Física quântica",
+  "formula": "ΔE = h · f"
+ },
+ "capa": "capa-2026-12-31-1446.png"
+}
