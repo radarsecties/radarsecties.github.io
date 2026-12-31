@@ -433,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-31T14:46:10-03:00",
+ "geradoEm": "2026-12-31T15:53:42-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -556,7 +556,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 10,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -727,7 +727,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 21,
+   "itens": 20,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -745,7 +745,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 12,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -808,7 +808,7 @@
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": true,
-   "itens": 15,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -835,9 +835,9 @@
    "id": "sbpc",
    "nome": "Jornal da Ciência",
    "ok": true,
-   "itens": 23,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 5,
+   "feed": "http://www.jornaldaciencia.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -874,15 +874,6 @@
    "itens": 10,
    "feed": "https://www.maispb.com.br/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "mcti",
-   "nome": "MCTI",
-   "ok": true,
-   "itens": 18,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -1125,15 +1116,6 @@
    "ok": true,
    "itens": 0,
    "feed": "https://www.rnp.br/feed/",
-   "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
-  },
-  {
-   "id": "radiotabajara",
-   "nome": "Rádio Tabajara",
-   "ok": true,
-   "itens": 0,
-   "feed": "https://radiotabajara.pb.gov.br/RSS",
    "via": "feed",
    "obs": "Respondeu, mas sem notícias recentes"
   },
@@ -1428,6 +1410,22 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "mcti",
+   "nome": "MCTI",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1475,5 +1473,5 @@
   "area": "Física quântica",
   "formula": "ΔE = h · f"
  },
- "capa": "capa-2026-12-31-1446.png"
+ "capa": "capa-2026-12-31-1553.png"
 }

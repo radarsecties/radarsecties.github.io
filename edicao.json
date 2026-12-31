@@ -433,7 +433,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2026-12-31T14:46:10-03:00",
+ "geradoEm": "2026-12-31T15:53:42-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -556,7 +556,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 10,
+   "itens": 8,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -727,7 +727,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 21,
+   "itens": 20,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -745,7 +745,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 12,
+   "itens": 13,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -808,7 +808,7 @@
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": true,
-   "itens": 15,
+   "itens": 16,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -835,9 +835,9 @@
    "id": "sbpc",
    "nome": "Jornal da Ciência",
    "ok": true,
-   "itens": 23,
-   "feed": "busca de notícias",
-   "via": "busca",
+   "itens": 5,
+   "feed": "http://www.jornaldaciencia.org.br/feed/",
+   "via": "feed",
    "obs": ""
   },
   {
@@ -874,15 +874,6 @@
    "itens": 10,
    "feed": "https://www.maispb.com.br/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "mcti",
-   "nome": "MCTI",
-   "ok": true,
-   "itens": 18,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -1125,15 +1116,6 @@
    "ok": true,
    "itens": 0,
    "feed": "https://www.rnp.br/feed/",
-   "via": "feed",
-   "obs": "Respondeu, mas sem notícias recentes"
-  },
-  {
-   "id": "radiotabajara",
-   "nome": "Rádio Tabajara",
-   "ok": true,
-   "itens": 0,
-   "feed": "https://radiotabajara.pb.gov.br/RSS",
    "via": "feed",
    "obs": "Respondeu, mas sem notícias recentes"
   },
@@ -1428,6 +1410,22 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "mcti",
+   "nome": "MCTI",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "radiotabajara",
+   "nome": "Rádio Tabajara",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "scidev",
    "nome": "SciDev.Net",
    "ok": false,
@@ -1476,7 +1474,7 @@
   "formula": "ΔE = h · f"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2026-12-31-1446.png",
+ "capa": "capa-2026-12-31-1553.png",
  "link": "https://radar.secties.pb.gov.br/edicao/73/",
  "whatsapp": "*RADAR SECTIES*  |  Edição nº 73\n_Quinta-feira, 31 de dezembro de 2026_\n\n*FRENCH NATIONAL QUANTUM UPDATE: DECEMBER 2026*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 9 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. *Prazo:* Aleve LegalTech Ventures encerra 2026 avaliada em mais de R$ 25 milhões e projeta expansão educacional para 2027 _(Startupi)_\n2. California Announces $30 Million Quantum Infrastructure Package Under Quantum California _(Quantum Computing Report)_\n3. *Prazo:* Mais de 5 mil paraibanos deixaram R$ 6,4 milhões em abono sem saque _(Paraíba Business)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* UFPB abre seleção para mestrado em Ciência do Solo com 20 vagas\n*Brasil:* COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR PROGRAMA CAPES/COFECUB EDITAL Nº 08/2024 - RESULTADO DA RENOVA\n*Mundo:* Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network\n\n> *Você sabia?* O laser do caixa do supermercado e o LED do seu celular existem graças à mecânica quântica.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/73/"
 }
