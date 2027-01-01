@@ -3,8 +3,29 @@
  "numero": 74,
  "modo": "automatico",
  "destaque": "Salário mínimo de R$ 1.743 começa a valer a partir desta sexta-feira (1º)",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba. Também em destaque: Salário mínimo de R$ 1.743 começa a valer a partir desta sexta-feira (1º); e HSBC proíbe agentes de IA em contas de clientes, e regulador britânico dá alerta.",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Salário mínimo de R$ 1.743 começa a valer a partir desta sexta-feira (1º); e HSBC proíbe agentes de IA em contas de clientes, e regulador britânico dá alerta.",
  "itens": [
+  {
+   "id": "490f0e372e78",
+   "titulo": "EDITAL Nº 05/2026 - PROCESSO SELETIVO PPGCI-UFPB 2026-2027 (MESTRADO) RESULTADO FINAL DO PROCESSO SELETIVO João Pessoa, 30 de",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMURlRWxDclJGTUQwbmt3akxTZTFOOWl4Q0VNQUtmYjIzRVliZFcxcTZ3ZjlNNk9zdDNVQnBkbmxnVFNqVHVVMnNMVHMwY1JtTHZTSGVSNkFrcnplbTBMWURpWnM5a19mSEdFaFlHcUFLRk5IX0d2SU5wWjFvU1A3M0lURXpkOUhkbUFYWGdOc01tVmNHS2lrUXlDb3UyT0x1N0hvdmNqOGpJbEV0YnlsYUVqQU92Y1VYM0FGSDZJeFJBX3RT?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-30",
+   "imagem": "",
+   "coletadoEm": "2027-01-01T18:53:38Z",
+   "tipo": "ensino",
+   "programas": [
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 35,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
   {
    "id": "57960e8433a9",
    "titulo": "UNIVERSIDADE FEDERAL DA PARAÍBA CENTRO DE CIÊNCIAS SOCIAIS APLICADAS PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA DA INFORMAÇÃO",
@@ -22,7 +43,7 @@
    "escopo": "Paraíba",
    "pontos": 33,
    "urgente": false,
-   "relevancia": "alta",
+   "relevancia": "media",
    "origem": "auto"
   },
   {
@@ -307,7 +328,7 @@
    "escopo": "Nacional",
    "pontos": 26,
    "urgente": true,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
@@ -392,27 +413,6 @@
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
-  },
-  {
-   "id": "def9560684a3",
-   "titulo": "Recorde de 10 milhões de estudantes marca avanço da educação superior — Ministério da Educação",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUi1pbzMzck43aXpudVZadzQzemlnM0dmOUkxX0hSRkM5aTNsSFVHekduYUNTRG40VUIzOFlMLWpPZFRCQVpLbGt0Q2xfY005RkR6YV9IQi1xampoTGxHSlVqZU9ZckZQQXFkUEtQbjhma25qeDkyclpTMlRRbmNWODVwbVU4dXBmNUNqYm9jT3dsV1gzZ09mWEhRRDlxWGQweFdlRWlZampMOEVkOXhxV1FpOGJCZmR2Ym13RHFCWkZOX29wamRMS1V3?oc=5",
-   "resumo": "",
-   "fonte": "MEC",
-   "fonteId": "mec",
-   "dataPub": "2026-12-28",
-   "imagem": "",
-   "coletadoEm": "2026-12-28T21:35:59Z",
-   "tipo": "norma",
-   "programas": [
-    "ensino",
-    "fomento"
-   ],
-   "escopo": "Nacional",
-   "pontos": 24,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
   }
  ],
  "doe": {},
@@ -425,7 +425,7 @@
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2027-01-01T14:59:41-03:00",
+ "geradoEm": "2027-01-01T15:55:55-03:00",
  "saude": [
   {
    "id": "abdi",
@@ -476,7 +476,7 @@
    "id": "ufpb-agencia",
    "nome": "Agência de Notícias da UFPB",
    "ok": true,
-   "itens": 22,
+   "itens": 23,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -659,15 +659,6 @@
    "itens": 5,
    "feed": "https://convergenciadigital.com.br/category/governo/feed/",
    "via": "feed",
-   "obs": ""
-  },
-  {
-   "id": "dataprev",
-   "nome": "Dataprev",
-   "ok": true,
-   "itens": 18,
-   "feed": "busca de notícias",
-   "via": "busca",
    "obs": ""
   },
   {
@@ -935,7 +926,7 @@
    "id": "oecd-ai",
    "nome": "OECD.AI",
    "ok": true,
-   "itens": 2,
+   "itens": 3,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1250,7 +1241,7 @@
    "id": "ufpb",
    "nome": "UFPB",
    "ok": true,
-   "itens": 22,
+   "itens": 23,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1341,6 +1332,14 @@
   {
    "id": "chinadaily-tech",
    "nome": "China Daily Tech",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
+   "id": "dataprev",
+   "nome": "Dataprev",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1467,7 +1466,7 @@
   "formula": "ρ ≈ 10¹⁷ kg/m³"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2027-01-01-1459.png",
+ "capa": "capa-2027-01-01-1555.png",
  "link": "https://radar.secties.pb.gov.br/edicao/74/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 74\n_Sexta-feira, 1 de janeiro de 2027_\n\n*SALÁRIO MÍNIMO DE R$ 1.743 COMEÇA A VALER A PARTIR DESTA SEXTA-FEIRA (1º)*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 10 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. UNIVERSIDADE FEDERAL DA PARAÍBA CENTRO DE CIÊNCIAS SOCIAIS APLICADAS PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA DA INFORMAÇÃO _(UFPB)_\n2. HSBC proíbe agentes de IA em contas de clientes, e regulador britânico dá alerta _(Paraíba Business)_\n3. Ações da CAPES ampliam a formação docente e a cooperação internacional _(CAPES)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* IFPB e UEPB unem forças para ampliar a internacionalização da educação paraibana na Europa\n*Brasil:* TIM terá de pagar R$ 1,33 milhão por publicidade enganosa sobre o 5G DSS\n*Mundo:* U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography\n\n> *Você sabia?* Uma colher de chá de estrela de nêutrons pesaria bilhões de toneladas.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/74/"
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 74\n_Sexta-feira, 1 de janeiro de 2027_\n\n*SALÁRIO MÍNIMO DE R$ 1.743 COMEÇA A VALER A PARTIR DESTA SEXTA-FEIRA (1º)*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. EDITAL Nº 05/2026 - PROCESSO SELETIVO PPGCI-UFPB 2026-2027 (MESTRADO) RESULTADO FINAL DO PROCESSO SELETIVO João Pessoa, 30 de _(UFPB)_\n2. HSBC proíbe agentes de IA em contas de clientes, e regulador britânico dá alerta _(Paraíba Business)_\n3. Ações da CAPES ampliam a formação docente e a cooperação internacional _(CAPES)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* UNIVERSIDADE FEDERAL DA PARAÍBA CENTRO DE CIÊNCIAS SOCIAIS APLICADAS PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA DA INFORMAÇÃO\n*Brasil:* TIM terá de pagar R$ 1,33 milhão por publicidade enganosa sobre o 5G DSS\n*Mundo:* U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography\n\n> *Você sabia?* Uma colher de chá de estrela de nêutrons pesaria bilhões de toneladas.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/74/"
 }
