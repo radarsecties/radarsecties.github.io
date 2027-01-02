@@ -1,415 +1,417 @@
 {
- "data": "2027-01-01",
- "numero": 74,
+ "data": "2027-01-02",
+ "numero": 75,
  "modo": "automatico",
- "destaque": "Salário mínimo de R$ 1.743 começa a valer a partir desta sexta-feira (1º)",
- "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba. Também em destaque: Salário mínimo de R$ 1.743 começa a valer a partir desta sexta-feira (1º); e HSBC proíbe agentes de IA em contas de clientes, e regulador britânico dá alerta.",
+ "destaque": "EDITAL CNPq/CAPES/FAPITEC/SE N° 07/2026 - PROGRAMA DE APOIO À FIXAÇÃO DE DOUTORES",
+ "leitura": "20 notícias de ciência, tecnologia, inovação e ensino superior, 8 delas da Paraíba. Também em destaque: Desemprego cai a 5%, mas dívidas e escala 5×2 pesam em 2027; e Espec. Técnica 2026.2 - Especialização Técnica em Saúde do Trabalhador - Edital Nº 121/2026.",
  "itens": [
   {
-   "id": "490f0e372e78",
-   "titulo": "EDITAL Nº 05/2026 - PROCESSO SELETIVO PPGCI-UFPB 2026-2027 (MESTRADO) RESULTADO FINAL DO PROCESSO SELETIVO João Pessoa, 30 de",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMURlRWxDclJGTUQwbmt3akxTZTFOOWl4Q0VNQUtmYjIzRVliZFcxcTZ3ZjlNNk9zdDNVQnBkbmxnVFNqVHVVMnNMVHMwY1JtTHZTSGVSNkFrcnplbTBMWURpWnM5a19mSEdFaFlHcUFLRk5IX0d2SU5wWjFvU1A3M0lURXpkOUhkbUFYWGdOc01tVmNHS2lrUXlDb3UyT0x1N0hvdmNqOGpJbEV0YnlsYUVqQU92Y1VYM0FGSDZJeFJBX3RT?oc=5",
+   "id": "2db3a1d09b75",
+   "titulo": "EDITAL CNPq/CAPES/FAPITEC/SE N° 07/2026 - PROGRAMA DE APOIO À FIXAÇÃO DE DOUTORES",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTlTVHV4RDJjYk9UUktNVGQ0eF9scmo4V3JDTTB1UlVjN0JkVlJMbEVvV0ZkTUhJelVJSjVpSjZMSzlKa3JmZEloSFRzWEVra1NTYkZrSkpPR0k4S09TVmo4MEZrejMyby1Za0haaFJLX2xiRVFJSFZ4bHRyWDB3elZIZW51dzNodC1wTG85cUNSZ096eTc1QUc4ZVRhVUMyV05Z?oc=5",
    "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
+   "fonte": "CAPES",
+   "fonteId": "capes",
    "dataPub": "2026-12-30",
    "imagem": "",
-   "coletadoEm": "2027-01-01T18:53:38Z",
+   "coletadoEm": "2027-01-02T16:47:34Z",
    "tipo": "ensino",
    "programas": [
-    "ensino",
-    "fomento"
+    "fomento",
+    "ensino"
    ],
-   "escopo": "Paraíba",
-   "pontos": 35,
+   "escopo": "Nacional",
+   "pontos": 32,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "57960e8433a9",
-   "titulo": "UNIVERSIDADE FEDERAL DA PARAÍBA CENTRO DE CIÊNCIAS SOCIAIS APLICADAS PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA DA INFORMAÇÃO",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ1pldU8yMlZJRjdkcEpNR3Y1NU05VTRqbkxXdzd4WXN0Z1J6ZWlCUVpwdlktd1lEQ1R0cnZMRUZUcmlhNm5PbFUyNWpCLW0wRFpycjBTNy1RYUJ5UHdPRnBCX3RzX3JQMWdqT1BHa1kzYmhpeWoxOXFncXNwekNqS0ktc29wSUZWdHJMNU9TdUFZb0ZIa0hUQV9MRC16cjZKbm9fd2U5N2loSFVia1VyallwRU5tRENrSThvNUxYMkE?oc=5",
-   "resumo": "",
-   "fonte": "UFPB",
-   "fonteId": "ufpb",
-   "dataPub": "2026-12-30",
-   "imagem": "",
-   "coletadoEm": "2027-01-01T17:57:30Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "d7e7250e2157",
-   "titulo": "IFPB e UEPB unem forças para ampliar a internacionalização da educação paraibana na Europa",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1FRXJBYU1SYnJKM3lmaWtPRmszdGhnczRhS18zS0pVR1JsT1l4VmxSRzZCbUJfOUlfN3pLYUF0bDJzQ0dQckt6UlBkSjdjLXMwSUxVRUlKd1FoRTBKOEJCMGFBbHFfSlpuUVM4UmdsZFkwZDc3ODJZOENwSzQtWWVJSmIyWEh6NVlsajBobk1qTV93YlEtX3ZBa2tnODZXY0Q5RkZMR2x0ckZwR3hCVERGSWI3bi1OaWluNDVReUpoMFNpelVJSjAtbw?oc=5",
-   "resumo": "",
-   "fonte": "IFPB",
-   "fonteId": "ifpb",
-   "dataPub": "2026-12-31",
-   "imagem": "",
-   "coletadoEm": "2027-01-01T17:58:30Z",
-   "tipo": "ensino",
-   "programas": [
-    "ensino"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 33,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "0f3e580db116",
-   "titulo": "Salário mínimo de R$ 1.743 começa a valer a partir desta sexta-feira (1º)",
-   "url": "https://www.polemicaparaiba.com.br/brasil/salario-minimo-de-r-1-743-comeca-a-valer-a-partir-desta-sexta-feira-1o",
-   "resumo": "Imagem ilustrativa criada através de IA A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o novo valor em fevereiro. O pagamento de janeiro, referente a…",
-   "fonte": "Polêmica Paraíba",
-   "fonteId": "polemicapb",
+   "id": "e1d22f54c4fe",
+   "titulo": "Hybrid Quantum Sensor Improves Detection of Magnetic Field Strength And Direction",
+   "url": "https://thequantuminsider.com/2027/01/01/hybrid-quantum-sensor-improves-detection-of-magnetic-field-strength-and-direction",
+   "resumo": "Hebrew University of Jerusalem researchers developed a hybrid sensor combining diamond defects and rubidium vapor to improve measurements of magnetic field strength and direction. Laboratory tests showed the hybrid system roughly doubled sensitivity to magnetic field strength and tripled sensitivity to field direction…",
+   "fonte": "The Quantum Insider",
+   "fonteId": "quantuminsider",
    "dataPub": "2027-01-01",
-   "imagem": "https://www.polemicaparaiba.com.br/agenciabrasil.ebc.com.br/ebc.png?id=1714003&o=node",
-   "coletadoEm": "2027-01-01T17:57:32Z",
-   "tipo": "evento",
+   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Hybrid-Magnetometry.png",
+   "coletadoEm": "2027-01-02T16:48:06Z",
+   "tipo": "quantica",
    "programas": [
-    "fomento",
-    "secretaria2030"
+    "ciquanta",
+    "ensino"
    ],
-   "escopo": "Paraíba",
+   "escopo": "Global",
    "pontos": 30,
    "urgente": false,
    "relevancia": "alta",
    "origem": "auto"
   },
   {
-   "id": "5dd596cdf710",
-   "titulo": "HSBC proíbe agentes de IA em contas de clientes, e regulador britânico dá alerta",
-   "url": "https://paraibabusiness.com.br/hsbc-proibe-agentes-de-ia-em-contas-de-clientes-e-regulador-britanico-da-alerta",
-   "resumo": "O HSBC informou em 16 de dezembro de 2026 que não permite que agentes de inteligência artificial (IA) de terceiros acessem contas de clientes nem façam transações nas suas plataformas digitais. O banco britânico pediu que os clientes não compartilhem dados de login com ninguém, incluindo agentes de IA e seus…",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-30",
-   "imagem": "",
-   "coletadoEm": "2026-12-30T17:28:51Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "c74b002c36e9",
-   "titulo": "Remédios GLP-1 e IA devem moldar a demanda por lácteos em 2027, diz relatório",
-   "url": "https://paraibabusiness.com.br/remedios-glp-1-e-ia-devem-moldar-a-demanda-por-lacteos-em-2027-diz-relatorio",
-   "resumo": "Medicamentos da classe GLP-1, lanches no lugar de refeições e compras guiadas por inteligência artificial (IA) vão influenciar o consumo de lácteos ricos em proteína em 2027, segundo relatório da Midan Marketing, agência norte-americana que publica projeções anuais para o setor de alimentos. O documento mira o mercado…",
-   "fonte": "Paraíba Business",
-   "fonteId": "paraibabusiness",
-   "dataPub": "2026-12-30",
-   "imagem": "",
-   "coletadoEm": "2026-12-30T17:28:51Z",
-   "tipo": "ia-gov",
-   "programas": [
-    "secretaria2030"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 29,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "44a8df22d0ec",
-   "titulo": "Marco legal da IA fica para fevereiro; Câmara aprovou só a urgência",
-   "url": "https://paraibabusiness.com.br/marco-legal-da-ia-fica-para-fevereiro-camara-aprovou-so-a-urgencia",
-   "resumo": "Legenda: Regras para dados e sistemas de inteligência artificial estão no centro do marco legal em discussão na Câmara. Imagem ilustrativa: Shutterstock A Câmara dos Deputados adiou para a primeira semana de fevereiro de 2027 a votação do marco legal da inteligência artificial (IA), o Projeto de Lei 2.338/2023. O…",
+   "id": "70c83ab1a2f1",
+   "titulo": "Desemprego cai a 5%, mas dívidas e escala 5×2 pesam em 2027",
+   "url": "https://paraibabusiness.com.br/desemprego-cai-a-5-mas-dividas-e-escala-5x2-pesam-em-2027",
+   "resumo": "A taxa de desemprego no Brasil caiu para 5,0% no trimestre encerrado em novembro de 2026, a menor da série histórica da Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua, iniciada em 2012, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) na terça-feira (29). O país tem 103,8 milhões de…",
    "fonte": "Paraíba Business",
    "fonteId": "paraibabusiness",
    "dataPub": "2026-12-30",
    "imagem": "",
    "coletadoEm": "2026-12-30T18:30:23Z",
-   "tipo": "ia-gov",
+   "tipo": "evento",
    "programas": [
-    "secretaria2030"
+    "fomento"
    ],
    "escopo": "Paraíba",
    "pontos": 29,
+   "urgente": true,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "e19fadfe4dac",
+   "titulo": "Governo Central fecha novembro com déficit de R$ 9,1 bilhões, 55% menor, diz Tesouro",
+   "url": "https://paraibabusiness.com.br/governo-central-fecha-novembro-com-deficit-de-r-91-bilhoes-55-menor-diz-tesouro",
+   "resumo": "O Governo Central registrou déficit primário de R$ 9,1 bilhões em novembro de 2026, queda de 55% em relação aos R$ 20,1 bilhões do mesmo mês de 2025, informou o Tesouro Nacional na terça-feira (29). O resultado ficou melhor que a mediana do Prisma Fiscal, pesquisa do Ministério da Fazenda, que previa déficit de R$ […]",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
+   "dataPub": "2026-12-30",
+   "imagem": "",
+   "coletadoEm": "2026-12-30T17:28:51Z",
+   "tipo": "evento",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 27,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "bd3826e3a3c7",
-   "titulo": "Pesquisadores da UFPB publicam capítulo em coletânea internacional da área de Musicologia",
-   "url": "https://news.confap.org.br/pesquisadores-da-ufpb-publicam-capitulo-em-coletanea-internacional-da-area-de-musicologia",
-   "resumo": "Os pesquisadores Felipe Avellar de Aquino (Professor Titular do Departamento de Música do CCTA/UFPB) e Amanda Melo Massa (Pesquisadora em Estágio Pós-Doutoral), vinculados ao Programa de Pós-Graduação em Música da Universidade Federal da Paraíba (UFPB) e membros do Grupo de Pesquisas em Pedagogia, Performance e…",
-   "fonte": "Confap",
-   "fonteId": "confap",
+   "id": "428e46430000",
+   "titulo": "Mega da Virada sorteia R$ 1 bilhão nesta manhã; veja onde assistir",
+   "url": "https://paraibabusiness.com.br/mega-da-virada-sorteia-r-1-bilhao-nesta-manha-veja-onde-assistir",
+   "resumo": "A Mega da Virada 2026 será sorteada nesta sexta-feira (1º), a partir das 11h (horário de Brasília), com prêmio estimado em R$ 1 bilhão. A extração do concurso especial nº 3.100 acontece no Espaço da Sorte, na Avenida Paulista, em São Paulo, e poderá ser acompanhada pela internet, nos canais oficiais da Caixa Econômica…",
+   "fonte": "Paraíba Business",
+   "fonteId": "paraibabusiness",
    "dataPub": "2027-01-01",
    "imagem": "",
-   "coletadoEm": "2027-01-01T17:57:54Z",
-   "tipo": "ensino",
+   "coletadoEm": "2027-01-01T17:57:32Z",
+   "tipo": "evento",
    "programas": [
-    "ensino"
+    "fomento"
    ],
    "escopo": "Paraíba",
-   "pontos": 29,
+   "pontos": 26,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "c6454e0a5fa8",
-   "titulo": "Ações da CAPES ampliam a formação docente e a cooperação internacional",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRkpzYWV6ZTdFdlhrZVVEYTlCYVJaSDNORVJPUHY4eVBJWGlVNFZyalFYOXhrdkVXSEtRMXM3NXY4UUwxWHgwUmFBU1R1VDlhVFZQYkllczBvSzZOTkxqRVBqdE5VSE1OYTJ4U0tEdU9tQ0dQQ0FDVVhURkhGOVA1NmVzWU5TSktENGhIZjZ0UlBTaFJPVHloRlFILXZ4VkdXTDRoSkZ4TTh3YUZGZjFmWkozUFZramhkS084?oc=5",
+   "id": "8798cd829aa1",
+   "titulo": "What Does It Take to Get a Quantum Application into Commercial Production?",
+   "url": "https://quantumcomputingreport.com/what-does-it-take-to-get-a-quantum-application-into-commercial-production",
+   "resumo": "Recently, the United States Air Force 448th Supply Chain Management Wing at Tinker Air Force Base announced that it is using a quantum computing solution called \"Q-AIM\" to improve inventory part allocations and guide buy/repair decisions. This article describes some of the steps that were taking to move this…",
+   "fonte": "Quantum Computing Report",
+   "fonteId": "qcreport",
+   "dataPub": "2026-12-30",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:44:38Z",
+   "tipo": "quantica",
+   "programas": [
+    "ciquanta"
+   ],
+   "escopo": "Global",
+   "pontos": 25,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "bfdb26d6f755",
+   "titulo": "Espec. Técnica 2026.2 - Especialização Técnica em Saúde do Trabalhador - Edital Nº 121/2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZWjV2RW4tVTF4YmlvUGVqMDZpaTdiVFZsS2FRZENncVU0UEk5Sk1qemMxV254Z19qMXNTT3V2ZjZMVG9XWDJUeWF2alN0Nlp2aDRvcFFRR2RzS1FaMDhNQU52QjJMc0gteEhnQVJEUTV0M0xl?oc=5",
+   "resumo": "",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-29T18:55:18Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "alta",
+   "origem": "auto"
+  },
+  {
+   "id": "82a9c540d910",
+   "titulo": "Processo Seletivo 2027 – Edital em fase final de preparação",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FkYnc4d2hFRkNPQ2h6eE1CdUYzc0RlRHRkNHJmRUEyRGw0dS1tU1pFOU9Ja2pLYjhON25qaHBCUjJTREFFSFNvckFLVF9lclc2azVldHlpVWVsczlhMUo1azd1aHNpUi1DRTNRMVItaGtEYUxKakd2NUR4THdBSUFqbG9EdXUyQ2ZZVkcwV2wxNEhkY2gxYTNmbW8tRGs5TGQyUw?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-30T17:28:49Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "fc3188791006",
+   "titulo": "Inteligência artificial no campo conecta universidades e cooperativas para transformar o agronegócio do Paraná",
+   "url": "https://news.confap.org.br/inteligencia-artificial-no-campo-conecta-universidades-e-cooperativas-para-transformar-o-agronegocio-do-parana",
+   "resumo": "Com altos investimentos, expansão territorial e ferramentas gratuitas já em operação, o Centro de Inteligência Artificial Aplicada ao Agronegócio – Novo Arranjo de Pesquisa e Inovação (NAPI CIA-Agro), consolida-se como uma ponte entre a ciência de dados e a rotina do produtor rural paranaense.Nascido em 2020, a partir…",
+   "fonte": "Confap",
+   "fonteId": "confap",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-29T17:45:44Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "secretaria2030",
+    "ensino",
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "a93acc2db008",
+   "titulo": "Próximo de completar dois anos, Jota.ai amplia movimentações e já resolve rotina de quase meio milhão de brasileiros pelo WhatsApp",
+   "url": "https://startupi.com.br/jota-ai-movimenta-8-4-bilhoes-agente-ia-whatsapp",
+   "resumo": "Startupi Próximo de completar dois anos, Jota.ai amplia movimentações e já resolve rotina de quase meio milhão de brasileiros pelo WhatsApp Com rodada Série A de R$ 150 milhões liderada pela Haun Ventures e 1 milhão de tarefas agendadas executadas em um único mês, agente de IA brasileiro integra Open Finance, e-mail…",
+   "fonte": "Startupi",
+   "fonteId": "startupi",
+   "dataPub": "2026-12-29",
+   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/Davi-Holanda-fundador-e-CEO-do-Jota_Credito-de-imagem-Luciano-Alves.-2.jpg",
+   "coletadoEm": "2026-12-29T17:45:50Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "inovacao",
+    "secretaria2030",
+    "fomento"
+   ],
+   "escopo": "Nacional",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "2d20891215ef",
+   "titulo": "Coursera lança série sobre IA em Finanças e Contabilidade e traz trilhas de aprendizagem à América Latina",
+   "url": "https://startupi.com.br/coursera-lanca-serie-ia-financas-contabilidade-ai-series",
+   "resumo": "Startupi Coursera lança série sobre IA em Finanças e Contabilidade e traz trilhas de aprendizagem à América Latina Integrada ao novo AI Series, iniciativa apoia profissionais de negócios e tecnologia diante do salto de 154% nas matrículas em fluxos de trabalho com agentes de IA e de 248% em segurança na região O post…",
+   "fonte": "Startupi",
+   "fonteId": "startupi",
+   "dataPub": "2026-12-30",
+   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/coursera.webp",
+   "coletadoEm": "2026-12-30T17:29:20Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "secretaria2030",
+    "inovacao"
+   ],
+   "escopo": "Nacional",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "ed812e427db2",
+   "titulo": "Edital Inep nº 187/2026 seleciona docentes para elaboração de itens do Enade das Licenciaturas e da Prova Nacional Docente",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVERzenVKODhyMElJcU5iNGptQ3RGNmxsN1RwbmlwYkpaTURvT3dsQzdQdHcySDZPUlBkbTlBdXBYMGV5NkZtYXlVMk9IeFl3c1JjWUhIU01qel8zX2I4TWZtWDF5eEhIYnBsMjFrSW9TdGdHak1VLVd3ZVBuQ2hVNGt4SXIyRXlUblhuc0hqQ2hQOWxBaXB6d1VRRThXeVcxQk01ZnM0RTJRMFppOTdvVXp4NXQ1ejBpM1dWeTNFUHpLTjBXOWJvOE1qeDNWY01oblN3VHdFMFU2ZWs2cnpfMGY0U0ozZWhrZlhz?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-29",
+   "imagem": "",
+   "coletadoEm": "2026-12-30T17:28:49Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "eb5172ff4b4e",
+   "titulo": "SAUTER aposta no conceito de Company Brain para destravar IA corporativa",
+   "url": "https://startupi.com.br/sauter-lanca-plexy-enterprise-context-company-brain-ia-corporativa",
+   "resumo": "Startupi SAUTER aposta no conceito de Company Brain para destravar IA corporativa Infraestrutura proprietária da empresa brasileira de engenharia AI-native desacopla o conhecimento institucional dos modelos de linguagem, permitindo que agentes de IA compreendam processos, histórico e regras de negócio com governança O…",
+   "fonte": "Startupi",
+   "fonteId": "startupi",
+   "dataPub": "2026-12-30",
+   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/Screenshot-2026-12-29-172044.png",
+   "coletadoEm": "2026-12-30T17:29:20Z",
+   "tipo": "ia-gov",
+   "programas": [
+    "secretaria2030",
+    "inovacao"
+   ],
+   "escopo": "Nacional",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "ac810c79c359",
+   "titulo": "EDITAL PROMISAES 2027: inscrições prorrogadas até 7 de janeiro",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDkxakpueENjX0lubTJZcmtRUzlIeHUtMHctSFo2MFVuWEd5YW9zOWpNQzVNT3R5Uy1WbzRWcEhRZ3JsRHhqZk4zaVZUQWZXWURuQmltdVZIWVFYTEh3SVBCSHVrWE5sMDVNcW0tWEhhTE5MeGN0N2JuSTR2SnRCb0Vtb0VUUUhaN0w5RGNtTmNTaXF1eFByWXcxNjN5LUhWbkE?oc=5",
+   "resumo": "",
+   "fonte": "UFPB",
+   "fonteId": "ufpb",
+   "dataPub": "2026-12-31",
+   "imagem": "",
+   "coletadoEm": "2026-12-31T17:43:40Z",
+   "tipo": "edital",
+   "programas": [
+    "fomento"
+   ],
+   "escopo": "Paraíba",
+   "pontos": 24,
+   "urgente": false,
+   "relevancia": "media",
+   "origem": "auto"
+  },
+  {
+   "id": "2de0790845b2",
+   "titulo": "CAPES e Setor Educacional do Mercosul convidam pesquisadores a submeter artigos sobre formação e carreira docente",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbE4wZ2J6djhjbWFCYnVxaHNYMlhsdldGTEwtekJlUWY0aUU5NkQ4cG9mTVVENnVWb2lhUzc1RjRmamdUQTZOM3pFR25IalFuLWpnYzRWNThHTjY2SWhjbjJQNUlmcG92SzhhVUQ4dWpDeVRtNk5wdTIyQ0hrTmlCMzV3TEt4VnVMTDVseTlhUlFaT1VnRDJJaXlmQlJBbTlJcFZzZGlUN1k2Q19RYXVldHl1MnZVRXlab1pkdlVqd0tfclowam1aVHdBMVNMWmdzQWRscVpXNG5VNmxLb0s0Z0NZNTBJWFZvaV9lWTN0YUhiVFda?oc=5",
    "resumo": "",
    "fonte": "CAPES",
    "fonteId": "capes",
    "dataPub": "2026-12-30",
    "imagem": "",
-   "coletadoEm": "2026-12-30T17:28:56Z",
+   "coletadoEm": "2027-01-01T17:57:36Z",
    "tipo": "ensino",
    "programas": [
-    "ensino",
-    "internacional"
+    "ensino"
    ],
    "escopo": "Nacional",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "79a099a44f46",
-   "titulo": "U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography",
-   "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography",
-   "resumo": "The U.S. government issued updated guidance urging the private sector to accelerate migration to post-quantum cryptography (PQC) following mathematical discoveries at U.S. frontier SI labs that threaten some traditional public-key encryption methods. Officials identified DSA, deprecated Diffie-Hellman groups and…",
-   "fonte": "The Quantum Insider",
-   "fonteId": "quantuminsider",
-   "dataPub": "2026-12-31",
-   "imagem": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-4.33.59-AM.png",
-   "coletadoEm": "2026-12-31T17:44:38Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta"
-   ],
-   "escopo": "Global",
-   "pontos": 28,
-   "urgente": false,
-   "relevancia": "alta",
-   "origem": "auto"
-  },
-  {
-   "id": "223138d3e6f9",
-   "titulo": "Canton Network and Zcash Activate Post-Quantum Digital Signatures on Mainnet",
-   "url": "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet",
-   "resumo": "In December 2026, Canton Network and Zcash became the first major blockchain networks to activate post-quantum digital signatures on their mainnets to defend against future quantum computing threats. Canton integrated NIST-standardized ML-DSA-65 keys via a Logical Synchronizer Upgrade, while Zcash introduced custom…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-31",
-   "imagem": "",
-   "coletadoEm": "2026-12-31T17:44:38Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta"
-   ],
-   "escopo": "Global",
-   "pontos": 27,
+   "pontos": 24,
    "urgente": false,
    "relevancia": "media",
    "origem": "auto"
   },
   {
-   "id": "d4530165e821",
-   "titulo": "Taiwan’s AhP-Tech Receives NIST SP 800-90B Validation for Photonic Quantum Entropy Source",
-   "url": "https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source",
-   "resumo": "Taiwan-based AhP-Tech received NIST SP 800-90B validation for its photonic quantum entropy source, complementing its earlier cryptographic algorithm validation for post-quantum standards. These component validations support the company's cloud-delivered platform, which also incorporates optimized 30-qubit classical…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
+   "id": "9c838a6c1f61",
+   "titulo": "Anexo II - Declaração do Edital 133-2026 - Cursos Integrados PSCT 2027.1.docx",
+   "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxNSUZlaWdyVGhHTHp6WWRkRzdKZjdtQXRSODU5a3NYWDhqa0IyQVpkNE13b2ZKUWpLS0dXT3VJNkdTa2N0U2dKeVVaUnZLOUJGYTE0b2JRT0x3Sk9CUEJUOXkyM2RJbG43NDdfdDVRTlcyQVljUnpfVkplM0lvYkRLWk93aWJ1SnlWYXVWVGpfUkNYVjhjM282TVpTc2FaZU5KeFJOU18ya0tmb1hpR1QzeksxSng5VFkxRDhfcUt5OUE2Wks3cDVzUmt2cktKaEMwVlBMR2RldHoxQjUybnNqRHJac0pnRlpmLUpFMnB5aWJGTW53OGZoY19fd28wcU1qWXNoTFg2REM3dkF2MVc5X3BXSUZMQWM0OG1jTlplUHdlNmdvQW1GWk9oWEgxZFVJVlRnSFN2UDBzSUVycmE3ckpXdlpkbkxjd0I1UzJGQnNGRVBfT0dVUkhrY2J0bGlkbmNTSlhTUVFVSlhDVlE2T0ZlYmJBU2NBZDZDUHlfQmNabkNpaUNTS2NlclUtcEtPSHdYN25fX1dxUW1nazVMY1dVVktZaHp3ZmhOWlpuRmQyTXFNNXJfQWNqLXp6cm1kbHZwaU9UdE9Cb1lxYWMxb0M0YVJaT3ZVbldfMmxYNzEzNGZzUjlrNFVQU3kwd3dZRHVqelVhYWhSX0dOMVNaVHRWWHFsM1psd0dJeFktUngyR1k?oc=5",
+   "resumo": "",
+   "fonte": "IFPB",
+   "fonteId": "ifpb",
    "dataPub": "2026-12-31",
    "imagem": "",
-   "coletadoEm": "2026-12-31T17:44:38Z",
-   "tipo": "quantica",
+   "coletadoEm": "2027-01-01T17:58:30Z",
+   "tipo": "edital",
    "programas": [
-    "ciquanta"
-   ],
-   "escopo": "Global",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "ea342961589b",
-   "titulo": "Prefeitura quer gastar R$ 377 mil na compra de polpas de fruta, na Paraíba",
-   "url": "https://portalcorreio.com.br/prefeitura-quer-gastar-r-377-mil-na-compra-de-polpas-de-fruta-na-paraiba",
-   "resumo": "A Prefeitura de Triunfo, município do Sertão paraibano, vai realizar um pregão eletrônico, de registro de preços, para eventual compra de polpas de fruta. O gasto está prevista para ser de R$ 337.500,00 e os dados foram conferidos no site do Tribunal de Contas do Estado da Paraíba (TCE-PB). O pregão é voltado…",
-   "fonte": "Portal Correio",
-   "fonteId": "portalcorreio",
-   "dataPub": "2026-12-31",
-   "imagem": "https://portalcorreio.com.br/portalcorreio/storage/2026/12/bc9999ea2c61554f280711a3ab8359d1.jpeg",
-   "coletadoEm": "2026-12-31T17:43:42Z",
-   "tipo": "ciencia",
-   "programas": [
-    "transversal",
     "fomento"
    ],
    "escopo": "Paraíba",
-   "pontos": 27,
+   "pontos": 24,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "bb4fbc4f8889",
-   "titulo": "Ojanvu Quantum Labs Opens Cloud Access to 336-Qubit Room-Temperature Photonic System Planck 2",
-   "url": "https://quantumcomputingreport.com/ojanvu-quantum-labs-opens-cloud-access-to-336-qubit-room-temperature-photonic-system-planck-2",
-   "resumo": "Ojanvu Quantum Labs launched cloud access to Planck 2, a 336-qubit room-temperature photonic processor operating without cryogenics. While developers can use standard SDKs and Qiskit integration, independent audits note 0% quantum advantage over classical solvers. Deterministic non-Gaussian entanglement is targeted…",
-   "fonte": "Quantum Computing Report",
-   "fonteId": "qcreport",
-   "dataPub": "2026-12-31",
+   "id": "63494f6c7c81",
+   "titulo": "CAPES divulga resultado final do terceiro ciclo do Programa Aurora",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDhrX1Vkb0tWamZVNVo3bEk1OFRWV2N5NDBMcUpvNW0xeHViWkpaWDZhTjN3STJwSzF1a3dkZU1VdlRsREJfUm9XMFgyUXRpME01a2Z5R1JfUFlCLTM2TTBwcEZqX2xXcnF0VXBGREJ1TTFYZUcxdWVNTjd5Umt0Sk1JRmVjdHprbVdFWkJ2UTl2aDhSWHpBWXROb3hXYWlDdEk5WGVHeGFGcXEzaWRLR2hVWG1mdw?oc=5",
+   "resumo": "",
+   "fonte": "CAPES",
+   "fonteId": "capes",
+   "dataPub": "2026-12-29",
    "imagem": "",
-   "coletadoEm": "2026-12-31T17:44:38Z",
-   "tipo": "quantica",
+   "coletadoEm": "2027-01-02T16:47:34Z",
+   "tipo": "ensino",
    "programas": [
-    "ciquanta"
-   ],
-   "escopo": "Global",
-   "pontos": 27,
-   "urgente": false,
-   "relevancia": "media",
-   "origem": "auto"
-  },
-  {
-   "id": "04f587535fc9",
-   "titulo": "TIM terá de pagar R$ 1,33 milhão por publicidade enganosa sobre o 5G DSS",
-   "url": "https://convergenciadigital.com.br/governo/tim-tera-de-pagar-r-133-milhao-por-publicidade-enganosa-sobre-o-5g-dss",
-   "resumo": "Quase dois anos depois, a Secretaria Nacional do Consumidor (SENACON) acolheu parcialmente recurso da TIM sobre a tecnologia 5G DSS.",
-   "fonte": "Convergência Digital",
-   "fonteId": "convergencia",
-   "dataPub": "2026-12-30",
-   "imagem": "",
-   "coletadoEm": "2026-12-30T17:29:19Z",
-   "tipo": "inclusao",
-   "programas": [
-    "inclusao",
-    "fomento"
+    "ensino"
    ],
    "escopo": "Nacional",
-   "pontos": 26,
+   "pontos": 24,
    "urgente": false,
-   "relevancia": "media",
+   "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "922b783bff45",
-   "titulo": "China propõe lei para controlar riscos extremos da IA",
-   "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia",
-   "resumo": "Projeto prevê poderes para o governo interromper o funcionamento de ferramentas consideradas perigosas, aplicar multas e até determinar a destruição de sistemas em situações extremas O post China propõe lei para controlar riscos extremos da IA apareceu primeiro em Olhar Digital .",
+   "id": "bfe17c729369",
+   "titulo": "FCC aprova data center de IA orbital para a Starcloud com 88 mil satélites",
+   "url": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/satelites-starcloud",
+   "resumo": "Em menos de um mês, é a segunda liberação para data centers de IA orbital concedida pela Comissão Federal de Comunicações dos Estados Unidos (FCC) O post FCC aprova data center de IA orbital para a Starcloud com 88 mil satélites apareceu primeiro em Olhar Digital .",
    "fonte": "Olhar Digital",
    "fonteId": "olhardigital",
-   "dataPub": "2027-01-01",
-   "imagem": "https://olhardigital.com.br/wp-content/uploads/2026/12/shutterstock_4229596313-1024x683.jpg",
-   "coletadoEm": "2027-01-01T17:58:30Z",
+   "dataPub": "2027-01-02",
+   "imagem": "https://olhardigital.com.br/wp-content/uploads/2027/01/Starcloud-recebe-autorizao-da-FCC-para-enviar-88-mil-satlites-ao-espao-3-1024x576.jpg",
+   "coletadoEm": "2027-01-02T16:48:30Z",
    "tipo": "ia-gov",
    "programas": [
     "secretaria2030",
-    "internacional"
+    "astronomia"
    ],
    "escopo": "Nacional",
-   "pontos": 26,
-   "urgente": true,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "692249615d48",
-   "titulo": "Da abertura à escala: onde empreendedoras perdem terreno",
-   "url": "https://startupi.com.br/da-abertura-a-escala-onde-empreendedoras-perdem-terreno",
-   "resumo": "Startupi Da abertura à escala: onde empreendedoras perdem terreno Mulheres lideram cerca de 40% dos negócios de alto potencial em estágio inicial no mundo, mas sua presença cai entre empresas já estabelecidas. Crédito mais caro, redes de investimento e responsabilidades de cuidado ajudam a explicar os obstáculos — sem…",
-   "fonte": "Startupi",
-   "fonteId": "startupi",
-   "dataPub": "2026-12-29",
-   "imagem": "https://startupi.com.br/wp-content/uploads/2026/12/getty-images-tMBjYumaWzM-unsplash.jpg",
-   "coletadoEm": "2026-12-30T17:29:20Z",
-   "tipo": "inovacao",
-   "programas": [
-    "inovacao",
-    "fomento"
-   ],
-   "escopo": "Nacional",
-   "pontos": 25,
+   "pontos": 24,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "38dfb7658443",
-   "titulo": "Prefeitura de Patos amplia funcionalidades da plataforma VisitPB com informações e orientações sobre o El Niño",
-   "url": "https://folhapatoense.com/2026/12/30/prefeitura-de-patos-amplia-funcionalidades-da-plataforma-visitpb-com-informacoes-e-orientacoes-sobre-o-el-nino",
-   "resumo": "A Prefeitura de Patos, por meio da Secretaria de Ciência, Tecnologia e Inovação, articulou a implantação de uma nova funcionalidade na plataforma digital VisitPB, desta vez voltada ao monitoramento do fenômeno climático El Niño e de seus possíveis impactos, especialmente na região do Sertão paraibano. A iniciativa…",
-   "fonte": "Folha Patoense",
-   "fonteId": "folhapatoense",
-   "dataPub": "2026-12-30",
+   "id": "fcf3b3c40d8b",
+   "titulo": "Brasil alcança 80% das escolas públicas com conectividade adequada",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada",
+   "resumo": "Avanço representa mais um marco da Estratégia Nacional de Escolas Conectadas, com expansão do acesso à internet de qualidade e redução das desigualdades digitais na educação pública brasileira",
+   "fonte": "Agência Gov",
+   "fonteId": "agenciagov",
+   "dataPub": "2026-12-29",
    "imagem": "",
-   "coletadoEm": "2026-12-30T17:28:52Z",
-   "tipo": "inovacao",
+   "coletadoEm": "2026-12-29T17:45:26Z",
+   "tipo": "inclusao",
    "programas": [
     "transversal",
-    "inovacao"
+    "inclusao"
    ],
-   "escopo": "Paraíba",
-   "pontos": 25,
+   "escopo": "Nacional",
+   "pontos": 23,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
   },
   {
-   "id": "542fcaf09cd3",
-   "titulo": "Lei cria a Rota Turística Religiosa do Cariri, no Ceará",
-   "url": "https://www.camara.leg.br/noticias/1333174-lei-cria-a-rota-turistica-religiosa-do-cariri-no-ceara",
-   "resumo": "Medida pretende valorizar patrimônio cultural e histórico de municípios cearenses",
-   "fonte": "Agência Câmara",
-   "fonteId": "agenciacamara",
-   "dataPub": "2026-12-30",
-   "imagem": "https://www.camara.leg.br/midias/image/2026/07/depositphotos-361892552-xl-768x513.jpg",
-   "coletadoEm": "2026-12-30T17:29:37Z",
-   "tipo": "norma",
+   "id": "7e364ede8f6b",
+   "titulo": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "url": "https://www.nasa.gov/news-release/nasa",
+   "resumo": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and…",
+   "fonte": "NASA",
+   "fonteId": "nasa",
+   "dataPub": "2027-01-01",
+   "imagem": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+   "coletadoEm": "2027-01-01T17:58:07Z",
+   "tipo": "ciencia",
    "programas": [
-    "patrimonio",
-    "transversal"
-   ],
-   "escopo": "Paraíba",
-   "pontos": 25,
-   "urgente": false,
-   "relevancia": "radar",
-   "origem": "auto"
-  },
-  {
-   "id": "97d3194b5f9d",
-   "titulo": "Researchers propose a new method for detecting quantum coherence",
-   "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
-   "resumo": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation…",
-   "fonte": "Phys.org Quantum",
-   "fonteId": "physorg-quantum",
-   "dataPub": "2026-12-28",
-   "imagem": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-a-4.jpg",
-   "coletadoEm": "2026-12-28T20:39:27Z",
-   "tipo": "quantica",
-   "programas": [
-    "ciquanta"
+    "astronomia",
+    "fomento"
    ],
    "escopo": "Global",
-   "pontos": 24,
+   "pontos": 20,
    "urgente": false,
    "relevancia": "radar",
    "origem": "auto"
@@ -419,19 +421,19 @@
  "secom": [],
  "propostas": [],
  "doeAuto": {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "lido": false,
   "obs": "Não foi possível abrir a lista do Diário Oficial hoje (Lista do Diário indisponível (HTTPError)).",
   "arquivos": [],
   "mencoes": []
  },
- "geradoEm": "2027-01-01T15:55:55-03:00",
+ "geradoEm": "2027-01-02T13:49:43-03:00",
  "saude": [
   {
    "id": "abdi",
    "nome": "ABDI",
    "ok": true,
-   "itens": 8,
+   "itens": 7,
    "feed": "https://www.abdi.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -440,16 +442,7 @@
    "id": "abc",
    "nome": "Academia Brasileira de Ciências",
    "ok": true,
-   "itens": 7,
-   "feed": "busca de notícias",
-   "via": "busca",
-   "obs": ""
-  },
-  {
-   "id": "agenciabori",
-   "nome": "Agência Bori",
-   "ok": true,
-   "itens": 1,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -521,7 +514,7 @@
    "id": "anpd",
    "nome": "ANPD",
    "ok": true,
-   "itens": 5,
+   "itens": 6,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -548,7 +541,7 @@
    "id": "baguete",
    "nome": "Baguete",
    "ok": true,
-   "itens": 11,
+   "itens": 12,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -558,6 +551,15 @@
    "nome": "Banco Mundial Digital",
    "ok": true,
    "itens": 2,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
+   "id": "iadb",
+   "nome": "BID",
+   "ok": true,
+   "itens": 1,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -575,7 +577,7 @@
    "id": "capes",
    "nome": "CAPES",
    "ok": true,
-   "itens": 11,
+   "itens": 15,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -611,7 +613,7 @@
    "id": "cnpq",
    "nome": "CNPq",
    "ok": true,
-   "itens": 6,
+   "itens": 7,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -629,7 +631,7 @@
    "id": "ec-digital",
    "nome": "Comissão Europeia Digital",
    "ok": true,
-   "itens": 1,
+   "itens": 2,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -638,7 +640,7 @@
    "id": "confap",
    "nome": "Confap",
    "ok": true,
-   "itens": 6,
+   "itens": 5,
    "feed": "https://confap.org.br/news/feed/",
    "via": "feed",
    "obs": ""
@@ -662,10 +664,19 @@
    "obs": ""
   },
   {
+   "id": "dataprev",
+   "nome": "Dataprev",
+   "ok": true,
+   "itens": 18,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "embrapa-algodao",
    "nome": "Embrapa Algodão",
    "ok": true,
-   "itens": 40,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -701,7 +712,7 @@
    "id": "finep",
    "nome": "Finep",
    "ok": true,
-   "itens": 23,
+   "itens": 22,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -719,7 +730,7 @@
    "id": "govdigital",
    "nome": "Governo Digital",
    "ok": true,
-   "itens": 26,
+   "itens": 36,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -728,7 +739,7 @@
    "id": "govtech",
    "nome": "GovTech",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "https://www.govtech.com/artificial-intelligence.rss",
    "via": "feed",
    "obs": ""
@@ -737,7 +748,7 @@
    "id": "ibram",
    "nome": "Ibram",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -746,7 +757,7 @@
    "id": "ieee",
    "nome": "IEEE Spectrum",
    "ok": true,
-   "itens": 15,
+   "itens": 16,
    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
    "via": "feed",
    "obs": ""
@@ -755,7 +766,7 @@
    "id": "ifpb",
    "nome": "IFPB",
    "ok": true,
-   "itens": 38,
+   "itens": 39,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -764,7 +775,7 @@
    "id": "insidehighered",
    "nome": "Inside Higher Ed",
    "ok": true,
-   "itens": 4,
+   "itens": 3,
    "feed": "https://www.insidehighered.com/rss.xml",
    "via": "feed",
    "obs": ""
@@ -782,7 +793,7 @@
    "id": "iphaep",
    "nome": "IPHAEP",
    "ok": true,
-   "itens": 10,
+   "itens": 9,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -791,7 +802,7 @@
    "id": "iphan",
    "nome": "Iphan",
    "ok": true,
-   "itens": 3,
+   "itens": 5,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -809,7 +820,7 @@
    "id": "sbpc",
    "nome": "Jornal da Ciência",
    "ok": true,
-   "itens": 4,
+   "itens": 1,
    "feed": "http://www.jornaldaciencia.org.br/feed/",
    "via": "feed",
    "obs": ""
@@ -827,7 +838,7 @@
    "id": "unicamp",
    "nome": "Jornal da Unicamp",
    "ok": true,
-   "itens": 39,
+   "itens": 38,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -854,7 +865,7 @@
    "id": "mcti",
    "nome": "MCTI",
    "ok": true,
-   "itens": 16,
+   "itens": 17,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -899,7 +910,7 @@
    "id": "nature",
    "nome": "Nature",
    "ok": true,
-   "itens": 37,
+   "itens": 30,
    "feed": "https://www.nature.com/nature.rss",
    "via": "feed",
    "obs": ""
@@ -908,7 +919,7 @@
    "id": "nossaciencia",
    "nome": "Nossa Ciência",
    "ok": true,
-   "itens": 8,
+   "itens": 7,
    "feed": "https://nossaciencia.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -989,7 +1000,7 @@
    "id": "pesquisafapesp",
    "nome": "Pesquisa FAPESP",
    "ok": true,
-   "itens": 6,
+   "itens": 5,
    "feed": "https://revistapesquisa.fapesp.br/feed/",
    "via": "feed",
    "obs": ""
@@ -998,7 +1009,7 @@
    "id": "physorg-quantum",
    "nome": "Phys.org Quantum",
    "ok": true,
-   "itens": 9,
+   "itens": 7,
    "feed": "https://phys.org/rss-feed/physics-news/quantum-physics/",
    "via": "feed",
    "obs": ""
@@ -1007,7 +1018,7 @@
    "id": "physicsworld",
    "nome": "Physics World",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "feed": "https://physicsworld.com/feed/",
    "via": "feed",
    "obs": ""
@@ -1133,7 +1144,7 @@
    "id": "sebrae-pb",
    "nome": "Sebrae Paraíba",
    "ok": true,
-   "itens": 39,
+   "itens": 40,
    "feed": "busca de notícias",
    "via": "busca",
    "obs": ""
@@ -1160,7 +1171,7 @@
    "id": "serpro",
    "nome": "Serpro",
    "ok": true,
-   "itens": 6,
+   "itens": 4,
    "feed": "https://www.serpro.gov.br/RSS",
    "via": "feed",
    "obs": ""
@@ -1169,10 +1180,10 @@
    "id": "spacenews",
    "nome": "SpaceNews",
    "ok": true,
-   "itens": 2,
+   "itens": 0,
    "feed": "https://spacenews.com/feed/",
    "via": "feed",
-   "obs": ""
+   "obs": "Respondeu, mas sem notícias recentes"
   },
   {
    "id": "startupi",
@@ -1187,7 +1198,7 @@
    "id": "telesintese",
    "nome": "Tele.Síntese",
    "ok": true,
-   "itens": 13,
+   "itens": 7,
    "feed": "https://telesintese.com.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1205,7 +1216,7 @@
    "id": "theconversation-br",
    "nome": "The Conversation Brasil",
    "ok": true,
-   "itens": 20,
+   "itens": 16,
    "feed": "https://theconversation.com/br/articles.atom",
    "via": "feed",
    "obs": ""
@@ -1232,7 +1243,7 @@
    "id": "uepb",
    "nome": "UEPB",
    "ok": true,
-   "itens": 8,
+   "itens": 2,
    "feed": "https://uepb.edu.br/feed/",
    "via": "feed",
    "obs": ""
@@ -1274,6 +1285,15 @@
    "obs": ""
   },
   {
+   "id": "xinhua",
+   "nome": "Xinhua Ciência",
+   "ok": true,
+   "itens": 1,
+   "feed": "busca de notícias",
+   "via": "busca",
+   "obs": ""
+  },
+  {
    "id": "auniao",
    "nome": "A União",
    "ok": false,
@@ -1290,6 +1310,14 @@
    "obs": "Sem feed acessível hoje"
   },
   {
+   "id": "agenciabori",
+   "nome": "Agência Bori",
+   "ok": false,
+   "itens": 0,
+   "feed": null,
+   "obs": "Sem feed acessível hoje"
+  },
+  {
    "id": "agenciafapesp",
    "nome": "Agência FAPESP",
    "ok": false,
@@ -1300,14 +1328,6 @@
   {
    "id": "apolitical",
    "nome": "Apolitical",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "iadb",
-   "nome": "BID",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1332,14 +1352,6 @@
   {
    "id": "chinadaily-tech",
    "nome": "China Daily Tech",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "dataprev",
-   "nome": "Dataprev",
    "ok": false,
    "itens": 0,
    "feed": null,
@@ -1448,25 +1460,17 @@
    "itens": 0,
    "feed": null,
    "obs": "Sem feed acessível hoje"
-  },
-  {
-   "id": "xinhua",
-   "nome": "Xinhua Ciência",
-   "ok": false,
-   "itens": 0,
-   "feed": null,
-   "obs": "Sem feed acessível hoje"
   }
  ],
  "curiosidade": {
-  "texto": "Uma colher de chá de estrela de nêutrons pesaria bilhões de toneladas.",
-  "porque": "Nessas estrelas, a matéria é tão comprimida que prótons e elétrons se fundem em nêutrons, encostados uns nos outros.",
-  "tema": "estrela",
-  "area": "Astrofísica",
-  "formula": "ρ ≈ 10¹⁷ kg/m³"
+  "texto": "A água pode ferver e congelar ao mesmo tempo. Basta acertar a pressão e a temperatura no chamado ponto triplo.",
+  "porque": "A 0,01 °C e com pressão bem baixa, gelo, água líquida e vapor convivem em equilíbrio.",
+  "tema": "frio",
+  "area": "Termodinâmica",
+  "formula": "ponto triplo: 0,01 °C"
  },
  "fotoNucleo": "secretario.jpg",
- "capa": "capa-2027-01-01-1555.png",
- "link": "https://radar.secties.pb.gov.br/edicao/74/",
- "whatsapp": "*RADAR SECTIES*  |  Edição nº 74\n_Sexta-feira, 1 de janeiro de 2027_\n\n*SALÁRIO MÍNIMO DE R$ 1.743 COMEÇA A VALER A PARTIR DESTA SEXTA-FEIRA (1º)*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 11 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. EDITAL Nº 05/2026 - PROCESSO SELETIVO PPGCI-UFPB 2026-2027 (MESTRADO) RESULTADO FINAL DO PROCESSO SELETIVO João Pessoa, 30 de _(UFPB)_\n2. HSBC proíbe agentes de IA em contas de clientes, e regulador britânico dá alerta _(Paraíba Business)_\n3. Ações da CAPES ampliam a formação docente e a cooperação internacional _(CAPES)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* UNIVERSIDADE FEDERAL DA PARAÍBA CENTRO DE CIÊNCIAS SOCIAIS APLICADAS PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA DA INFORMAÇÃO\n*Brasil:* TIM terá de pagar R$ 1,33 milhão por publicidade enganosa sobre o 5G DSS\n*Mundo:* U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography\n\n> *Você sabia?* Uma colher de chá de estrela de nêutrons pesaria bilhões de toneladas.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/74/"
+ "capa": "capa-2027-01-02-1349.png",
+ "link": "https://radar.secties.pb.gov.br/edicao/75/",
+ "whatsapp": "*RADAR SECTIES*  |  Edição nº 75\n_Sábado, 2 de janeiro de 2027_\n\n*EDITAL CNPQ/CAPES/FAPITEC/SE N° 07/2026 - PROGRAMA DE APOIO À FIXAÇÃO DE DOUTORES*\n> 20 notícias de ciência, tecnologia, inovação e ensino superior, 8 delas da Paraíba.\n\n*O QUE PEDE ATENÇÃO HOJE*\n1. Hybrid Quantum Sensor Improves Detection of Magnetic Field Strength And Direction _(The Quantum Insider)_\n2. *Prazo:* Desemprego cai a 5%, mas dívidas e escala 5×2 pesam em 2027 _(Paraíba Business)_\n3. What Does It Take to Get a Quantum Application into Commercial Production? _(Quantum Computing Report)_\n\n*NA PARAÍBA, NO BRASIL E NO MUNDO*\n*Paraíba:* Espec. Técnica 2026.2 - Especialização Técnica em Saúde do Trabalhador - Edital Nº 121/2026\n*Brasil:* Inteligência artificial no campo conecta universidades e cooperativas para transformar o agronegócio do Paraná\n*Mundo:* NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act\n\n> *Você sabia?* A água pode ferver e congelar ao mesmo tempo. Basta acertar a pressão e a temperatura no chamado ponto triplo.\n\n*Leia a edição completa*, com 20 notícias:\nhttps://radar.secties.pb.gov.br/edicao/75/"
 }
